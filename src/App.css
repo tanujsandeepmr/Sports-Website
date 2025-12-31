@@ -1,0 +1,167 @@
+/* 1. Import DM Sans from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+/* 2. THEME VARIABLES (Light Mode Default) */
+:root {
+  --pdy-blue: #1a237e;
+  --pdy-gold: #ffb300;
+  
+  /* Background & Text Variables */
+  --site-bg: #ffffff;
+  --text-main: #212529;
+  --navbar-bg: #ffffff;
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --border-color: rgba(0, 0, 0, 0.1);
+}
+
+/* 3. DARK MODE OVERRIDES */
+[data-theme='dark'] {
+  --site-bg: #121212;
+  --text-main: #f8f9fa;
+  --navbar-bg: #1e1e1e;
+  --glass-bg: rgba(0, 0, 0, 0.4);
+  --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* This makes the logos look better in Dark Mode if they have white backgrounds */
+[data-theme='dark'] .navbar-brand img {
+  filter: drop-shadow(0 0 2px rgba(255,255,255,0.5));
+  /* Optional: if you want them to pop more, you can slightly increase brightness */
+}
+
+/* 4. GLOBAL STYLES */
+html {
+  font-size: 100%; /* Default */
+  transition: font-size 0.2s ease-out;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif !important;
+  margin: 0;
+  padding: 0;
+  background-color: var(--site-bg);
+  color: var(--text-main);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 5. TOP GOLD BAR (Stays Gold in both modes) */
+.top-bar {
+  background: linear-gradient(to right, #ffeb3b, #ffb300); 
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-btn {
+  background: none;
+  border: none;
+  padding: 2px 8px;
+  color: white !important;
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  text-decoration: underline !important; /* Forces the underline on hover */
+  text-underline-offset: 4px; /* Adds space between text and underline */
+  text-decoration-thickness: 2px; /* Makes the underline slightly bolder */
+}
+
+.ms-lg-2.border:hover {
+  background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+  color: white;
+  border-color: transparent !important;
+}
+
+/* Fix for icons in top bar */
+.top-bar i {
+  font-size: 1.2rem;
+  color: white !important;
+}
+
+
+/* 6. NAVBAR STYLING */
+.navbar {
+  background-color: var(--navbar-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.nav-link {
+  /* 1. Make the default state transparent and clean */
+  background: transparent !important; 
+  color: var(--text-main) !important;
+  font-weight: 600;
+  padding: 8px 20px !important;
+  border-radius: 8px; 
+  transition: all 0.3s ease-in-out;
+  margin: 0 5px;
+  border: none !important; /* Removes any default bottom borders */
+}
+
+/* 2. Apply the Blue Gradient ONLY ON HOVER */
+.nav-link:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: #ffffff !important; 
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 35, 126, 0.3);
+}
+
+/* 3. Handling the Menu Circle Icon similarly */
+.navbar-collapse .ms-lg-2.border {
+  transition: all 0.3s ease;
+}
+
+.navbar-collapse .ms-lg-2.border:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: white !important;
+  border-color: transparent !important;
+}
+
+/* 7. HERO SECTION */
+.hero-stadium {
+  min-height: 120vh; 
+  display: flex;
+  align-items: flex-start;
+  /* Match the header padding to align the card with the logo */
+  padding: 80px 60px 0 60px; 
+  position: relative;
+  background-attachment: scroll; 
+  background-size: cover;
+  background-position: center top; 
+  background-repeat: no-repeat;
+  width: 100%;
+}
+
+/* GLASS CARD (Adapts to Dark/Light) */
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1.5rem;
+  color: white; 
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.4);
+  /* Removed fixed margin-left to let padding-left of hero handle alignment */
+  margin-left: 0; 
+}
+
+/* Media Query for smaller screens to match Bootstrap's fluid behavior */
+@media (max-width: 991px) {
+  .hero-stadium {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}
