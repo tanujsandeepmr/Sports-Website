@@ -1,30 +1,61 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Container } from 'react-bootstrap';
 import bgStadium from '../Images/BG-Image.jpg';
 
 const Hero = () => {
+  // State to handle the More/Less toggle
+  const [showAll, setShowAll] = useState(false);
+
+  // Your news data array
+  const newsItems = [
+    {
+      time: "2 HOURS AGO",
+      color: "#ffeb3b",
+      text: "4K Sports is redefining sports infrastructure by introducing international standard turf and equipment across all major Puducherry stadiums to benefit local athletes."
+    },
+    {
+      time: "YESTERDAY",
+      color: "#ffb300",
+      text: "Training sessions for youth athletes have officially started at the Indira Gandhi Sports Complex under the guidance of certified national-level coaches."
+    },
+    {
+      time: "2 DAYS AGO",
+      color: "#ffeb3b",
+      text: "New registration portal for the upcoming State Level Athletics Meet is now live. Athletes are encouraged to register before the weekend deadline."
+    }
+  ];
+
+  // Determine which items to display
+  const displayedNews = showAll ? newsItems : newsItems.slice(0, 2);
+
   return (
     <section 
       className="hero-stadium" 
-      style={{ backgroundImage: `linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url(${bgStadium})` }}
+      style={{ backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(${bgStadium})` }}
     >
-      <Container>
-        <div className="glass-card p-4">
+      <Container fluid className="px-lg-5">
+        <div className="glass-card">
           <div className="d-flex justify-content-between align-items-center mb-3 text-white">
-            <h5 className="mb-0 fw-bold">🔔 What's New</h5>
-            <button className="btn btn-link text-warning text-decoration-none small fw-bold p-0">View all</button>
+            <div className="d-flex align-items-center">
+              <i className="bi bi-bell-fill bell-icon"></i>
+              <h5 className="mb-0 fw-bold">What's New</h5>
+            </div>
+            {/* Toggle Button: Changes text based on state */}
+            <button 
+              onClick={() => setShowAll(!showAll)} 
+              className="more-toggle-btn border-0 bg-transparent"
+            >
+              {showAll ? 'Less' : 'More'}
+            </button>
           </div>
-          <hr className="text-white" />
+          
           <div className="news-feed text-white">
-            <div className="mb-4">
-              <small className="text-danger fw-bold">● 2 HOURS AGO</small>
-              <p className="mt-1 fw-medium">4K Sports is redefining sports infrastructure...</p>
-            </div>
-            <hr className="opacity-25" />
-            <div>
-              <small className="text-warning fw-bold">● YESTERDAY</small>
-              <p className="mt-1 fw-medium">Training sessions for youth athletes have started...</p>
-            </div>
+            {displayedNews.map((item, index) => (
+              <div className="news-item" key={index}>
+                <small className="news-timestamp" style={{color: item.color}}>● {item.time}</small>
+                <p className="news-text">{item.text}</p>
+              </div>
+            ))}
           </div>
         </div>
       </Container>
