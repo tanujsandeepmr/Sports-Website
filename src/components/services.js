@@ -1,0 +1,105 @@
+import React, { useEffect, useState, useRef } from 'react';
+import { Container, Row, Col, Button } from 'react-bootstrap';
+import servicesMain from '../Images/Services.jpg';
+
+const Services = () => {
+  const [isVisible, setIsVisible] = useState(false);
+  const sectionRef = useRef(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+        }
+      },
+      { threshold: 0.1 } // Animation triggers when 10% of the section is visible
+    );
+
+    if (sectionRef.current) {
+      observer.observe(sectionRef.current);
+    }
+
+    return () => observer.disconnect();
+  }, []);
+
+  const servicesList = [
+    {
+      title: "AWARDS",
+      desc: "Celebrated for excellence in driving sustainable growth and creating lasting impact",
+      icon: "bi-trophy-fill",
+      color: "#e1bee7",
+      iconBg: "linear-gradient(135deg, #f06292, #ba68c8)"
+    },
+    {
+      title: "COACHING CENTRE",
+      desc: "Coaching Centre nurtures athletes with expert guidance, structured training, and top-notch facilities to reach their full potential",
+      icon: "bi-person-badge-fill",
+      color: "#fff9c4",
+      iconBg: "linear-gradient(135deg, #ffb74d, #fff176)"
+    },
+    {
+      title: "SCHALORSHIP",
+      desc: "Empowering future leaders through recognition of academic excellence and commitment to growth.",
+      icon: "bi-mortarboard-fill",
+      color: "#ffcdd2",
+      iconBg: "linear-gradient(135deg, #ef5350, #ff8a65)"
+    }
+  ];
+
+  return (
+    <section id="services" className="services-section overflow-hidden" ref={sectionRef}>
+      <Container fluid className="px-lg-5">
+        
+        {/* SECTION HEADER - Slides in from LEFT */}
+        <div className={`reveal-left ${isVisible ? 'active' : ''}`}>
+          <div className="d-flex align-items-center mb-4">
+            <div className="title-line-blue"></div>
+            <span className="section-tag ms-3 fw-bold">SERVICES</span>
+          </div>
+
+          <h1 className="display-5 fw-bold mb-5 services-main-title">
+            Comprehensive <span className="text-gradient">programs & services</span> <br />
+            for youth athletic development
+          </h1>
+        </div>
+
+        <Row className="g-5 align-items-center">
+          {/* Left Column - Large Image - Slides in from LEFT */}
+          <Col lg={6} className={`reveal-left ${isVisible ? 'active' : ''}`}>
+            <div className="services-image-container">
+              <img src={servicesMain} alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
+            </div>
+          </Col>
+
+          {/* Right Column - Service Cards - Slide in from RIGHT */}
+          <Col lg={6} className={`reveal-right ${isVisible ? 'active' : ''}`}>
+            <div className="services-stack">
+              {servicesList.map((service, index) => (
+                <div key={index} className="service-glass-card mb-4">
+                  <div className="service-card-inner d-flex align-items-center">
+                    <div className="service-icon-box me-4" style={{ background: service.iconBg }}>
+                      <i className={`bi ${service.icon} text-white fs-2`}></i>
+                    </div>
+                    
+                    <div className="service-text flex-grow-1">
+                      <div className="d-flex justify-content-between align-items-start">
+                        <h4 className="fw-bold service-title">{service.title}</h4>
+                        <Button className="btn-learn-more-small">Learn More</Button>
+                      </div>
+                      <p className="service-desc mt-2 mb-0">{service.desc}</p>
+                    </div>
+
+                    <div className="service-decor-circle" style={{ backgroundColor: service.color }}></div>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </Col>
+        </Row>
+      </Container>
+    </section>
+  );
+};
+
+export default Services;

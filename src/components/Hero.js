@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Container } from 'react-bootstrap';
 import bgStadium from '../Images/BG-Image.jpg';
 
+
 const Hero = () => {
   // State to handle the More/Less toggle
   const [showAll, setShowAll] = useState(false);
@@ -30,6 +31,7 @@ const Hero = () => {
 
   return (
     <section 
+      id = "home" 
       className="hero-stadium" 
       style={{ backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(${bgStadium})` }}
     >
