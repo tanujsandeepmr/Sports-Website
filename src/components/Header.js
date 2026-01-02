@@ -109,9 +109,9 @@ const Header = () => {
             <div className="d-none d-lg-flex align-items-center gap-1 fw-bold">
               <Nav.Link onClick={() => scrollToSection('home')} className="nav-link px-3">Home</Nav.Link>
               <Nav.Link onClick={() => scrollToSection('about')} className="nav-link px-3">About Us</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('ministry')} className="nav-link px-3">Our Ministry</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('events')} className="nav-link px-3">Events</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('services')} className="nav-link px-3">Services</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('ministry')} className="nav-link px-3">Services</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('events')} className="nav-link px-3">SDAP</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('services')} className="nav-link px-3">Infrastructure</Nav.Link>
             </div>
 
             {/* THE MENU ICON (Grid Icon) - Stays pinned to the far right */}
@@ -132,7 +132,7 @@ const Header = () => {
             className="custom-sliding-menu"
           >
             <Offcanvas.Header closeButton className="border-bottom">
-              <Offcanvas.Title className="fw-bold text-primary">Explore Portal</Offcanvas.Title>
+              <Offcanvas.Title className="fw-bold text-primary">Directorate of Sports and Youth Affairs</Offcanvas.Title>
             </Offcanvas.Header>
             <Offcanvas.Body>
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">

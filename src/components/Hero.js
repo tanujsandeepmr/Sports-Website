@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { Container } from 'react-bootstrap';
-import bgStadium from '../Images/BG-Image.jpg';
+import bgStadium from '../Images/BG-img.webp';
 
 
 const Hero = () => {

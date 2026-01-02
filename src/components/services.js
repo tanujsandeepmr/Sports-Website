@@ -1,6 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
 import servicesMain from '../Images/Services.jpg';
+import servicesBg from '../Images/Servicesbg.jpg'; 
 
 const Services = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -13,7 +14,7 @@ const Services = () => {
           setIsVisible(true);
         }
       },
-      { threshold: 0.1 } // Animation triggers when 10% of the section is visible
+      { threshold: 0.1 }
     );
 
     if (sectionRef.current) {
@@ -39,7 +40,7 @@ const Services = () => {
       iconBg: "linear-gradient(135deg, #ffb74d, #fff176)"
     },
     {
-      title: "SCHALORSHIP",
+      title: "SCHOLARSHIP",
       desc: "Empowering future leaders through recognition of academic excellence and commitment to growth.",
       icon: "bi-mortarboard-fill",
       color: "#ffcdd2",
@@ -48,10 +49,21 @@ const Services = () => {
   ];
 
   return (
-    <section id="services" className="services-section overflow-hidden" ref={sectionRef}>
+    <section 
+      id="services" 
+      className="services-section overflow-hidden py-5" 
+      ref={sectionRef}
+      style={{
+        /* Fix: Ensure the url is wrapped correctly and the variable has a fallback */
+        backgroundImage: `linear-gradient(var(--services-overlay, rgba(255,255,255,0.8)), var(--services-overlay, rgba(255,255,255,0.8))), url(${servicesBg})`,
+        backgroundSize: 'cover', // Changed to cover to ensure visibility
+        backgroundPosition: 'center', 
+        backgroundRepeat: 'no-repeat', 
+        backgroundColor: 'var(--site-bg, #fff)', 
+        backgroundAttachment: 'fixed' 
+      }}
+    >
       <Container fluid className="px-lg-5">
-        
-        {/* SECTION HEADER - Slides in from LEFT */}
         <div className={`reveal-left ${isVisible ? 'active' : ''}`}>
           <div className="d-flex align-items-center mb-4">
             <div className="title-line-blue"></div>
@@ -65,20 +77,18 @@ const Services = () => {
         </div>
 
         <Row className="g-5 align-items-center">
-          {/* Left Column - Large Image - Slides in from LEFT */}
           <Col lg={6} className={`reveal-left ${isVisible ? 'active' : ''}`}>
             <div className="services-image-container">
               <img src={servicesMain} alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
             </div>
           </Col>
 
-          {/* Right Column - Service Cards - Slide in from RIGHT */}
           <Col lg={6} className={`reveal-right ${isVisible ? 'active' : ''}`}>
             <div className="services-stack">
               {servicesList.map((service, index) => (
                 <div key={index} className="service-glass-card mb-4">
-                  <div className="service-card-inner d-flex align-items-center">
-                    <div className="service-icon-box me-4" style={{ background: service.iconBg }}>
+                  <div className="service-card-inner d-flex align-items-center p-4">
+                    <div className="service-icon-box me-4 shadow-sm" style={{ background: service.iconBg }}>
                       <i className={`bi ${service.icon} text-white fs-2`}></i>
                     </div>
                     

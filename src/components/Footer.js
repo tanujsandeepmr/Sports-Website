@@ -11,7 +11,7 @@ const Footer = () => {
   return (
     <footer className="main-footer">
       {/* --- PARTNER LOGOS BAR --- */}
-      <div className="logo-strip py-5">
+      <div className="logo-strip py-5 bg-white">
         <Container>
           <div className="d-flex justify-content-between align-items-center flex-wrap gap-4">
             <img src={logo1} alt="Make In India" className="partner-logo" />
@@ -24,7 +24,7 @@ const Footer = () => {
       </div>
 
       {/* --- BLUE FOOTER CONTENT --- */}
-      {/* Changed py-5 to pt-5 and pb-0 to ensure background reaches the very bottom */}
+      {/* Straight top edge ensured by CSS; pt-5 provides spacing from the top line */}
       <div className="footer-content text-white pt-5 pb-0">
         <Container fluid className="px-lg-5">
           <Row className="g-5">
@@ -73,7 +73,7 @@ const Footer = () => {
 
           <hr className="mt-5 mb-4 opacity-25" />
 
-          {/* Copyright Section - Added pb-4 for padding that remains inside the blue area */}
+          {/* Copyright Section */}
           <div className="text-center small opacity-75 pb-4 mb-0">
             © Designed by SV (Prototype)
           </div>
