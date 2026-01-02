@@ -1,12 +1,15 @@
 import React, { useState } from 'react'; 
-import { Navbar, Nav, Container, NavDropdown } from 'react-bootstrap';
+import { Navbar, Nav, Container, Offcanvas } from 'react-bootstrap';
 import indianFlag from '../Images/Flag_of_India.svg';
 import emblem from '../Images/indian_emblem.png'; 
 import pyLogo from '../Images/PY-Logo.png';
 
 const Header = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
-  const [expanded, setExpanded] = useState(false); // State to handle mobile menu close
+  const [showSlider, setShowSlider] = useState(false);
+
+  const handleClose = () => setShowSlider(false);
+  const handleShow = () => setShowSlider(true);
 
   const toggleTheme = () => {
     const newTheme = !isDarkMode;
@@ -14,13 +17,12 @@ const Header = () => {
     document.documentElement.setAttribute('data-theme', newTheme ? 'dark' : 'light');
   };
 
-  // Helper function for Smooth Scrolling and closing the mobile menu
   const scrollToSection = (id) => {
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
-    setExpanded(false); // Automatically close mobile menu on click
+    handleClose(); 
   };
 
   const setFontSize = (size) => {
@@ -78,62 +80,75 @@ const Header = () => {
       </div>
 
       {/* 2. MAIN BRANDING & NAVIGATION NAVBAR */}
-      <Navbar expanded={expanded} expand="lg" className="py-2 main-navbar-custom bg-white">
-        <Container fluid className="px-lg-5">
-          <Navbar.Brand onClick={() => scrollToSection('home')} style={{cursor: 'pointer'}} className="d-flex align-items-center">
-            <div className="d-flex align-items-center justify-content-center" style={{height:'55px', width:'50px'}}>
-              <img src={emblem} alt="National Emblem" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
-            </div>
-            <div className="border-start border-secondary mx-3 opacity-50" style={{height: '40px'}}></div>
-            <div className="d-flex align-items-center justify-content-center me-3" style={{height:'55px', width:'55px'}}>
-              <img src={pyLogo} alt="Puducherry Logo" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
-            </div>
-            <div className="lh-1 d-none d-sm-block">
-              <h6 className="mb-0 fw-bold directorate-title" style={{fontSize: '1.2rem'}}>
-                Directorate of Sports and Youth Affairs
-              </h6>
-              <small className="fw-bold directorate-subtitle">Puducherry</small>
-            </div>
-          </Navbar.Brand>
-
-          <Navbar.Toggle aria-controls="main-nav" onClick={() => setExpanded(expanded ? false : "expanded")} />
+      <Navbar expand="lg" className="py-2 main-navbar-custom bg-white">
+        <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center">
           
-          <Navbar.Collapse id="main-nav" className="justify-content-end">
-            <Nav className="gap-2 fw-bold align-items-center">
-              {/* MAIN 5 BUTTONS */}
-              <Nav.Link onClick={() => scrollToSection('home')}>Home</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('about')}>About Us</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('ministry')}>Our Ministry</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('events')}>Events</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('services')}>Services</Nav.Link>
-              
-              {/* GRID DROPDOWN MENU - ALL PARTS */}
-              {/* GRID DROPDOWN MENU - ALL PARTS */}
-              <NavDropdown 
-                title={
-                <div className="ms-lg-2 menu-circle-icon d-flex align-items-center justify-content-center" 
-                style={{width: '40px', height: '40px', borderRadius: '50%', border: '2px solid transparent'}}>
-                <i className="bi bi-grid-fill fs-5"></i>
-                </div>
-              } 
-                id="all-sections-dropdown" 
-                align="end"
-                className="custom-grid-dropdown"
-              >
-              <NavDropdown.Header className="fw-bold text-primary border-bottom mb-2">
-                 Jump to Section
-               </NavDropdown.Header>
-               <NavDropdown.Item onClick={() => scrollToSection('home')}>Home Banner</NavDropdown.Item>
-               <NavDropdown.Item onClick={() => scrollToSection('about')}>About Us</NavDropdown.Item>
-               <NavDropdown.Item onClick={() => scrollToSection('ministry')}>Our Ministry</NavDropdown.Item>
-               <NavDropdown.Item onClick={() => scrollToSection('events')}>Events Gallery</NavDropdown.Item>
-               <NavDropdown.Item onClick={() => scrollToSection('services')}>Services & Programs</NavDropdown.Item>
-               <NavDropdown.Divider />
-               <NavDropdown.Item onClick={() => scrollToSection('infrastructure')}>Infrastructure</NavDropdown.Item>
-               <NavDropdown.Item onClick={() => scrollToSection('gallery')}>Photo Gallery</NavDropdown.Item>
-              </NavDropdown>
-            </Nav>
-          </Navbar.Collapse>
+          {/* LEFT: Branding Group */}
+          <div className="d-flex align-items-center">
+            <Navbar.Brand onClick={() => scrollToSection('home')} style={{cursor: 'pointer'}} className="d-flex align-items-center me-0">
+              <div className="d-flex align-items-center justify-content-center" style={{height:'55px', width:'50px'}}>
+                <img src={emblem} alt="National Emblem" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
+              </div>
+              <div className="border-start border-secondary mx-3 opacity-50 d-none d-md-block" style={{height: '40px'}}></div>
+              <div className="d-flex align-items-center justify-content-center me-3" style={{height:'55px', width:'55px'}}>
+                <img src={pyLogo} alt="Puducherry Logo" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
+              </div>
+              <div className="lh-1 d-none d-sm-block">
+                <h6 className="mb-0 fw-bold directorate-title" style={{fontSize: '1.2rem'}}>
+                  Directorate of Sports and Youth Affairs
+                </h6>
+                <small className="fw-bold directorate-subtitle">Puducherry</small>
+              </div>
+            </Navbar.Brand>
+          </div>
+
+          {/* RIGHT: Desktop Nav (5 items) + Grid Icon */}
+          <div className="d-flex align-items-center gap-2">
+            
+            {/* ONLY THESE 5 ARE VISIBLE ON THE HEADER (Desktop Only) */}
+            <div className="d-none d-lg-flex align-items-center gap-1 fw-bold">
+              <Nav.Link onClick={() => scrollToSection('home')} className="nav-link px-3">Home</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('about')} className="nav-link px-3">About Us</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('ministry')} className="nav-link px-3">Our Ministry</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('events')} className="nav-link px-3">Events</Nav.Link>
+              <Nav.Link onClick={() => scrollToSection('services')} className="nav-link px-3">Services</Nav.Link>
+            </div>
+
+            {/* THE MENU ICON (Grid Icon) - Stays pinned to the far right */}
+            <div 
+              className="ms-2 menu-circle-icon d-flex align-items-center justify-content-center" 
+              onClick={handleShow}
+              style={{cursor: 'pointer'}}
+            >
+              <i className="bi bi-grid-fill fs-5"></i>
+            </div>
+          </div>
+
+          {/* SIDE SLIDING MENU (OFFCANVAS) - ALL 7 ITEMS ARE HERE */}
+          <Offcanvas
+            show={showSlider}
+            onHide={handleClose}
+            placement="end"            
+            className="custom-sliding-menu"
+          >
+            <Offcanvas.Header closeButton className="border-bottom">
+              <Offcanvas.Title className="fw-bold text-primary">Explore Portal</Offcanvas.Title>
+            </Offcanvas.Header>
+            <Offcanvas.Body>
+              <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
+                <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Navigation</h6>
+                <Nav.Link onClick={() => scrollToSection('home')}>Home</Nav.Link>
+                <Nav.Link onClick={() => scrollToSection('about')}>About Us</Nav.Link>
+                <Nav.Link onClick={() => scrollToSection('ministry')}>Our Ministry</Nav.Link>
+                <Nav.Link onClick={() => scrollToSection('events')}>Events</Nav.Link>
+                <Nav.Link onClick={() => scrollToSection('services')}>Services</Nav.Link>
+                
+                {/* These 2 are ONLY inside the slider */}
+                <Nav.Link onClick={() => scrollToSection('infrastructure')}>Infrastructure</Nav.Link>
+                <Nav.Link onClick={() => scrollToSection('gallery')}>Photo Gallery</Nav.Link>
+              </Nav>
+            </Offcanvas.Body>
+          </Offcanvas>
         </Container>
       </Navbar>
     </header>

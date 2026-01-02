@@ -24,7 +24,8 @@ const Footer = () => {
       </div>
 
       {/* --- BLUE FOOTER CONTENT --- */}
-      <div className="footer-content text-white py-5">
+      {/* Changed py-5 to pt-5 and pb-0 to ensure background reaches the very bottom */}
+      <div className="footer-content text-white pt-5 pb-0">
         <Container fluid className="px-lg-5">
           <Row className="g-5">
             {/* Left Section: Contact Info */}
@@ -70,10 +71,10 @@ const Footer = () => {
             </Col>
           </Row>
 
-          <hr className="my-5 opacity-25" />
+          <hr className="mt-5 mb-4 opacity-25" />
 
-          {/* Copyright Section */}
-          <div className="text-center small opacity-75 pb-2">
+          {/* Copyright Section - Added pb-4 for padding that remains inside the blue area */}
+          <div className="text-center small opacity-75 pb-4 mb-0">
             © Designed by SV (Prototype)
           </div>
         </Container>

@@ -1,3 +1,17 @@
+/* Ensure the browser knows the full height available */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; 
+}
+
+/* This is the most important part for large monitors */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* Forces the app to be at least 100% of the screen height */
+}
+
 /* 1. Import DM Sans from Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
 
@@ -96,34 +110,56 @@ body {
   box-shadow: 0 4px 12px rgba(26, 35, 126, 0.3);
 }
 
-/* --- UPDATED DROPDOWN ICON STYLING --- */
+/* --- UPDATED DROPDOWN ICON STYLING (The Trigger) --- */
 .menu-circle-icon {
   background: transparent;
   color: var(--pdy-blue);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
   border: 2px solid var(--border-color) !important;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-/* Apply your specific gradient on hover */
 .menu-circle-icon:hover {
   background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
   color: #ffffff !important;
   border-color: transparent !important;
-  transform: rotate(90deg); /* Subtle fun rotation effect */
+  transform: rotate(90deg); 
   box-shadow: 0 4px 12px rgba(26, 35, 126, 0.3);
 }
 
-/* Ensure the icon color works in dark mode */
-[data-theme='dark'] .menu-circle-icon {
-  color: #f8f9fa;
-  border-color: rgba(255, 255, 255, 0.2) !important;
+/* --- SLIDING MENU LINK STYLING --- */
+.custom-sliding-menu {
+  width: 320px !important;
+  background-color: var(--navbar-bg) !important;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
 }
 
-/* Dropdown menu arrow removal (optional for cleaner look) */
-.custom-grid-dropdown .dropdown-toggle::after {
-  display: none !important;
+.slide-link {
+  color: var(--text-main) !important;
+  font-weight: 600 !important;
+  padding: 12px 20px !important;
+  border-radius: 10px;
+  margin: 0 10px;
+  transition: all 0.3s ease !important;
 }
+
+.slide-link:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: #ffffff !important;
+  transform: translateX(10px); /* Slides the link text slightly to the right */
+}
+
+/* Fix for the close button in dark mode */
+[data-theme='dark'] .custom-sliding-menu .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
 
 /* --- 7. HERO & GLASS CARD --- */
 .hero-stadium {
@@ -794,6 +830,8 @@ body {
 /* --- 14. FOOTER SECTION --- */
 .main-footer {
   background-color: #fff;
+  width: 100%;
+  margin-top: auto; /* Pushes footer to bottom */
 }
 
 /* LOGO STRIP */
@@ -816,15 +854,26 @@ body {
   transform: translateY(-5px);
 }
 
-/* BLUE CONTENT AREA */
+.content-wrapper {
+  flex: 1 0 auto; /* This tells the content to grow and push the footer down */
+}
+
+.main-footer {
+  flex-shrink: 0; /* Prevents the footer from squishing */
+  width: 100%;
+  background-color: #ffffff;
+}
+
 .footer-content {
-  background-color: #3b71ca; /* Your specific blue shade */
+  background-color: #3b71ca;
   background-image: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.1) 0%, transparent 40%),
                     radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.1) 0%, transparent 40%);
-  border-radius: 80px 80px 0 0; /* Curves at the top corners */
-  margin-top: -40px; /* Slight overlap with logo strip */
+  border-radius: 80px 80px 0 0 !important; /* Forces bottom to stay square */
+  margin-top: -40px; 
   position: relative;
   z-index: 5;
+  margin-bottom: 0 !important; /* Absolute zero at bottom */
+  padding-bottom: 40px; 
 }
 
 .footer-govt-logo {

@@ -21,19 +21,22 @@ function App() {
   return (
     <div className="App">
       <Header />
-      <Hero />
-      <AboutUs />
-      <Ministry />
-      <Events />
-      <Services />
-      <Infrastructure />
-      <PhotoGallery />
+      
+      {/* THIS WRAPPER IS THE KEY */}
+      <main className="content-wrapper">
+        <Hero />
+        <AboutUs />
+        <Ministry />
+        <Events />
+        <Services />
+        <Infrastructure />
+        <PhotoGallery />
+      </main>
+
       <Footer />
       <BackToTop />
 
-      {/* As we build more sections (About, Ministry), we just add them here */}
-      <div className="py-5 text-center text-muted">
-      </div>
+      {/* Remove that extra empty div at the bottom as it adds unnecessary height */}
     </div>
   );
 }
