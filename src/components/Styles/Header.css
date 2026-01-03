@@ -1,0 +1,101 @@
+
+.top-bar {
+  background: linear-gradient(to right, #ffeb3b, #ffb300); 
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.top-bar-btn {
+  background: none; border: none; padding: 2px 8px; color: white !important;
+  font-weight: 600; font-size: 0.9rem; text-decoration: none;
+  transition: all 0.3s ease; display: flex; align-items: center;
+}
+
+.top-bar-btn:hover {
+  background: rgba(255, 255, 255, 0.2); border-radius: 4px;
+  text-decoration: underline !important; text-underline-offset: 5px; text-decoration-thickness: 2px;
+}
+
+
+.main-navbar-custom {
+  background-color: var(--navbar-bg) !important;
+  transition: background-color 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.directorate-title {
+  color: var(--text-main) !important;
+  transition: color 0.8s ease;
+}
+
+.directorate-subtitle {
+  color: #212529;
+  display: block; transition: color 0.8s ease;
+}
+
+[data-theme='dark'] .directorate-subtitle {
+  color: #adb5bd !important;
+}
+
+.nav-link {
+  background: transparent !important; color: var(--text-main) !important;
+  font-weight: 600; padding: 8px 20px !important; border-radius: 8px; 
+  transition: all 0.3s ease-in-out; border: none !important;
+}
+
+.nav-link:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: #ffffff !important; transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 35, 126, 0.3);
+}
+
+/* --- UPDATED DROPDOWN ICON STYLING (The Trigger) --- */
+.menu-circle-icon {
+  background: transparent;
+  color: var(--pdy-blue);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--border-color) !important;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-circle-icon:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: #ffffff !important;
+  border-color: transparent !important;
+  transform: rotate(90deg); 
+  box-shadow: 0 4px 12px rgba(26, 35, 126, 0.3);
+}
+
+/* --- SLIDING MENU LINK STYLING --- */
+.custom-sliding-menu {
+  width: 320px !important;
+  background-color: var(--navbar-bg) !important;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.slide-link {
+  color: var(--text-main) !important;
+  font-weight: 600 !important;
+  padding: 12px 20px !important;
+  border-radius: 10px;
+  margin: 0 10px;
+  transition: all 0.3s ease !important;
+}
+
+.slide-link:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: #ffffff !important;
+  transform: translateX(10px); /* Slides the link text slightly to the right */
+}
+
+/* Fix for the close button in dark mode */
+[data-theme='dark'] .custom-sliding-menu .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}

@@ -1,30 +1,48 @@
 import React, { useState } from 'react'; 
 import { Navbar, Nav, Container, Offcanvas } from 'react-bootstrap';
-import indianFlag from '../Images/Flag_of_India.svg';
-import emblem from '../Images/indian_emblem.png'; 
-import pyLogo from '../Images/PY-Logo.png';
+import { Link, useNavigate, useLocation } from 'react-router-dom';
+import indianFlag from './Images/Flag_of_India.svg';
+import emblem from './Images/indian_emblem.png';
+import pyLogo from './Images/PY-Logo.png';
+import '../Styles/Header.css';
 
 const Header = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [showSlider, setShowSlider] = useState(false);
+  
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const handleClose = () => setShowSlider(false);
   const handleShow = () => setShowSlider(true);
 
+  // --- THEME TOGGLE ---
   const toggleTheme = () => {
     const newTheme = !isDarkMode;
     setIsDarkMode(newTheme);
     document.documentElement.setAttribute('data-theme', newTheme ? 'dark' : 'light');
   };
 
-  const scrollToSection = (id) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+  // --- NAVIGATION LOGIC ---
+  /**
+   * If the user is on the About page, we navigate to Home first, 
+   * then wait a brief moment for the DOM to load before scrolling.
+   */
+  const handleSectionClick = (id) => {
+    if (location.pathname !== '/') {
+      navigate('/');
+      setTimeout(() => {
+        const element = document.getElementById(id);
+        if (element) element.scrollIntoView({ behavior: 'smooth' });
+      }, 100);
+    } else {
+      const element = document.getElementById(id);
+      if (element) element.scrollIntoView({ behavior: 'smooth' });
     }
-    handleClose(); 
+    handleClose();
   };
 
+  // --- ACCESSIBILITY FUNCTIONS ---
   const setFontSize = (size) => {
     document.documentElement.style.fontSize = size;
   };
@@ -85,7 +103,7 @@ const Header = () => {
           
           {/* LEFT: Branding Group */}
           <div className="d-flex align-items-center">
-            <Navbar.Brand onClick={() => scrollToSection('home')} style={{cursor: 'pointer'}} className="d-flex align-items-center me-0">
+            <Navbar.Brand as={Link} to="/" className="d-flex align-items-center me-0">
               <div className="d-flex align-items-center justify-content-center" style={{height:'55px', width:'50px'}}>
                 <img src={emblem} alt="National Emblem" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
               </div>
@@ -102,19 +120,20 @@ const Header = () => {
             </Navbar.Brand>
           </div>
 
-          {/* RIGHT: Desktop Nav (5 items) + Grid Icon */}
+          {/* RIGHT: Desktop Nav */}
           <div className="d-flex align-items-center gap-2">
-            
-            {/* ONLY THESE 5 ARE VISIBLE ON THE HEADER (Desktop Only) */}
             <div className="d-none d-lg-flex align-items-center gap-1 fw-bold">
-              <Nav.Link onClick={() => scrollToSection('home')} className="nav-link px-3">Home</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('about')} className="nav-link px-3">About Us</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('ministry')} className="nav-link px-3">Services</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('events')} className="nav-link px-3">SDAP</Nav.Link>
-              <Nav.Link onClick={() => scrollToSection('services')} className="nav-link px-3">Infrastructure</Nav.Link>
+              <Nav.Link as={Link} to="/" className="nav-link px-3">Home</Nav.Link>
+              
+              {/* Navigate to the Separate About Us Page */}
+              <Nav.Link as={Link} to="/about" className="nav-link px-3">About Us</Nav.Link>
+              
+              <Nav.Link onClick={() => handleSectionClick('services')} className="nav-link px-3">Services</Nav.Link>
+              <Nav.Link onClick={() => handleSectionClick('events')} className="nav-link px-3">SDAP</Nav.Link>
+              <Nav.Link onClick={() => handleSectionClick('infrastructure')} className="nav-link px-3">Infrastructure</Nav.Link>
             </div>
 
-            {/* THE MENU ICON (Grid Icon) - Stays pinned to the far right */}
+            {/* THE MENU ICON (Grid Icon) */}
             <div 
               className="ms-2 menu-circle-icon d-flex align-items-center justify-content-center" 
               onClick={handleShow}
@@ -124,7 +143,7 @@ const Header = () => {
             </div>
           </div>
 
-          {/* SIDE SLIDING MENU (OFFCANVAS) - ALL 7 ITEMS ARE HERE */}
+          {/* SIDE SLIDING MENU (OFFCANVAS) */}
           <Offcanvas
             show={showSlider}
             onHide={handleClose}
@@ -137,15 +156,16 @@ const Header = () => {
             <Offcanvas.Body>
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
                 <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Navigation</h6>
-                <Nav.Link onClick={() => scrollToSection('home')}>Home</Nav.Link>
-                <Nav.Link onClick={() => scrollToSection('about')}>About Us</Nav.Link>
-                <Nav.Link onClick={() => scrollToSection('ministry')}>Our Ministry</Nav.Link>
-                <Nav.Link onClick={() => scrollToSection('events')}>Events</Nav.Link>
-                <Nav.Link onClick={() => scrollToSection('services')}>Services</Nav.Link>
+                <Nav.Link as={Link} to="/" onClick={handleClose}>Home</Nav.Link>
                 
-                {/* These 2 are ONLY inside the slider */}
-                <Nav.Link onClick={() => scrollToSection('infrastructure')}>Infrastructure</Nav.Link>
-                <Nav.Link onClick={() => scrollToSection('gallery')}>Photo Gallery</Nav.Link>
+                {/* Dedicated Page Link */}
+                <Nav.Link as={Link} to="/about" onClick={handleClose}>About Us</Nav.Link>
+                
+                <Nav.Link onClick={() => handleSectionClick('ministry')}>Our Ministry</Nav.Link>
+                <Nav.Link onClick={() => handleSectionClick('events')}>Events</Nav.Link>
+                <Nav.Link onClick={() => handleSectionClick('services')}>Services</Nav.Link>
+                <Nav.Link onClick={() => handleSectionClick('infrastructure')}>Infrastructure</Nav.Link>
+                <Nav.Link onClick={() => handleSectionClick('gallery')}>Photo Gallery</Nav.Link>
               </Nav>
             </Offcanvas.Body>
           </Offcanvas>

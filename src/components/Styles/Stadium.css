@@ -1,0 +1,66 @@
+.hero-stadium {
+  min-height: 87vh;
+  display: flex;
+  align-items: center; 
+  padding: 60px 60px;
+  position: relative;
+  background-attachment: scroll; 
+  background-size: cover;
+  background-position: center -150px; /* Your manual alignment */
+  width: 100%;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.glass-card {
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 1.5rem;
+  padding: 2rem;
+  width: 100%;
+  max-width: 700px;
+  box-shadow: 0 10px 40px 0 rgba(0, 0, 0, 0.4);
+  transition: all 0.4s ease-in-out;
+}
+
+/* --- MORE/LESS TOGGLE BUTTON FIX --- */
+.more-toggle-btn {
+  color: #ffb300 !important;
+  font-weight: 700;
+  font-size: 0.9rem;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: none !important;
+  transition: color 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+}
+
+.more-toggle-btn:hover {
+  color: #ffffff !important;
+  text-decoration: underline !important;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 2px;
+}
+
+/* --- BELL ANIMATION --- */
+.bell-icon {
+  display: inline-block;
+  font-size: 1.2rem;
+  margin-right: 10px;
+  color: #ffb300;
+  animation: ring 2.5s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+@keyframes ring {
+  0%, 100% { transform: rotate(0); }
+  5% { transform: rotate(20deg); }
+  10% { transform: rotate(-20deg); }
+  15% { transform: rotate(15deg); }
+  20% { transform: rotate(-15deg); }
+}

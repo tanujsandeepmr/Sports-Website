@@ -1,9 +1,10 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
-import infra1 from '../Images/Infrapic1.jpeg'; 
-import infra2 from '../Images/Infrapic2.jpg'; 
-import infra3 from '../Images/Infrapic3.avif'; 
-import infra4 from '../Images/Infrapic4.png'; 
+import infra1 from './Images/Infrapic1.jpeg'; 
+import infra2 from './Images/Infrapic2.jpg'; 
+import infra3 from './Images/Infrapic3.avif'; 
+import infra4 from './Images/Infrapic4.png'; 
+import '../Styles/Infrastructure.css';
 
 const Infrastructure = () => {
   const [isVisible, setIsVisible] = useState(false);

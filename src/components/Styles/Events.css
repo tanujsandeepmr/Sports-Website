@@ -1,0 +1,182 @@
+.events-section {
+  background-color: var(--site-bg);
+  padding: 100px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.slider-wrapper {
+  position: relative;
+  padding: 0 10px;
+}
+
+/* CARDS */
+.event-card {
+  background: linear-gradient(135deg, #311b92 0%, #512da8 100%);
+  color: white;
+  padding: 40px 25px;
+  border-radius: 8px;
+  height: 280px; /* Fixed height for uniformity */
+  position: relative;
+  overflow: hidden;
+  border-left: 5px solid #ffb300; /* Use your gold theme color */
+  transition: all 0.3s ease;
+}
+
+.event-day {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #ffb300;
+  line-height: 1;
+}
+
+/* ARROWS */
+.slider-arrow {
+  position: absolute;
+  top: 40%;
+  font-size: 2.8rem;
+  color: #311b92;
+  cursor: pointer;
+  z-index: 100;
+  transition: transform 0.2s, color 0.2s;
+}
+
+.slider-arrow:hover {
+  color: #ffb300;
+  transform: scale(1.1);
+}
+
+.slider-arrow.left { left: -50px; }
+.slider-arrow.right { right: -50px; }
+
+/* LINE PAGINATION */
+.custom-pagination {
+  gap: 12px;
+}
+
+.slider-dot {
+  width: 50px !important; /* Width of the line */
+  height: 4px !important;
+  background-color: #e0e0e0 !important;
+  border-radius: 2px !important;
+  display: inline-block;
+  cursor: pointer;
+  opacity: 1 !important;
+  transition: background-color 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #311b92 !important;
+  width: 70px !important; /* Make active line slightly longer */
+}
+
+/* Hide arrows on mobile to prevent overflow */
+@media (max-width: 1200px) {
+  .slider-arrow { display: none; }
+}
+
+/* --- VIEW ALL BUTTON ENHANCEMENT --- */
+.btn-view-all {
+  background-color: #ffd54f !important;
+  border: none !important;
+  color: #1a237e !important; /* Dark blue text for better contrast */
+  font-weight: 700 !important;
+  padding: 8px 25px !important;
+  border-radius: 8px !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer;
+}
+
+.btn-view-all:hover {
+  background-color: #ffca28 !important; /* Slightly darker gold */
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+/* --- DARK MODE CLOSE BUTTON ONLY --- */
+[data-theme='dark'] .btn-close {
+  /* This inverts the black icon to white in dark mode */
+  filter: invert(1) grayscale(100%) brightness(200%);
+  opacity: 1;
+}
+
+/* Ensure header text color adapts in dark mode */
+[data-theme='dark'] .text-navy { 
+  color: #ffffff !important; 
+}
+
+/* --- UNIQUE FUN MODAL STYLES --- */
+.fun-modal-content {
+  background: #f8f9ff !important;
+  border-radius: 40px !important;
+  border: none !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
+}
+
+[data-theme='dark'] .fun-modal-content {
+  background: #121212 !important;
+}
+
+.fun-modal-header {
+  padding: 40px 40px 20px !important;
+}
+
+.text-navy { color: #1a237e; }
+.fw-black { font-weight: 900; }
+.letter-spacing-2 { letter-spacing: 2px; }
+
+/* FUN CARDS */
+.fun-card {
+  position: relative;
+  padding: 30px;
+  border-radius: 25px;
+  height: 100%;
+  color: white;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+}
+
+.fun-card:hover {
+  transform: translateY(-10px) rotate(1deg);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+}
+
+/* Color Rotation Logic */
+.color-scheme-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); } /* Purple/Blue */
+.color-scheme-2 { background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #6d2222; } /* Pink */
+.color-scheme-3 { background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); } /* Green */
+.color-scheme-4 { background: linear-gradient(135deg, #fc466b 0%, #3f5efb 100%); } /* Cosmic */
+
+.fun-card-glass {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+.fun-date-pill {
+  background: rgba(255, 255, 255, 0.2);
+  width: fit-content;
+  padding: 10px 18px;
+  border-radius: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.fun-date-pill .m { display: block; font-size: 0.75rem; font-weight: 800; opacity: 0.8; }
+.fun-date-pill .d { display: block; font-size: 1.6rem; font-weight: 900; line-height: 1; }
+
+.fun-content h5 { line-height: 1.3; margin-bottom: 12px; }
+
+.fun-icon-bg {
+  position: absolute;
+  bottom: -15px;
+  right: -10px;
+  font-size: 5rem;
+  opacity: 0.1;
+  transform: rotate(-15deg);
+} 

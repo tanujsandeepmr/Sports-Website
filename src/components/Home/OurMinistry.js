@@ -1,8 +1,9 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import gov1 from '../Images/Lieu_Gov.jpeg';
-import gov2 from '../Images/CM.avif';
-import gov3 from '../Images/Sport_Min.jpeg';
+import gov1 from './Images/Lieu_Gov.jpeg';
+import gov2 from './Images/CM.avif';
+import gov3 from './Images/Sport_Min.jpeg';
+import '../Styles/OurMinistry.css';
 
 const Ministry = () => {
   const [isVisible, setIsVisible] = useState(false);

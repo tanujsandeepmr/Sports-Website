@@ -1,9 +1,10 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
-import gallery1 from '../Images/gallery1.avif'; 
-import gallery2 from '../Images/gallery2.jpg'; 
-import gallery3 from '../Images/gallery3.jpg'; 
-import gallery4 from '../Images/gallery4.avif'; 
+import gallery1 from './Images/gallery1.avif'; 
+import gallery2 from './Images/gallery2.jpg'; 
+import gallery3 from './Images/gallery3.jpg'; 
+import gallery4 from './Images/gallery4.avif'; 
+import '../Styles/PhotoGallery.css';
 
 const PhotoGallery = () => {
   const [isVisible, setIsVisible] = useState(false);

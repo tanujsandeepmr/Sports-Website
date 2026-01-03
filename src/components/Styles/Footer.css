@@ -1,0 +1,83 @@
+/* The outer wrapper must be pure white to prevent grey bleed */
+.main-footer {
+  width: 100%;
+  margin-top: auto;
+  background-color: #ffffff !important; /* Force pure white */
+  flex-shrink: 0;
+  position: relative;
+  z-index: 10; /* Ensures it stays above the App background overlay */
+}
+
+/* LOGO STRIP (The top bar with partner logos) */
+.logo-strip {
+  background-color: #ffffff !important;
+  padding: 30px 0; /* Added vertical padding for better spacing */
+  border-top: 1px solid #f0f0f0;
+}
+
+.partner-logo {
+  height: 60px;
+  max-width: 100%;
+  object-fit: contain;
+  /* If you want them in color, comment out the filter line below */
+  filter: grayscale(100%); 
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.partner-logo:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+  transform: translateY(-5px);
+}
+
+/* BLUE CONTENT SECTION */
+.footer-content {
+  background-color: #292da6 !important; /* Your specific blue */
+  background-image: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
+                    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 40%);
+  /* Removed the negative margin-top to stop the "grey overlap" feel */
+  margin-top: 0 !important; 
+  padding: 60px 0 40px 0;
+  position: relative;
+  z-index: 5;
+  color: white;
+}
+
+.footer-govt-logo {
+  height: 65px;
+  background: white;
+  padding: 8px;
+  border-radius: 10px;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.8;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.footer-links a:hover {
+  opacity: 1;
+  text-decoration: none;
+  padding-left: 5px; /* Slight move on hover */
+}
+
+.visitor-badge {
+  background-color: #ffca28;
+  color: #1a237e;
+  font-weight: 700;
+  padding: 8px 20px;
+  border-radius: 50px;
+  display: inline-block;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .logo-strip { padding: 20px 0; }
+  .partner-logo { height: 40px; margin: 10px 0; }
+  .footer-content { padding: 40px 20px; }
+}

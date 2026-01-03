@@ -1,22 +1,33 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
+import { useNavigate } from 'react-router-dom'; // Added for the button navigation
+
 // Ensure these paths match your actual folder structure
-import about1 from '../Images/About_Us_Pic1.webp'; 
-import about2 from '../Images/About_Us_Pic2.jpeg';
-import about3 from '../Images/About_Us_Pic3.jpeg';
+import about1 from './Images/About_Us_Pic1.webp'; 
+import about2 from './Images/About_Us_Pic2.jpeg';
+import about3 from './Images/About_Us_Pic3.jpeg';
+
+import '../Styles/AboutUs.css';
 
 const AboutUs = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef(null);
+  const navigate = useNavigate(); // Hook to handle page switching
 
   useEffect(() => {
     const observer = new IntersectionObserver(
       ([entry]) => {
+        // Trigger animation if the section is even 10% visible
         if (entry.isIntersecting) {
           setIsVisible(true);
+          // Optional: once it's visible, we can stop observing
+          observer.unobserve(entry.target);
         }
       },
-      { threshold: 0.2 } // Animation triggers when 20% of the section is visible
+      { 
+        threshold: 0.1, // More sensitive threshold
+        rootMargin: "0px 0px -50px 0px" // Triggers slightly before it enters viewport
+      }
     );
 
     if (sectionRef.current) {
@@ -27,14 +38,13 @@ const AboutUs = () => {
   }, []);
 
   return (
-    <section id="about"className="about-section overflow-hidden" ref={sectionRef}>
+    <section id="about" className="about-section overflow-hidden" ref={sectionRef}>
       <Container fluid className="px-lg-5">
         <Row className="align-items-center g-5">
           
           {/* LEFT CONTENT - Slides in from Left */}
           <Col lg={6} className={`reveal-left ${isVisible ? 'active' : ''}`}>
             <div className="about-content">
-              {/* Header styled exactly like Our Ministry */}
               <div className="d-flex align-items-center mb-3">
                 <div className="title-line-blue"></div>
                 <span className="about-tag ms-3 fw-bold">ABOUT US</span>
@@ -55,7 +65,11 @@ const AboutUs = () => {
                 International and National Level sports events.
               </p>
               
-              <button className="btn-know-more">
+              {/* Updated button to navigate to the new dedicated About page */}
+              <button 
+                className="btn-know-more"
+                onClick={() => navigate('/about')}
+              >
                 Know More
               </button>
             </div>

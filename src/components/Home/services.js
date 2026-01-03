@@ -1,7 +1,8 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
-import servicesMain from '../Images/Services.jpg';
-import servicesBg from '../Images/Servicesbg.jpg'; 
+import servicesMain from './Images/Services.jpg';
+import servicesBg from './Images/Servicesbg.jpg'; 
+import '../Styles/services.css';
 
 const Services = () => {
   const [isVisible, setIsVisible] = useState(false);

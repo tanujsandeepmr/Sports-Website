@@ -1,11 +1,12 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import logo1 from '../Images/makeinindia.jpeg';
-import logo2 from '../Images/india.gov.in.png';
-import logo3 from '../Images/NIC.png';
-import logo4 from '../Images/minisofelec.jpeg';
-import logo5 from '../Images/G2O.png';
-import govtLogo from '../Images/PY-Logo.png'; 
+import logo1 from './Images/makeinindia.jpeg';
+import logo2 from './Images/india.gov.in.png';
+import logo3 from './Images/NIC.png';
+import logo4 from './Images/minisofelec.jpeg';
+import logo5 from './Images/G2O.png';
+import govtLogo from './Images/PY-Logo.png';
+import '../Styles/Footer.css';
 
 const Footer = () => {
   return (

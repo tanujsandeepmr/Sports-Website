@@ -1,43 +1,63 @@
-import React from 'react';
+import React, { useEffect } from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 
+// Layout Components
+import Header from './components/Home/Header';
+import Footer from './components/Home/Footer';
 
 
-// Ensure there is no extra "/Components" in the middle of the path
-import Header from './components/Header';
-import Hero from './components/Hero';
-import AboutUs from './components/AboutUs';
-import Ministry from './components/OurMinistry';
-import Events from './components/Events';
-import Services from './components/services';
-import Infrastructure from './components/Infrastructure';
-import PhotoGallery from './components/PhotoGallery';
-import Footer from './components/Footer';
-import BackToTop from './components/Backtotop';
+// Pages
+import Home from './components/Home/Homepage';
+import AboutPage from './components/About_Us/About_Us_Page';
+
+/**
+ * ScrollToTop Utility:
+ * Automatically scrolls the window to the top whenever the URL path changes.
+ */
+function ScrollToTop() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
+  return null;
+}
 
 function App() {
   return (
-    <div className="App">
-      <Header />
-      
-      {/* THIS WRAPPER IS THE KEY */}
-      <main className="content-wrapper">
-        <Hero />
-        <AboutUs />
-        <Ministry />
-        <Events />
-        <Services />
-        <Infrastructure />
-        <PhotoGallery />
-      </main>
+    <Router>
+      {/* 1. Reset scroll position on route change */}
+      <ScrollToTop /> 
 
-      <Footer />
-      <BackToTop />
+      <div className="App">
+        {/* 2. Persistent Header */}
+        <Header />
+        
+        <main className="content-wrapper">
+          <Routes>
+            {/* Main Landing Page */}
+            <Route path="/" element={<Home />} />
+            
+            {/* Dedicated About Us Page */}
+            <Route path="/about" element={<AboutPage />} />           
+            
+            {/* Fallback for events link */}
+            <Route path="/all-events" element={<Home />} />
+            
+            {/* Redirect any unknown routes to Home */}
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        </main>
 
-      {/* Remove that extra empty div at the bottom as it adds unnecessary height */}
-    </div>
+        {/* 3. Persistent Footer and Layout Utilities */}
+        <Footer />   
+        
+      </div>
+    </Router>
   );
 }
 

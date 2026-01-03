@@ -1,0 +1,83 @@
+/* --- ENTRANCE ANIMATIONS BASE --- */
+.reveal-left, .reveal-right {
+  opacity: 0;
+  will-change: transform, opacity;
+  transition: all 1s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.reveal-left { transform: translateX(-100px); }
+.reveal-right { transform: translateX(100px); }
+
+/* The .active class added by JavaScript */
+.reveal-left.active,
+.reveal-right.active {
+  opacity: 1 !important;
+  transform: translateX(0) !important;
+}
+
+/* --- SECTION STYLING --- */
+.about-section {
+  position: relative;
+  z-index: 10;
+  background-color: var(--site-bg) !important;
+  min-height: 100vh; 
+  padding: 100px 0; 
+  overflow-x: hidden; /* Prevents scrollbars during animation */
+}
+
+.title-line-blue {
+  width: 60px;
+  height: 4px;
+  background-color: #dfbf0e;
+  border-radius: 2px;
+}
+
+.about-tag {
+  letter-spacing: 2px;
+  font-size: 1.1rem;
+  color: #dfbf0e;
+  text-transform: uppercase;
+}
+
+.text-gradient {
+  background: linear-gradient(to right, #4292c7, #061ebdd0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.about-description {
+  color: var(--text-main);
+  opacity: 0.8;
+  font-size: 1.15rem;
+  line-height: 1.9;
+  max-width: 95%;
+  margin-bottom: 3rem !important;
+}
+
+/* --- IMAGE GRID --- */
+.main-about-img, .sub-about-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.main-about-img { height: 350px; }
+.sub-about-img { height: 250px; }
+
+/* --- KNOW MORE BUTTON --- */
+.btn-know-more {
+  background: transparent;
+  border: 1px solid #ffb300;
+  color: #ffb300;
+  padding: 10px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-know-more:hover {
+  background: #ffb300;
+  color: #fff;
+}

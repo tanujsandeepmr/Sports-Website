@@ -1,0 +1,103 @@
+.services-section {
+  padding: 100px 0;
+  position: relative;
+  z-index: 10;
+  background-color: #f8f9fa !important; /* Locks background color */
+}
+
+/* Force all text to stay dark */
+.services-section .services-main-title,
+.services-section .service-title,
+.services-section .section-tag,
+.services-section .service-desc {
+  color: #212529 !important; 
+}
+
+.services-section .title-line-blue {
+  width: 60px;
+  height: 4px;
+  background-color: #3b71ca !important;
+}
+
+/* Glass Card - Forced to stay light in Dark Mode */
+.service-glass-card {
+  background: rgba(255, 255, 255, 0.8) !important; 
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  border-radius: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+}
+
+[data-theme='dark'] .service-glass-card {
+  background: rgba(255, 255, 255, 0.8) !important;
+  border: 1px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+.service-glass-card:hover {
+  transform: translateX(15px);
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+/* Fix for Icons */
+.service-icon-box {
+  width: 70px;
+  height: 70px;
+  min-width: 70px;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  opacity: 1 !important;
+}
+
+.service-icon-box i {
+  color: #ffffff !important; /* Icons stay white */
+  font-size: 2rem !important;
+}
+
+.service-title {
+  font-size: 1.35rem;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.service-desc {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Button Styling */
+.btn-learn-more-small {
+  background: #7c4dff !important;
+  border: none !important;
+  color: #fff !important;
+  font-size: 0.75rem !important;
+  padding: 8px 18px !important;
+  border-radius: 50px !important;
+  font-weight: 600 !important;
+}
+
+/* Floating Shapes in Cards */
+.service-decor-circle {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  right: -50px;
+  bottom: -50px;
+  opacity: 0.4 !important;
+  z-index: 0;
+  filter: blur(30px);
+}
+
+.services-image-container img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 20px;
+}
