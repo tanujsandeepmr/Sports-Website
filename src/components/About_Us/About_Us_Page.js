@@ -1,14 +1,28 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
+import { motion } from 'framer-motion'; // Import motion
 import './About_Us_Page.css'; 
 
 const AboutPage = () => {
+  // Define the transition variants
+  const pageVariants = {
+    initial: { opacity: 0, x: -40 }, // Starts slightly to the left
+    animate: { opacity: 1, x: 0 },   // Slides into position
+    exit: { opacity: 0, x: 40 }      // Slides out to the right
+  };
+
   return (
-    <div className="about-page-wrapper">
+    <motion.div 
+      className="about-page-wrapper"
+      variants={pageVariants}
+      initial="initial"
+      animate="animate"
+      exit="exit"
+      transition={{ duration: 0.6, ease: "easeOut" }}
+    >
       <Container>
         <Row className="mb-4">
           <Col md={10} lg={8}>
-            {/* "text-start" moves the heading to the left */}
             <h1 className="about-heading-minimal">About Us</h1>
             
             <div className="about-text-minimal">
@@ -26,7 +40,7 @@ const AboutPage = () => {
           </Col>
         </Row>
       </Container>
-    </div>
+    </motion.div>
   );
 };
 

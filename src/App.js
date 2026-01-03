@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import { AnimatePresence } from 'framer-motion'; // Added for transitions
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
@@ -27,35 +28,45 @@ function ScrollToTop() {
   return null;
 }
 
+/**
+ * AnimatedRoutes Component:
+ * Necessary to use useLocation() inside AnimatePresence.
+ */
+function AnimatedRoutes() {
+  const location = useLocation();
+
+  return (
+    <AnimatePresence mode="wait">
+      <Routes location={location} key={location.pathname}>
+        {/* Main Landing Page */}
+        <Route path="/" element={<Home />} />
+        
+        {/* Dedicated About Us Page */}
+        <Route path="/about" element={<AboutPage />} />           
+        
+        {/* Fallback for events link */}
+        <Route path="/all-events" element={<Home />} />
+        
+        {/* Redirect any unknown routes to Home */}
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </AnimatePresence>
+  );
+}
+
 function App() {
   return (
     <Router>
-      {/* 1. Reset scroll position on route change */}
       <ScrollToTop /> 
 
       <div className="App">
-        {/* 2. Persistent Header */}
         <Header />
         
         <main className="content-wrapper">
-          <Routes>
-            {/* Main Landing Page */}
-            <Route path="/" element={<Home />} />
-            
-            {/* Dedicated About Us Page */}
-            <Route path="/about" element={<AboutPage />} />           
-            
-            {/* Fallback for events link */}
-            <Route path="/all-events" element={<Home />} />
-            
-            {/* Redirect any unknown routes to Home */}
-            <Route path="*" element={<Navigate to="/" replace />} />
-          </Routes>
+          <AnimatedRoutes />
         </main>
 
-        {/* 3. Persistent Footer and Layout Utilities */}
-        <Footer />   
-        
+        <Footer />
       </div>
     </Router>
   );

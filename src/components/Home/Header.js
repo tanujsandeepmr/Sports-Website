@@ -1,6 +1,7 @@
 import React, { useState } from 'react'; 
 import { Navbar, Nav, Container, Offcanvas } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion'; // Added for icon morphing
 import indianFlag from './Images/Flag_of_India.svg';
 import emblem from './Images/indian_emblem.png';
 import pyLogo from './Images/PY-Logo.png';
@@ -16,18 +17,45 @@ const Header = () => {
   const handleClose = () => setShowSlider(false);
   const handleShow = () => setShowSlider(true);
 
-  // --- THEME TOGGLE ---
-  const toggleTheme = () => {
-    const newTheme = !isDarkMode;
-    setIsDarkMode(newTheme);
-    document.documentElement.setAttribute('data-theme', newTheme ? 'dark' : 'light');
+  // --- THEME TOGGLE WITH CIRCLE CLIP MASK ---
+  const toggleTheme = (event) => {
+    const x = event.clientX;
+    const y = event.clientY;
+
+    const performToggle = () => {
+      const newTheme = !isDarkMode;
+      setIsDarkMode(newTheme);
+      document.documentElement.setAttribute('data-theme', newTheme ? 'dark' : 'light');
+    };
+
+    // Fallback for browsers that don't support View Transition API
+    if (!document.startViewTransition) {
+      performToggle();
+      return;
+    }
+
+    // Start the View Transition
+    const transition = document.startViewTransition(() => performToggle());
+
+    // Create the circle expansion animation
+    transition.ready.then(() => {
+      document.documentElement.animate(
+        {
+          clipPath: [
+            `circle(0px at ${x}px ${y}px)`,
+            `circle(150% at ${x}px ${y}px)`,
+          ],
+        },
+        {
+          duration: 500,
+          easing: 'ease-in-out',
+          pseudoElement: '::view-transition-new(root)',
+        }
+      );
+    });
   };
 
   // --- NAVIGATION LOGIC ---
-  /**
-   * If the user is on the About page, we navigate to Home first, 
-   * then wait a brief moment for the DOM to load before scrolling.
-   */
   const handleSectionClick = (id) => {
     if (location.pathname !== '/') {
       navigate('/');
@@ -87,9 +115,25 @@ const Header = () => {
               <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => setFontSize('16px')}>A</button> 
               <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => setFontSize('20px')}>A+</button>
             </div>
+            
+            {/* THEME TOGGLE WITH SVG MORPHING */}
             <div className="border-start border-white px-3 h-100 d-flex align-items-center">
-              <button onClick={toggleTheme} className="top-bar-btn border-0 bg-transparent text-white d-flex align-items-center" style={{ outline: 'none' }}>
-                {isDarkMode ? <i className="bi bi-sun-fill fs-5"></i> : <i className="bi bi-moon-stars-fill fs-6"></i>}
+              <button onClick={toggleTheme} className="top-bar-btn border-0 bg-transparent text-white d-flex align-items-center" style={{ outline: 'none', width: '30px', overflow: 'hidden' }}>
+                <AnimatePresence mode="wait" initial={false}>
+                  <motion.div
+                    key={isDarkMode ? "moon" : "sun"}
+                    initial={{ y: -20, opacity: 0, rotate: -90 }}
+                    animate={{ y: 0, opacity: 1, rotate: 0 }}
+                    exit={{ y: 20, opacity: 0, rotate: 90 }}
+                    transition={{ duration: 0.3, ease: "easeInOut" }}
+                  >
+                    {isDarkMode ? (
+                      <i className="bi bi-moon-stars-fill fs-6"></i>
+                    ) : (
+                      <i className="bi bi-sun-fill fs-5"></i>
+                    )}
+                  </motion.div>
+                </AnimatePresence>
               </button>
             </div>
             <span className="small fw-bold text-white">English ▾</span>
@@ -124,10 +168,7 @@ const Header = () => {
           <div className="d-flex align-items-center gap-2">
             <div className="d-none d-lg-flex align-items-center gap-1 fw-bold">
               <Nav.Link as={Link} to="/" className="nav-link px-3">Home</Nav.Link>
-              
-              {/* Navigate to the Separate About Us Page */}
               <Nav.Link as={Link} to="/about" className="nav-link px-3">About Us</Nav.Link>
-              
               <Nav.Link onClick={() => handleSectionClick('services')} className="nav-link px-3">Services</Nav.Link>
               <Nav.Link onClick={() => handleSectionClick('events')} className="nav-link px-3">SDAP</Nav.Link>
               <Nav.Link onClick={() => handleSectionClick('infrastructure')} className="nav-link px-3">Infrastructure</Nav.Link>
@@ -157,10 +198,7 @@ const Header = () => {
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
                 <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Navigation</h6>
                 <Nav.Link as={Link} to="/" onClick={handleClose}>Home</Nav.Link>
-                
-                {/* Dedicated Page Link */}
                 <Nav.Link as={Link} to="/about" onClick={handleClose}>About Us</Nav.Link>
-                
                 <Nav.Link onClick={() => handleSectionClick('ministry')}>Our Ministry</Nav.Link>
                 <Nav.Link onClick={() => handleSectionClick('events')}>Events</Nav.Link>
                 <Nav.Link onClick={() => handleSectionClick('services')}>Services</Nav.Link>
