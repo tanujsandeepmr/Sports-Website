@@ -1,20 +1,29 @@
 /* ==========================================================================
    1. CORE LAYOUT & SCROLLING
    ========================================================================== */
-html, body {
+html {
   margin: 0;
   padding: 0;
-  height: 100%;
-  /* Prevents horizontal scrollbars during side-sliding animations */
-  overflow-x: hidden; 
-  /* Enables smooth scrolling for internal #anchor links */
+  /* CHANGE: Removed height: 100% to allow window scroll detection */
+  height: auto; 
   scroll-behavior: smooth; 
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* CHANGE: Changed height: 100% to min-height: 100vh */
+  min-height: 100vh;
+  height: auto; 
+  overflow-x: hidden; 
 }
 
 #root {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  /* Ensure the root doesn't trap the scroll */
+  height: auto; 
 }
 
 /* ==========================================================================
@@ -48,7 +57,6 @@ html, body {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  /* Fixed background parallax effect */
   background-image: url('./components/Home/Images/BG-img.webp'); 
   background-size: cover;
   background-position: center;
@@ -66,7 +74,7 @@ html, body {
   height: 100%;
   background-color: rgba(0, 0, 0, 0.4); 
   z-index: 0;
-  pointer-events: none; /* Allows clicks to pass through to sections */
+  pointer-events: none;
 }
 
 /* ==========================================================================
@@ -80,20 +88,18 @@ body {
 }
 
 main.content-wrapper {
-  flex: 1 0 auto; /* Pushes footer to the bottom of the page */
+  flex: 1 0 auto;
   position: relative;
-  z-index: 2; /* Sits above the background overlay */
+  z-index: 2;
   width: 100%;
   display: flex;
   flex-direction: column;
-  overflow-x: hidden;
+  /* Removed overflow-x here to prevent scroll trapping */
 }
 
 /* ==========================================================================
    5. GLOBAL ANIMATION CLASSES
    ========================================================================== */
-
-/* Intersection Observer Reveal States */
 .reveal-left, .reveal-right {
   opacity: 0;
   will-change: transform, opacity;
@@ -103,7 +109,6 @@ main.content-wrapper {
 .reveal-left { transform: translateX(-100px); }
 .reveal-right { transform: translateX(100px); }
 
-/* Triggered by JavaScript isVisible state */
 .reveal-left.active,
 .reveal-right.active {
   opacity: 1 !important;
@@ -111,7 +116,6 @@ main.content-wrapper {
   visibility: visible !important;
 }
 
-/* Theme Toggle Icon Animation */
 .theme-icon {
   display: inline-block !important; 
   color: #ffffff !important;
@@ -124,7 +128,6 @@ main.content-wrapper {
   100% { transform: scale(1) rotate(0); opacity: 1; }
 }
 
-/* Accessibility: Disable animations for users who prefer reduced motion */
 @media (prefers-reduced-motion: reduce) {
   .reveal-left, .reveal-right {
     opacity: 1 !important;
