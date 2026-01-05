@@ -1,7 +1,7 @@
 import React, { useState } from 'react'; 
-import { Navbar, Nav, Container, Offcanvas } from 'react-bootstrap';
+import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion'; // Added for icon morphing
+import { motion, AnimatePresence } from 'framer-motion'; 
 import indianFlag from './Images/Flag_of_India.svg';
 import emblem from './Images/indian_emblem.png';
 import pyLogo from './Images/PY-Logo.png';
@@ -10,34 +10,36 @@ import '../Styles/Header.css';
 const Header = () => {
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [showSlider, setShowSlider] = useState(false);
-  
+  const [currentFontSize, setCurrentFontSize] = useState(16);
+
+
+  const [activeKey, setActiveKey] = useState(null);
+  // (Accordion style)
+  const [activeSlideKey, setActiveSlideKey] = useState(null);
+
   const navigate = useNavigate();
   const location = useLocation();
 
-  const handleClose = () => setShowSlider(false);
+  const handleClose = () => {
+    setShowSlider(false);
+    setActiveSlideKey(null);
+  };
   const handleShow = () => setShowSlider(true);
 
-  // --- THEME TOGGLE WITH CIRCLE CLIP MASK ---
+  // --- THEME TOGGLE ---
   const toggleTheme = (event) => {
     const x = event.clientX;
     const y = event.clientY;
-
     const performToggle = () => {
       const newTheme = !isDarkMode;
       setIsDarkMode(newTheme);
       document.documentElement.setAttribute('data-theme', newTheme ? 'dark' : 'light');
     };
-
-    // Fallback for browsers that don't support View Transition API
     if (!document.startViewTransition) {
       performToggle();
       return;
     }
-
-    // Start the View Transition
     const transition = document.startViewTransition(() => performToggle());
-
-    // Create the circle expansion animation
     transition.ready.then(() => {
       document.documentElement.animate(
         {
@@ -46,16 +48,22 @@ const Header = () => {
             `circle(150% at ${x}px ${y}px)`,
           ],
         },
-        {
-          duration: 500,
-          easing: 'ease-in-out',
-          pseudoElement: '::view-transition-new(root)',
-        }
+        { duration: 500, easing: 'ease-in-out', pseudoElement: '::view-transition-new(root)' }
       );
     });
   };
 
-  // --- NAVIGATION LOGIC ---
+  const adjustFontSize = (delta) => {
+    const newSize = Math.min(Math.max(currentFontSize + delta, 12), 24);
+    setCurrentFontSize(newSize);
+    document.documentElement.style.fontSize = `${newSize}px`;
+  };
+
+  const resetFontSize = () => {
+    setCurrentFontSize(16);
+    document.documentElement.style.fontSize = '16px';
+  };
+
   const handleSectionClick = (id) => {
     if (location.pathname !== '/') {
       navigate('/');
@@ -70,25 +78,19 @@ const Header = () => {
     handleClose();
   };
 
-  // --- ACCESSIBILITY FUNCTIONS ---
-  const setFontSize = (size) => {
-    document.documentElement.style.fontSize = size;
-  };
-
   const speakPage = () => {
-    if (!('speechSynthesis' in window)) {
-      alert("Sorry, your browser does not support text to speech.");
-      return;
-    }
+    if (!('speechSynthesis' in window)) return;
     window.speechSynthesis.cancel();
-    const textToRead = document.body.innerText;
-    const utterance = new SpeechSynthesisUtterance(textToRead);
+    const utterance = new SpeechSynthesisUtterance(document.body.innerText);
     utterance.lang = 'en-IN';
     window.speechSynthesis.speak(utterance);
   };
 
-  const stopSpeech = () => {
-    window.speechSynthesis.cancel();
+  const stopSpeech = () => window.speechSynthesis.cancel();
+
+  // Helper to toggle sliding menu accordions
+  const toggleSlideKey = (key) => {
+    setActiveSlideKey(activeSlideKey === key ? null : key);
   };
 
   return (
@@ -110,28 +112,24 @@ const Header = () => {
               </button>
               <button onClick={stopSpeech} className="btn btn-sm btn-outline-light py-0 px-1 fw-bold" style={{fontSize: '10px', border: '1px solid white'}}>STOP</button>
             </div>
+            
             <div className="d-flex align-items-center gap-2 border-start border-white ps-3">
-              <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => setFontSize('14px')}>A-</button> 
-              <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => setFontSize('16px')}>A</button> 
-              <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => setFontSize('20px')}>A+</button>
+              <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => adjustFontSize(-1)}>A-</button> 
+              <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={resetFontSize}>A</button> 
+              <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => adjustFontSize(1)}>A+</button>
             </div>
             
-            {/* THEME TOGGLE WITH SVG MORPHING */}
             <div className="border-start border-white px-3 h-100 d-flex align-items-center">
-              <button onClick={toggleTheme} className="top-bar-btn border-0 bg-transparent text-white d-flex align-items-center" style={{ outline: 'none', width: '30px', overflow: 'hidden' }}>
+              <button onClick={toggleTheme} className="top-bar-btn border-0 bg-transparent text-white d-flex align-items-center">
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={isDarkMode ? "moon" : "sun"}
-                    initial={{ y: -20, opacity: 0, rotate: -90 }}
-                    animate={{ y: 0, opacity: 1, rotate: 0 }}
-                    exit={{ y: 20, opacity: 0, rotate: 90 }}
-                    transition={{ duration: 0.3, ease: "easeInOut" }}
+                    initial={{ y: -20, opacity: 0 }}
+                    animate={{ y: 0, opacity: 1 }}
+                    exit={{ y: 20, opacity: 0 }}
+                    transition={{ duration: 0.3 }}
                   >
-                    {isDarkMode ? (
-                      <i className="bi bi-moon-stars-fill fs-6"></i>
-                    ) : (
-                      <i className="bi bi-sun-fill fs-5"></i>
-                    )}
+                    {isDarkMode ? <i className="bi bi-moon-stars-fill fs-6"></i> : <i className="bi bi-sun-fill fs-5"></i>}
                   </motion.div>
                 </AnimatePresence>
               </button>
@@ -141,69 +139,137 @@ const Header = () => {
         </Container>
       </div>
 
-      {/* 2. MAIN BRANDING & NAVIGATION NAVBAR */}
+      {/* 2. MAIN NAVBAR */}
       <Navbar expand="lg" className="py-2 main-navbar-custom bg-white">
         <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center">
-          
-          {/* LEFT: Branding Group */}
-          <div className="d-flex align-items-center">
-            <Navbar.Brand as={Link} to="/" className="d-flex align-items-center me-0">
-              <div className="d-flex align-items-center justify-content-center" style={{height:'55px', width:'50px'}}>
-                <img src={emblem} alt="National Emblem" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
-              </div>
-              <div className="border-start border-secondary mx-3 opacity-50 d-none d-md-block" style={{height: '40px'}}></div>
-              <div className="d-flex align-items-center justify-content-center me-3" style={{height:'55px', width:'55px'}}>
-                <img src={pyLogo} alt="Puducherry Logo" style={{ height: '100%', width: 'auto', objectFit: 'contain' }} />
-              </div>
-              <div className="lh-1 d-none d-sm-block">
-                <h6 className="mb-0 fw-bold directorate-title" style={{fontSize: '1.2rem'}}>
-                  Directorate of Sports and Youth Affairs
-                </h6>
-                <small className="fw-bold directorate-subtitle">Puducherry</small>
-              </div>
-            </Navbar.Brand>
-          </div>
+          <Navbar.Brand as={Link} to="/" className="d-flex align-items-center">
+            <img src={emblem} alt="Emblem" style={{ height: '55px' }} />
+            <div className="border-start border-secondary mx-3 opacity-50 d-none d-md-block" style={{height: '40px'}}></div>
+            <img src={pyLogo} alt="PY Logo" style={{ height: '55px' }} className="me-3" />
+            <div className="lh-1 d-none d-sm-block">
+              <h6 className="mb-0 fw-bold directorate-title">Directorate of Sports and Youth Affairs</h6>
+              <small className="fw-bold directorate-subtitle">Puducherry</small>
+            </div>
+          </Navbar.Brand>
 
-          {/* RIGHT: Desktop Nav */}
           <div className="d-flex align-items-center gap-2">
             <div className="d-none d-lg-flex align-items-center gap-1 fw-bold">
               <Nav.Link as={Link} to="/" className="nav-link px-3">Home</Nav.Link>
-              <Nav.Link as={Link} to="/about" className="nav-link px-3">About Us</Nav.Link>
-              <Nav.Link onClick={() => handleSectionClick('services')} className="nav-link px-3">Services</Nav.Link>
+              
+              <NavDropdown 
+                title="About Us" 
+                show={activeKey === 'about'}
+                onMouseEnter={() => setActiveKey('about')}
+                onMouseLeave={() => setActiveKey(null)}
+                onClick={() => navigate('/about')}
+                id="about-us-dropdown" 
+                className="hover-dropdown"
+              >
+                <NavDropdown.Item as={Link} to="/about#introduction">Introduction</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/about#objectives">Objectives</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/about#mission">Mission & Vision</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/about#structure">Organisation Structure</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/about#achievements">Achievements</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/about#admin">Administrative Setup</NavDropdown.Item>
+                <NavDropdown.Divider />
+                <NavDropdown.Item as={Link} to="/about#who">Who is Who</NavDropdown.Item>
+              </NavDropdown>
+
+              <NavDropdown 
+                title="Services" 
+                show={activeKey === 'services'}
+                onMouseEnter={() => setActiveKey('services')}
+                onMouseLeave={() => setActiveKey(null)}
+                onClick={() => handleSectionClick('services')}
+                id="services-dropdown" 
+                className="hover-dropdown"
+              >
+                <NavDropdown.Item onClick={() => handleSectionClick('puducherry')}>Puducherry</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('karaikal')}>Karaikal</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('mahe')}>Mahe</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('yanam')}>Yanam</NavDropdown.Item>
+              </NavDropdown>
+
               <Nav.Link onClick={() => handleSectionClick('events')} className="nav-link px-3">SDAP</Nav.Link>
-              <Nav.Link onClick={() => handleSectionClick('infrastructure')} className="nav-link px-3">Infrastructure</Nav.Link>
+              
+              <NavDropdown 
+                title="Infrastructure" 
+                show={activeKey === 'infra'}
+                onMouseEnter={() => setActiveKey('infra')}
+                onMouseLeave={() => setActiveKey(null)}
+                onClick={() => handleSectionClick('infrastructure')}
+                id="infrastructure-dropdown" 
+                className="hover-dropdown"
+              >
+                <NavDropdown.Item onClick={() => handleSectionClick('ncc')}>NCC</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('nss')}>NSS</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('css')}>CSS</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('scouts')}>Bharat Scouts & Guides</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('youth-welfare')}>Youth Welfare</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('yoga-cell')}>Yoga Cell</NavDropdown.Item>
+              </NavDropdown>
             </div>
 
-            {/* THE MENU ICON (Grid Icon) */}
-            <div 
-              className="ms-2 menu-circle-icon d-flex align-items-center justify-content-center" 
-              onClick={handleShow}
-              style={{cursor: 'pointer'}}
-            >
+            <div className="ms-2 menu-circle-icon d-flex align-items-center justify-content-center" onClick={handleShow} style={{cursor: 'pointer'}}>
               <i className="bi bi-grid-fill fs-5"></i>
             </div>
           </div>
 
-          {/* SIDE SLIDING MENU (OFFCANVAS) */}
-          <Offcanvas
-            show={showSlider}
-            onHide={handleClose}
-            placement="end"            
-            className="custom-sliding-menu"
-          >
+          <Offcanvas show={showSlider} onHide={handleClose} placement="end" className="custom-sliding-menu">
             <Offcanvas.Header closeButton className="border-bottom">
               <Offcanvas.Title className="fw-bold text-primary">Directorate of Sports and Youth Affairs</Offcanvas.Title>
             </Offcanvas.Header>
             <Offcanvas.Body>
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
                 <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Navigation</h6>
-                <Nav.Link as={Link} to="/" onClick={handleClose}>Home</Nav.Link>
-                <Nav.Link as={Link} to="/about" onClick={handleClose}>About Us</Nav.Link>
-                <Nav.Link onClick={() => handleSectionClick('ministry')}>Our Ministry</Nav.Link>
-                <Nav.Link onClick={() => handleSectionClick('events')}>Events</Nav.Link>
-                <Nav.Link onClick={() => handleSectionClick('services')}>Services</Nav.Link>
-                <Nav.Link onClick={() => handleSectionClick('infrastructure')}>Infrastructure</Nav.Link>
-                <Nav.Link onClick={() => handleSectionClick('gallery')}>Photo Gallery</Nav.Link>
+                
+                {/* --- SLIDING MENU: SCHEMES --- */}
+                <NavDropdown 
+                    title="Schemes" 
+                    id="slide-schemes" 
+                    className="slide-link-dropdown"
+                    show={activeSlideKey === 'schemes'}
+                    onClick={() => toggleSlideKey('schemes')}
+                >
+                    <NavDropdown.Item onClick={() => handleSectionClick('mission-intl')}>Mission International</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>Medals Scheme</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('champion-dev')}>Champion Development Scheme</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('state-gov')}>State Government</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('central-gov')}>Central Government</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('joint-venture')}>Joint Venture</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('sports-academies')}>Sports Academies</NavDropdown.Item>
+                </NavDropdown>
+
+                {/* --- SLIDING MENU: INFORMATION --- */}
+                <NavDropdown 
+                    title="Information" 
+                    id="slide-info" 
+                    className="slide-link-dropdown"
+                    show={activeSlideKey === 'info'}
+                    onClick={() => toggleSlideKey('info')}
+                >
+                    <NavDropdown.Item onClick={() => handleSectionClick('rti')}>RTI</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('citizen-charter')}>Citizen Charter</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('gov-res')}>Gov Resolution</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('tender')}>Tender</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('circular-notice')}>Circular & Notice Policy</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('scholarship')}>Scholarship</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('harassment-committee')}>Harassment Committee</NavDropdown.Item>
+                </NavDropdown>
+
+                {/* --- SLIDING MENU: MEDIA --- */}
+                <NavDropdown 
+                    title="Media" 
+                    id="slide-media" 
+                    className="slide-link-dropdown"
+                    show={activeSlideKey === 'media'}
+                    onClick={() => toggleSlideKey('media')}
+                >
+                    <NavDropdown.Item onClick={() => handleSectionClick('press-release')}>Press Release</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('latest-news')}>Latest News</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('annual-program')}>Annual Program</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('gallery')}>Gallery</NavDropdown.Item>
+                </NavDropdown>
               </Nav>
             </Offcanvas.Body>
           </Offcanvas>

@@ -10,15 +10,19 @@ import govtLogo from './Images/PY-Logo.png';
 import '../Styles/Footer.css';
 
 const Footer = () => {
+  // Define the floating background shapes with higher visibility and variety
   const floatingShapes = [
     { icon: 'bi-trophy', size: '180px', top: '5%', left: '2%', duration: 20 },
     { icon: 'bi-award', size: '140px', top: '35%', left: '82%', duration: 25 },
     { icon: 'bi-bicycle', size: '120px', top: '55%', left: '10%', duration: 22 },
     { icon: 'bi-dribbble', size: '100px', top: '15%', left: '65%', duration: 18 },
+    { icon: 'bi-patch-check-fill', size: '90px', top: '65%', left: '75%', duration: 24 }, // Added: Patch/Medal icon
+    { icon: 'bi-megaphone', size: '110px', top: '45%', left: '45%', duration: 19 },      // Added: Megaphone icon
   ];
 
   return (
     <footer className="main-footer">
+      {/* --- PARTNER LOGOS BAR --- */}
       <div className="logo-strip py-5 bg-white">
         <Container>
           <div className="d-flex justify-content-between align-items-center flex-wrap gap-4">
@@ -31,6 +35,7 @@ const Footer = () => {
         </Container>
       </div>
 
+      {/* --- BLUE FOOTER CONTENT --- */}
       <div className="footer-content text-white pt-5 pb-0 position-relative overflow-hidden" style={{ minHeight: '450px' }}>
         
         {/* --- UNIQUE FLOATING BACKGROUND SHAPES --- */}
@@ -40,10 +45,10 @@ const Footer = () => {
               key={index}
               className={`bi ${shape.icon} floating-element`}
               animate={{
-                y: [0, -30, 0],
-                rotate: [0, 10, -10, 0],
-                // Increased opacity so they are definitely visible
-                opacity: [0.4, 0.5, 0.4] 
+                y: [0, -40, 0],
+                rotate: [0, 15, -15, 0],
+                // Boosted opacity: Pulsing between 30% and 50% for clear visibility
+                opacity: [0.3, 0.5, 0.3] 
               }}
               transition={{
                 duration: shape.duration,
@@ -57,7 +62,8 @@ const Footer = () => {
                 left: shape.left,
                 display: 'inline-block',
                 lineHeight: 1,
-                zIndex: 1 // Sits behind the container text
+                zIndex: 1,
+                filter: 'blur(1px)' // Maintains the "depth" feel while being visible
               }}
             />
           ))}
@@ -65,6 +71,7 @@ const Footer = () => {
 
         <Container fluid className="px-lg-5 position-relative" style={{ zIndex: 5 }}>
           <Row className="g-5">
+            {/* Left Section: Contact Info */}
             <Col lg={5}>
               <div className="d-flex align-items-center mb-4">
                 <img src={govtLogo} alt="Govt Logo" className="footer-govt-logo me-3" />
@@ -85,6 +92,7 @@ const Footer = () => {
               </div>
             </Col>
 
+            {/* Middle Section: Links Column 1 */}
             <Col lg={3} md={6}>
               <ul className="footer-links list-unstyled ps-lg-5">
                 <li className="mb-3"><a href="#sitemap">SiteMap</a></li>
@@ -95,6 +103,7 @@ const Footer = () => {
               </ul>
             </Col>
 
+            {/* Right Section: Links Column 2 */}
             <Col lg={4} md={6}>
               <ul className="footer-links list-unstyled">
                 <li className="mb-3"><a href="#program">School Immunization Programme</a></li>
@@ -107,6 +116,7 @@ const Footer = () => {
 
           <hr className="mt-5 mb-4 opacity-25" />
 
+          {/* Copyright Section */}
           <div className="text-center small opacity-75 pb-4 mb-0">
             © Designed by SV (Prototype)
           </div>
