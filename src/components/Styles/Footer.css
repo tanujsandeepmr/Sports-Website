@@ -1,17 +1,18 @@
-/* The outer wrapper must be pure white to prevent grey bleed */
+/* ==========================================================================
+   1. OUTER WRAPPER & LOGO STRIP
+   ========================================================================== */
 .main-footer {
   width: 100%;
   margin-top: auto;
-  background-color: #ffffff !important; /* Force pure white */
+  background-color: #ffffff !important;
   flex-shrink: 0;
   position: relative;
-  z-index: 10; /* Ensures it stays above the App background overlay */
+  z-index: 10;
 }
 
-/* LOGO STRIP (The top bar with partner logos) */
 .logo-strip {
   background-color: #ffffff !important;
-  padding: 30px 0; /* Added vertical padding for better spacing */
+  padding: 30px 0;
   border-top: 1px solid #f0f0f0;
 }
 
@@ -19,7 +20,6 @@
   height: 60px;
   max-width: 100%;
   object-fit: contain;
-  /* If you want them in color, comment out the filter line below */
   filter: grayscale(100%); 
   opacity: 0.7;
   transition: all 0.3s ease;
@@ -31,17 +31,63 @@
   transform: translateY(-5px);
 }
 
-/* BLUE CONTENT SECTION */
+/* ==========================================================================
+   2. BLUE CONTENT SECTION & FLOATING SHAPES
+   ========================================================================== */
 .footer-content {
-  background-color: #292da6 !important; /* Your specific blue */
-  background-image: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
-                    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 40%);
-  /* Removed the negative margin-top to stop the "grey overlap" feel */
+  /* Using a solid color as base */
+  background-color: #292da6 !important;
   margin-top: 0 !important; 
   padding: 60px 0 40px 0;
   position: relative;
-  z-index: 5;
+  /* Lower z-index here allows us to control children better */
+  z-index: 1; 
   color: white;
+  overflow: hidden; 
+}
+
+/* Create the gradient as a pseudo-element so it stays behind the icons */
+.footer-content::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-image: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
+                    radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 40%);
+  z-index: -1; /* Sits behind everything inside footer-content */
+}
+
+/* Layer for floating decorations */
+.footer-floating-decorations {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0; /* Sits above the background but below the text */
+}
+
+.floating-element {
+  position: absolute;
+  /* Use a more visible opacity for testing; we can lower it later */
+  color: rgba(239, 243, 15, 0.925) !important; 
+  filter: blur(1px); 
+  font-style: normal;
+  user-select: none;
+  display: block !important;
+  /* Ensure the icon font is definitely visible */
+  line-height: 1;
+}
+
+/* ==========================================================================
+   3. FOOTER CONTENT STYLES
+   ========================================================================== */
+
+/* FORCE TEXT CONTAINER TO BE ON TOP */
+.footer-content .container,
+.footer-content .container-fluid {
+  position: relative;
+  z-index: 5; /* Clearly higher than decorations */
 }
 
 .footer-govt-logo {
@@ -61,8 +107,8 @@
 
 .footer-links a:hover {
   opacity: 1;
-  text-decoration: none;
-  padding-left: 5px; /* Slight move on hover */
+  padding-left: 8px;
+  color: #ffca28;
 }
 
 .visitor-badge {
@@ -73,11 +119,22 @@
   border-radius: 50px;
   display: inline-block;
   box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
 }
 
-/* Responsive */
+.visitor-badge:hover {
+  transform: scale(1.05);
+}
+
+/* ==========================================================================
+   4. RESPONSIVE DESIGN
+   ========================================================================== */
 @media (max-width: 991px) {
   .logo-strip { padding: 20px 0; }
   .partner-logo { height: 40px; margin: 10px 0; }
   .footer-content { padding: 40px 20px; }
+  
+  .footer-floating-decorations {
+    display: none;
+  }
 }
