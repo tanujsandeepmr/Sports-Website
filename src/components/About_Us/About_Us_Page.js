@@ -1,39 +1,54 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import { motion } from 'framer-motion'; // Import motion
-import './About_Us_Page.css'; 
+import { motion } from 'framer-motion';
+import './About_Us_Page.css';
 
 const AboutPage = () => {
-  // Define the transition variants
+  // Background handled here to avoid Webpack/CSS path issues
+  const pageHeroStyle = {
+    backgroundImage:
+      "linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('/Assets/Images/About_Us_Page_BG.webp')",
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundAttachment: 'fixed',
+    minHeight: '100vh',
+    display: 'flex',
+    alignItems: 'center',
+    paddingTop: '100px',
+    color: '#ffffff'
+  };
+
   const pageVariants = {
-    initial: { opacity: 0, x: -40 }, // Starts slightly to the left
-    animate: { opacity: 1, x: 0 },   // Slides into position
-    exit: { opacity: 0, x: 40 }      // Slides out to the right
+    initial: { opacity: 0, x: -40 },
+    animate: { opacity: 1, x: 0 },
+    exit: { opacity: 0, x: 40 }
   };
 
   return (
-    <motion.div 
+    <motion.div
       className="about-page-wrapper"
+      style={pageHeroStyle}
       variants={pageVariants}
       initial="initial"
       animate="animate"
       exit="exit"
-      transition={{ duration: 0.6, ease: "easeOut" }}
+      transition={{ duration: 0.6, ease: 'easeOut' }}
     >
       <Container>
         <Row className="mb-4">
           <Col md={10} lg={8}>
             <h1 className="about-heading-minimal">About Us</h1>
-            
+
             <div className="about-text-minimal">
               <p className="about-lead">
-                The Directorate of Sports and Youth Affairs, Puducherry, is dedicated 
+                The Directorate of Sports and Youth Affairs, Puducherry, is dedicated
                 to fostering sports excellence and youth development across the region.
               </p>
+
               <p>
-                We strive to create a world-class environment for athletes, providing 
-                modern infrastructure, financial support, and specialized training 
-                programs to help our youth achieve glory at the National and 
+                We strive to create a world-class environment for athletes, providing
+                modern infrastructure, financial support, and specialized training
+                programs to help our youth achieve glory at the National and
                 International levels.
               </p>
             </div>

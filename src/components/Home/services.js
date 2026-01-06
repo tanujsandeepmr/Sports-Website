@@ -1,7 +1,5 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
-import servicesMain from './Images/Services.jpg';
-import servicesBg from './Images/Servicesbg.jpg'; 
 import '../Styles/services.css';
 
 const Services = () => {
@@ -55,9 +53,9 @@ const Services = () => {
       className="services-section overflow-hidden py-5" 
       ref={sectionRef}
       style={{
-        /* Fix: Ensure the url is wrapped correctly and the variable has a fallback */
-        backgroundImage: `linear-gradient(var(--services-overlay, rgba(255,255,255,0.8)), var(--services-overlay, rgba(255,255,255,0.8))), url(${servicesBg})`,
-        backgroundSize: 'cover', // Changed to cover to ensure visibility
+        /* 2. UPDATED BACKGROUND PATH: Using absolute path from public folder */
+        backgroundImage: `linear-gradient(var(--services-overlay, rgba(255,255,255,0.8)), var(--services-overlay, rgba(255,255,255,0.8))), url('/Assets/Images/Servicesbg.jpg')`,
+        backgroundSize: 'cover',
         backgroundPosition: 'center', 
         backgroundRepeat: 'no-repeat', 
         backgroundColor: 'var(--site-bg, #fff)', 
@@ -80,7 +78,8 @@ const Services = () => {
         <Row className="g-5 align-items-center">
           <Col lg={6} className={`reveal-left ${isVisible ? 'active' : ''}`}>
             <div className="services-image-container">
-              <img src={servicesMain} alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
+              {/* 3. UPDATED IMAGE PATH: Using absolute path */}
+              <img src="/Assets/Images/Services.jpg" alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
             </div>
           </Col>
 

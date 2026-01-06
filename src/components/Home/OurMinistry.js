@@ -1,8 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
-import gov1 from './Images/Lieu_Gov.jpeg';
-import gov2 from './Images/CM.avif';
-import gov3 from './Images/Sport_Min.jpeg';
+
+// 1. IMPORTS REMOVED: Deleting the relative imports that cause errors
 import '../Styles/OurMinistry.css';
 
 const Ministry = () => {
@@ -19,9 +18,10 @@ const Ministry = () => {
   }, []);
 
   const ministryData = [
-    { name: "Shri. K. Kailashanathan", role: "Lieutenant Governor", img: gov1 },
-    { name: "Shri. N. Rangasamy", role: "Honorable Chief Minister", img: gov2 },
-    { name: "Shri. A. Namassivayam", role: "Honorable Minister for Sports & Youth Affairs", img: gov3 },
+    // 2. UPDATED PATHS: Pointing directly to the Assets folder in public
+    { name: "Shri. K. Kailashanathan", role: "Lieutenant Governor", img: "/Assets/Images/Lieu_Gov.jpeg" },
+    { name: "Shri. N. Rangasamy", role: "Honorable Chief Minister", img: "/Assets/Images/CM.avif" },
+    { name: "Shri. A. Namassivayam", role: "Honorable Minister for Sports & Youth Affairs", img: "/Assets/Images/Sport_Min.jpeg" },
     { name: "Shri. T. Sudhakar", role: "Directorate of Sports & Youth Affairs", img: "/Assets/Images/Director.png" } 
   ];
 

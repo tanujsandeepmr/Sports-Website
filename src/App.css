@@ -4,7 +4,6 @@
 html {
   margin: 0;
   padding: 0;
-  /* CHANGE: Removed height: 100% to allow window scroll detection */
   height: auto; 
   scroll-behavior: smooth; 
 }
@@ -12,17 +11,19 @@ html {
 body {
   margin: 0;
   padding: 0;
-  /* CHANGE: Changed height: 100% to min-height: 100vh */
   min-height: 100vh;
   height: auto; 
   overflow-x: hidden; 
+  font-family: 'DM Sans', sans-serif !important;
+  background-color: var(--site-bg);
+  color: var(--text-main);
+  transition: background-color 0.8s ease, color 0.8s ease;
 }
 
 #root {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  /* Ensure the root doesn't trap the scroll */
   height: auto; 
 }
 
@@ -39,6 +40,7 @@ body {
   --navbar-bg: #ffffff;
   --glass-bg: rgba(255, 255, 255, 0.15);
   --border-color: rgba(0, 0, 0, 0.1);
+  --overlay-opacity: 0.4;
 }
 
 [data-theme='dark'] {
@@ -47,24 +49,21 @@ body {
   --navbar-bg: #1e1e1e;
   --glass-bg: rgba(0, 0, 0, 0.4);
   --border-color: rgba(255, 255, 255, 0.1);
+  --overlay-opacity: 0.7;
 }
 
 /* ==========================================================================
-   3. GLOBAL APP WRAPPER & BACKGROUND
+   3. GLOBAL APP WRAPPER (Background removed to fix Error)
    ========================================================================== */
 .App {
   position: relative;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background-image: url('./components/Home/Images/BG-img.webp'); 
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-attachment: fixed; 
+  /* background-image removed from here - moved to App.js inline style */
 }
 
-/* Dark Overlay to make content readable */
+/* Keeping the dark overlay logic */
 .App::before {
   content: "";
   position: fixed;
@@ -72,21 +71,15 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: rgba(0, 0, 0, 0.4); 
+  background-color: rgba(0, 0, 0, var(--overlay-opacity)); 
   z-index: 0;
   pointer-events: none;
+  transition: background-color 0.8s ease;
 }
 
 /* ==========================================================================
-   4. BODY & CONTENT AREA
+   4. CONTENT AREA
    ========================================================================== */
-body {
-  font-family: 'DM Sans', sans-serif !important;
-  background-color: var(--site-bg);
-  color: var(--text-main);
-  transition: background-color 0.8s ease, color 0.8s ease;
-}
-
 main.content-wrapper {
   flex: 1 0 auto;
   position: relative;
@@ -146,5 +139,4 @@ main.content-wrapper {
 
 .shadow-custom {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-}
-
+} 

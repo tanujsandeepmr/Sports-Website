@@ -1,23 +1,17 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { motion } from 'framer-motion';
-import logo1 from './Images/makeinindia.jpeg';
-import logo2 from './Images/india.gov.in.png';
-import logo3 from './Images/NIC.png';
-import logo4 from './Images/minisofelec.jpeg';
-import logo5 from './Images/G2O.png';
-import govtLogo from './Images/PY-Logo.png';
 import '../Styles/Footer.css';
 
 const Footer = () => {
-  // Define the floating background shapes with higher visibility and variety
+  // Define the floating background shapes
   const floatingShapes = [
     { icon: 'bi-trophy', size: '180px', top: '5%', left: '2%', duration: 20 },
     { icon: 'bi-award', size: '140px', top: '35%', left: '82%', duration: 25 },
     { icon: 'bi-bicycle', size: '120px', top: '55%', left: '10%', duration: 22 },
     { icon: 'bi-dribbble', size: '100px', top: '15%', left: '65%', duration: 18 },
-    { icon: 'bi-patch-check-fill', size: '90px', top: '65%', left: '75%', duration: 24 }, // Added: Patch/Medal icon
-    { icon: 'bi-megaphone', size: '110px', top: '45%', left: '45%', duration: 19 },      // Added: Megaphone icon
+    { icon: 'bi-patch-check-fill', size: '90px', top: '65%', left: '75%', duration: 24 },
+    { icon: 'bi-megaphone', size: '110px', top: '45%', left: '45%', duration: 19 },
   ];
 
   return (
@@ -26,11 +20,12 @@ const Footer = () => {
       <div className="logo-strip py-5 bg-white">
         <Container>
           <div className="d-flex justify-content-between align-items-center flex-wrap gap-4">
-            <img src={logo1} alt="Make In India" className="partner-logo" />
-            <img src={logo2} alt="India.gov.in" className="partner-logo" />
-            <img src={logo3} alt="NIC" className="partner-logo" />
-            <img src={logo4} alt="Ministry of Electronics" className="partner-logo" />
-            <img src={logo5} alt="G20" className="partner-logo" />
+            {/* 2. UPDATED PATHS: Pointing directly to public/Assets/Images/ */}
+            <img src="/Assets/Images/makeinindia.jpeg" alt="Make In India" className="partner-logo" />
+            <img src="/Assets/Images/india.gov.in.png" alt="India.gov.in" className="partner-logo" />
+            <img src="/Assets/Images/NIC.png" alt="NIC" className="partner-logo" />
+            <img src="/Assets/Images/minisofelec.jpeg" alt="Ministry of Electronics" className="partner-logo" />
+            <img src="/Assets/Images/G2O.png" alt="G20" className="partner-logo" />
           </div>
         </Container>
       </div>
@@ -47,7 +42,6 @@ const Footer = () => {
               animate={{
                 y: [0, -40, 0],
                 rotate: [0, 15, -15, 0],
-                // Boosted opacity: Pulsing between 30% and 50% for clear visibility
                 opacity: [0.3, 0.5, 0.3] 
               }}
               transition={{
@@ -63,7 +57,7 @@ const Footer = () => {
                 display: 'inline-block',
                 lineHeight: 1,
                 zIndex: 1,
-                filter: 'blur(1px)' // Maintains the "depth" feel while being visible
+                filter: 'blur(1px)'
               }}
             />
           ))}
@@ -74,7 +68,8 @@ const Footer = () => {
             {/* Left Section: Contact Info */}
             <Col lg={5}>
               <div className="d-flex align-items-center mb-4">
-                <img src={govtLogo} alt="Govt Logo" className="footer-govt-logo me-3" />
+                {/* 3. UPDATED LOGO PATH */}
+                <img src="/Assets/Images/PY-Logo.png" alt="Govt Logo" className="footer-govt-logo me-3" />
                 <div>
                   <h5 className="mb-0 fw-bold">Directorate of Sports and Youth Affairs</h5>
                   <p className="mb-0">Puducherry</p>
@@ -99,7 +94,7 @@ const Footer = () => {
                 <li className="mb-3"><a href="#faq">FAQ</a></li>
                 <li className="mb-3"><a href="#contact">Contact Us</a></li>
                 <li className="mb-3"><a href="#feedback">Feedback</a></li>
-                <li><a href="#policy">Website Policy</a></li>
+                <li className="mb-3"><a href="#policy">Website Policy</a></li>
               </ul>
             </Col>
 
@@ -109,7 +104,7 @@ const Footer = () => {
                 <li className="mb-3"><a href="#program">School Immunization Programme</a></li>
                 <li className="mb-3"><a href="#achievements">Monthly Achievements</a></li>
                 <li className="mb-3"><a href="#reader">Screen Reader Access</a></li>
-                <li><a href="#disclaimer">Disclaimer</a></li>
+                <li className="mb-3"><a href="#disclaimer">Disclaimer</a></li>
               </ul>
             </Col>
           </Row>

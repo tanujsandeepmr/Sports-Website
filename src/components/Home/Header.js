@@ -2,9 +2,6 @@ import React, { useState } from 'react';
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 
-import indianFlag from './Images/Flag_of_India.svg';
-import emblem from './Images/indian_emblem.png';
-import pyLogo from './Images/PY-Logo.png';
 import '../Styles/Header.css';
 
 const Header = () => {
@@ -15,7 +12,6 @@ const Header = () => {
   const [activeKey, setActiveKey] = useState(null);
   const [activeSlideKey, setActiveSlideKey] = useState(null);
 
-  // --- SEARCH STATE ---
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
 
@@ -28,7 +24,6 @@ const Header = () => {
   };
   const handleShow = () => setShowSlider(true);
 
-  // --- THEME TOGGLE ---
   const toggleTheme = (event) => {
     const x = event.clientX;
     const y = event.clientY;
@@ -94,21 +89,20 @@ const Header = () => {
     setActiveSlideKey(activeSlideKey === key ? null : key);
   };
 
-  // Helper to handle search toggle and clear
   const handleSearchToggle = () => {
     if (isSearchOpen) {
-      setSearchQuery(""); // Clear text when closing
+      setSearchQuery(""); 
     }
     setIsSearchOpen(!isSearchOpen);
   };
 
   return (
     <header className="sticky-top shadow-sm w-100">
-      {/* 1. TOP ACCESSIBILITY BAR */}
       <div className="top-bar">
         <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center h-100">
           <div className="d-flex align-items-center gap-2">
-            <img src={indianFlag} alt="India Flag" style={{ height: '22px' }} />
+            {/* 2. UPDATED PATH: Using Public Folder path */}
+            <img src="/Assets/Images/Flag_of_India.svg" alt="India Flag" style={{ height: '22px' }} />
             <span className="small fw-bold text-white">Government of India</span>
           </div>
 
@@ -148,13 +142,14 @@ const Header = () => {
         </Container>
       </div>
 
-      {/* 2. MAIN NAVBAR */}
       <Navbar expand="lg" className="py-2 main-navbar-custom bg-white">
         <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center">
           <Navbar.Brand as={Link} to="/" className="d-flex align-items-center">
-            <img src={emblem} alt="Emblem" style={{ height: '55px' }} />
+            {/* 3. UPDATED PATH: Emblem */}
+            <img src="/Assets/Images/indian_emblem.png" alt="Emblem" style={{ height: '55px' }} />
             <div className="border-start border-secondary mx-3 opacity-50 d-none d-md-block" style={{height: '40px'}}></div>
-            <img src={pyLogo} alt="PY Logo" style={{ height: '55px' }} className="me-3" />
+            {/* 4. UPDATED PATH: Logo */}
+            <img src="/Assets/Images/PY-Logo.png" alt="PY Logo" style={{ height: '55px' }} className="me-3" />
             <div className="lh-1 d-none d-sm-block">
               <h6 className="mb-0 fw-bold directorate-title">Directorate of Sports and Youth Affairs</h6>
               <small className="fw-bold directorate-subtitle">Puducherry</small>
@@ -211,7 +206,6 @@ const Header = () => {
               </Nav.Link>
             </div>
 
-            {/* --- SEARCH COMPONENT --- */}
             <div className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
               <AnimatePresence>
                 {isSearchOpen && (

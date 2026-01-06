@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { Container } from 'react-bootstrap';
-import bgStadium from './Images/BG-img.webp';
+// 1. IMPORT REMOVED: We no longer import the background from src
 import '../Styles/Stadium.css';
-
 
 const Hero = () => {
   // State to handle the More/Less toggle
@@ -32,9 +31,12 @@ const Hero = () => {
 
   return (
     <section 
-      id = "home" 
+      id="home" 
       className="hero-stadium" 
-      style={{ backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(${bgStadium})` }}
+      // 2. UPDATED PATH: Pointing directly to the Assets folder in public
+      style={{ 
+        backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('/Assets/Images/BG-img.webp')` 
+      }}
     >
       <Container fluid className="px-lg-5">
         <div className="glass-card">

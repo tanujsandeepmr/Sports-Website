@@ -44,14 +44,29 @@ function AnimatedRoutes() {
 }
 
 function App() {
+  /**
+   * INLINE STYLE FIX:
+   * We apply the background here to avoid the App.css "Module not found" error.
+   * This path looks directly into your public/Assets/Images folder.
+   */
+  const appBackgroundStyle = {
+    backgroundImage: "url('/Assets/Images/BG-img.webp')",
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+    backgroundRepeat: 'no-repeat',
+    backgroundAttachment: 'fixed',
+    minHeight: '100vh',
+    display: 'flex',
+    flexDirection: 'column',
+    position: 'relative'
+  };
+
   return (
     <Router>
       <ScrollToTop /> 
 
-      <div className="App">
-        {/* 2. Place it here so it stays fixed above the Header */}
-        
-
+      {/* Applying the style here bypasses the CSS compiler error */}
+      <div className="App" style={appBackgroundStyle}>
         <Header />
         
         <main className="content-wrapper">

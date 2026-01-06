@@ -1,17 +1,13 @@
 /* --- PAGE WRAPPER --- */
 .about-page-wrapper {
   min-height: 100vh;
-  background: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), 
-              url('../../components/Home/Images/About_Us_Page_BG.webp'); 
-  background-size: cover;
-  background-position: center;
-  background-attachment: fixed;
+  /* Image properties removed from here to prevent build errors */
   display: flex;
-  align-items: center; /* Vertically centers the content */
+  align-items: center; 
   padding-top: 100px;
   color: #ffffff;
+  width: 100%;
 }
-
 
 .about-heading-minimal {
   font-size: 5rem;
@@ -20,19 +16,15 @@
   letter-spacing: -1px;
   color: #ffffff;
   margin-bottom: 30px;
-  text-align: left; /* Alignment to the left */
-
-  text-shadow: 2px 2px 0px #1a237e, 
-               4px 4px 0px rgba(255, 179, 0, 0.8);
-  
+  text-align: left;
+  text-shadow: 2px 2px 0px #1a237e, 4px 4px 0px rgba(255, 179, 0, 0.8);
   transition: transform 0.3s ease;
 }
 
-/* --- CLEAN TEXT --- */
 .about-text-minimal {
-  text-align: left; /* Ensures paragraphs stay left-aligned */
+  text-align: left;
   max-width: 650px;
-  border-left: 3px solid #ffb300; /* Subtle accent line instead of a box */
+  border-left: 3px solid #ffb300;
   padding-left: 30px;
 }
 
@@ -43,7 +35,6 @@
   margin-bottom: 20px;
 }
 
-/* --- MOBILE --- */
 @media (max-width: 768px) {
   .about-heading-minimal {
     font-size: 3rem;
