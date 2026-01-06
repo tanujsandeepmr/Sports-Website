@@ -8,7 +8,6 @@ import 'bootstrap-icons/font/bootstrap-icons.css';
 // Layout Components
 import Header from './components/Home/Header';
 import Footer from './components/Home/Footer';
-import ScrollProgress from './components/Utilities/ScrollProgress';
 import BackToTop from './components/Utilities/BackToTop';
 
 // Pages
@@ -51,7 +50,7 @@ function App() {
 
       <div className="App">
         {/* 2. Place it here so it stays fixed above the Header */}
-        <ScrollProgress /> 
+        
 
         <Header />
         

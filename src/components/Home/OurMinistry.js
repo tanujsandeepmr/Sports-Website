@@ -22,7 +22,7 @@ const Ministry = () => {
     { name: "Shri. K. Kailashanathan", role: "Lieutenant Governor", img: gov1 },
     { name: "Shri. N. Rangasamy", role: "Honorable Chief Minister", img: gov2 },
     { name: "Shri. A. Namassivayam", role: "Honorable Minister for Sports & Youth Affairs", img: gov3 },
-    { name: "Shri. T. Sudhakar", role: "Directorate of Sports & Youth Affairs", img: null } 
+    { name: "Shri. T. Sudhakar", role: "Directorate of Sports & Youth Affairs", img: "/Assets/Images/Director.png" } 
   ];
 
   return (

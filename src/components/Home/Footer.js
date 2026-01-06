@@ -82,7 +82,7 @@ const Footer = () => {
               </div>
               
               <div className="contact-info small opacity-90">
-                <p className="mb-3">For any query regarding this website, please contact the Web Information Manager: P.T. Rudra Goud, Director of School Education.</p>
+                <p className="mb-3">For any query regarding this website, please contact the Web Information Manager: T. Sudhakar, Director of School Education.</p>
                 <p className="mb-1"><i className="bi bi-telephone-fill me-2"></i> Phone: 0413-2207202</p>
                 <p className="mb-4"><i className="bi bi-envelope-fill me-2"></i> Email: dse-edn@py.gov.in</p>
               </div>

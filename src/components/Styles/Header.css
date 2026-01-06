@@ -86,6 +86,88 @@
 }
 
 /* ==========================================================================
+   EVENTS "NEW" BADGE (PULSE EFFECT)
+   ========================================================================== */
+
+.events-badge {
+  background-color: #ffb300; /* PDY Gold */
+  color: #1a237e; /* PDY Blue */
+  font-size: 9px;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 4px;
+  position: relative;
+  top: -8px; /* Positioned above the text */
+  box-shadow: 0 0 0 0 rgba(255, 179, 0, 0.7);
+  animation: pulse-gold 2s infinite;
+  letter-spacing: 0.5px;
+  margin-left: 2px;
+}
+
+@keyframes pulse-gold {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 179, 0, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(255, 179, 0, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
+}
+
+/* Change badge color on hover to maintain contrast against blue gradient */
+.nav-link:hover .events-badge {
+  background-color: #ffffff;
+  color: #061ebdd0;
+  animation: none; /* Stops pulsing on hover for cleaner look */
+}
+
+/* ==========================================================================
+   EXPANDABLE SEARCHBAR
+   ========================================================================== */
+
+.search-wrapper {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin-right: 5px;
+}
+
+.search-icon-circle {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  color: #ffb300;
+  border: 2px solid var(--border-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  z-index: 5; /* Keep icon above the sliding input */
+}
+
+.search-icon-circle:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%);
+  color: white;
+  border-color: transparent;
+}
+
+.search-input {
+  background: var(--navbar-bg);
+  border: 2px solid var(--pdy-gold);
+  border-radius: 25px;
+  padding: 8px 45px 8px 15px; /* Leave space for the icon on the right */
+  outline: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.9rem;
+  position: absolute;
+  right: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] .search-input {
+  background: #252525;
+}
+
+/* ==========================================================================
    5. OFFCANVAS (SLIDING MENU) DROPDOWNS
    ========================================================================== */
 
@@ -215,7 +297,7 @@
 
 .menu-circle-icon {
   background: transparent;
-  color: var(--pdy-blue);
+  color: #ffb300;
   width: 40px;
   height: 40px;
   border-radius: 50%;

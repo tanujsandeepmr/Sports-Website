@@ -15,6 +15,10 @@ const Header = () => {
   const [activeKey, setActiveKey] = useState(null);
   const [activeSlideKey, setActiveSlideKey] = useState(null);
 
+  // --- SEARCH STATE ---
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const [searchQuery, setSearchQuery] = useState("");
+
   const navigate = useNavigate();
   const location = useLocation();
 
@@ -90,6 +94,14 @@ const Header = () => {
     setActiveSlideKey(activeSlideKey === key ? null : key);
   };
 
+  // Helper to handle search toggle and clear
+  const handleSearchToggle = () => {
+    if (isSearchOpen) {
+      setSearchQuery(""); // Clear text when closing
+    }
+    setIsSearchOpen(!isSearchOpen);
+  };
+
   return (
     <header className="sticky-top shadow-sm w-100">
       {/* 1. TOP ACCESSIBILITY BAR */}
@@ -150,64 +162,82 @@ const Header = () => {
           </Navbar.Brand>
 
           <div className="d-flex align-items-center gap-2">
-            <div className="d-none d-lg-flex align-items-center gap-1 fw-bold">
-              <Nav.Link as={Link} to="/" className="nav-link px-3">Home</Nav.Link>
+            <div className="d-none d-lg-flex align-items-center gap-0 fw-bold">
+              <Nav.Link as={Link} to="/" className="nav-link px-2">Home</Nav.Link>
               
-              <NavDropdown 
-                title="About Us" 
-                show={activeKey === 'about'}
-                onMouseEnter={() => setActiveKey('about')}
-                onMouseLeave={() => setActiveKey(null)}
-                onClick={() => navigate('/about')}
-                id="about-us-dropdown" 
-                className="hover-dropdown"
-              >
+              <NavDropdown title="About Us" show={activeKey === 'about'} onMouseEnter={() => setActiveKey('about')} onMouseLeave={() => setActiveKey(null)} onClick={() => navigate('/about')} id="about-us-dropdown" className="hover-dropdown">
                 <NavDropdown.Item as={Link} to="/about#introduction">Introduction</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#objectives">Objectives</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#mission">Mission & Vision</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#structure">Organisation Structure</NavDropdown.Item>
-                <NavDropdown.Item as={Link} to="/about#achievements">Achievements</NavDropdown.Item>
-                <NavDropdown.Item as={Link} to="/about#admin">Administrative Setup</NavDropdown.Item>
                 <NavDropdown.Divider />
                 <NavDropdown.Item as={Link} to="/about#who">Who is Who</NavDropdown.Item>
               </NavDropdown>
 
-              <NavDropdown 
-                title="Services" 
-                show={activeKey === 'services'}
-                onMouseEnter={() => setActiveKey('services')}
-                onMouseLeave={() => setActiveKey(null)}
-                onClick={() => handleSectionClick('services')}
-                id="services-dropdown" 
-                className="hover-dropdown"
-              >
+              <NavDropdown title="Services" show={activeKey === 'services'} onMouseEnter={() => setActiveKey('services')} onMouseLeave={() => setActiveKey(null)} id="services-dropdown" className="hover-dropdown">
+                <NavDropdown.Item onClick={() => handleSectionClick('ncc')}>NCC</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('nss')}>NSS</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('css')}>CSS</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('scouts')}>Bharat Scouts & Guides</NavDropdown.Item>
+              </NavDropdown>
+
+              <NavDropdown title="Schemes" show={activeKey === 'schemes'} onMouseEnter={() => setActiveKey('schemes')} onMouseLeave={() => setActiveKey(null)} id="schemes-dropdown" className="hover-dropdown">
+                <NavDropdown.Item onClick={() => handleSectionClick('mission-intl')}>Mission International</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>Medals Scheme</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('champion-dev')}>Champion Development Scheme</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('state-gov')}>State Government</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('central-gov')}>Central Government</NavDropdown.Item>
+              </NavDropdown>
+
+              <Nav.Link onClick={() => handleSectionClick('events')} className="nav-link px-2">SDAP</Nav.Link>
+              
+              <NavDropdown title="Infrastructure" show={activeKey === 'infra'} onMouseEnter={() => setActiveKey('infra')} onMouseLeave={() => setActiveKey(null)} onClick={() => handleSectionClick('infrastructure')} id="infrastructure-dropdown" className="hover-dropdown">
                 <NavDropdown.Item onClick={() => handleSectionClick('puducherry')}>Puducherry</NavDropdown.Item>
                 <NavDropdown.Item onClick={() => handleSectionClick('karaikal')}>Karaikal</NavDropdown.Item>
                 <NavDropdown.Item onClick={() => handleSectionClick('mahe')}>Mahe</NavDropdown.Item>
                 <NavDropdown.Item onClick={() => handleSectionClick('yanam')}>Yanam</NavDropdown.Item>
               </NavDropdown>
 
-              <Nav.Link onClick={() => handleSectionClick('events')} className="nav-link px-3">SDAP</Nav.Link>
-              
-              <NavDropdown 
-                title="Infrastructure" 
-                show={activeKey === 'infra'}
-                onMouseEnter={() => setActiveKey('infra')}
-                onMouseLeave={() => setActiveKey(null)}
-                onClick={() => handleSectionClick('infrastructure')}
-                id="infrastructure-dropdown" 
-                className="hover-dropdown"
-              >
-                <NavDropdown.Item onClick={() => handleSectionClick('ncc')}>NCC</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('nss')}>NSS</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('css')}>CSS</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('scouts')}>Bharat Scouts & Guides</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('youth-welfare')}>Youth Welfare</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('yoga-cell')}>Yoga Cell</NavDropdown.Item>
+              <NavDropdown title="Media" show={activeKey === 'media'} onMouseEnter={() => setActiveKey('media')} onMouseLeave={() => setActiveKey(null)} id="media-dropdown" className="hover-dropdown">
+                <NavDropdown.Item onClick={() => handleSectionClick('press-release')}>Press Release</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('latest-news')}>Latest News</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('annual-program')}>Annual Program</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('gallery')}>Gallery</NavDropdown.Item>
               </NavDropdown>
+
+              <Nav.Link onClick={() => handleSectionClick('calendar')} className="nav-link px-2 d-flex align-items-center gap-1">
+                Events
+                <span className="events-badge">NEW</span>
+              </Nav.Link>
             </div>
 
-            <div className="ms-2 menu-circle-icon d-flex align-items-center justify-content-center" onClick={handleShow} style={{cursor: 'pointer'}}>
+            {/* --- SEARCH COMPONENT --- */}
+            <div className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
+              <AnimatePresence>
+                {isSearchOpen && (
+                  <motion.input
+                    initial={{ width: 0, opacity: 0 }}
+                    animate={{ width: '220px', opacity: 1 }}
+                    exit={{ width: 0, opacity: 0 }}
+                    transition={{ duration: 0.4, ease: "circOut" }}
+                    type="text"
+                    className="search-input"
+                    placeholder="Search site..."
+                    value={searchQuery}
+                    onChange={(e) => setSearchQuery(e.target.value)}
+                    autoFocus
+                  />
+                )}
+              </AnimatePresence>
+              <div 
+                className="search-icon-circle" 
+                onClick={handleSearchToggle}
+              >
+                {isSearchOpen ? <i className="bi bi-x fs-4"></i> : <i className="bi bi-search"></i>}
+              </div>
+            </div>
+
+            <div className="menu-circle-icon d-flex align-items-center justify-content-center" onClick={handleShow} style={{cursor: 'pointer'}}>
               <i className="bi bi-grid-fill fs-5"></i>
             </div>
           </div>
@@ -218,48 +248,7 @@ const Header = () => {
             </Offcanvas.Header>
             <Offcanvas.Body>
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
-                <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Navigation</h6>
-                
-                {/* MOBILE ONLY: HOME */}
-                <Nav.Link as={Link} to="/" onClick={handleClose} className="slide-link d-lg-none">Home</Nav.Link>
-
-                {/* MOBILE ONLY: ABOUT US */}
-                <NavDropdown title="About Us" id="slide-about" className="slide-link-dropdown d-lg-none" show={activeSlideKey === 'about'} onClick={() => toggleSlideKey('about')}>
-                    <NavDropdown.Item as={Link} to="/about#introduction" onClick={handleClose}>Introduction</NavDropdown.Item>
-                    <NavDropdown.Item as={Link} to="/about#objectives" onClick={handleClose}>Objectives</NavDropdown.Item>
-                    <NavDropdown.Item as={Link} to="/about#mission" onClick={handleClose}>Mission & Vision</NavDropdown.Item>
-                    <NavDropdown.Item as={Link} to="/about#structure" onClick={handleClose}>Organisation Structure</NavDropdown.Item>
-                </NavDropdown>
-
-                {/* MOBILE ONLY: SERVICES */}
-                <NavDropdown title="Services" id="slide-services" className="slide-link-dropdown d-lg-none" show={activeSlideKey === 'services-mob'} onClick={() => toggleSlideKey('services-mob')}>
-                    <NavDropdown.Item onClick={() => handleSectionClick('puducherry')}>Puducherry</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('karaikal')}>Karaikal</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('mahe')}>Mahe</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('yanam')}>Yanam</NavDropdown.Item>
-                </NavDropdown>
-
-                {/* SCHEMES (Common) */}
-                <NavDropdown title="Schemes" id="slide-schemes" className="slide-link-dropdown" show={activeSlideKey === 'schemes'} onClick={() => toggleSlideKey('schemes')}>
-                    <NavDropdown.Item onClick={() => handleSectionClick('mission-intl')}>Mission International</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>Medals Scheme</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('champion-dev')}>Champion Development Scheme</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('state-gov')}>State Government</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('central-gov')}>Central Government</NavDropdown.Item>
-                </NavDropdown>
-
-                {/* MOBILE ONLY: SDAP */}
-                <Nav.Link onClick={() => handleSectionClick('events')} className="slide-link d-lg-none">SDAP</Nav.Link>
-
-                {/* MOBILE ONLY: INFRASTRUCTURE */}
-                <NavDropdown title="Infrastructure" id="slide-infra" className="slide-link-dropdown d-lg-none" show={activeSlideKey === 'infra-mob'} onClick={() => toggleSlideKey('infra-mob')}>
-                    <NavDropdown.Item onClick={() => handleSectionClick('ncc')}>NCC</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('nss')}>NSS</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('scouts')}>Bharat Scouts & Guides</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('yoga-cell')}>Yoga Cell</NavDropdown.Item>
-                </NavDropdown>
-
-                {/* INFORMATION (Common) */}
+                <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Information Hub</h6>
                 <NavDropdown title="Information" id="slide-info" className="slide-link-dropdown" show={activeSlideKey === 'info'} onClick={() => toggleSlideKey('info')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('rti')}>RTI</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('citizen-charter')}>Citizen Charter</NavDropdown.Item>
@@ -267,14 +256,8 @@ const Header = () => {
                     <NavDropdown.Item onClick={() => handleSectionClick('tender')}>Tender</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('scholarship')}>Scholarship</NavDropdown.Item>
                 </NavDropdown>
-
-                {/* MEDIA (Common) */}
-                <NavDropdown title="Media" id="slide-media" className="slide-link-dropdown" show={activeSlideKey === 'media'} onClick={() => toggleSlideKey('media')}>
-                    <NavDropdown.Item onClick={() => handleSectionClick('press-release')}>Press Release</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('latest-news')}>Latest News</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('annual-program')}>Annual Program</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('gallery')}>Gallery</NavDropdown.Item>
-                </NavDropdown>
+                <Nav.Link onClick={() => handleSectionClick('policy')} className="slide-link">Policy</Nav.Link>
+                <Nav.Link onClick={() => handleSectionClick('contacts')} className="slide-link">Contact Us</Nav.Link>
               </Nav>
             </Offcanvas.Body>
           </Offcanvas>
