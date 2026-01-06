@@ -12,9 +12,7 @@ const Header = () => {
   const [showSlider, setShowSlider] = useState(false);
   const [currentFontSize, setCurrentFontSize] = useState(16);
 
-
   const [activeKey, setActiveKey] = useState(null);
-  // (Accordion style)
   const [activeSlideKey, setActiveSlideKey] = useState(null);
 
   const navigate = useNavigate();
@@ -88,7 +86,6 @@ const Header = () => {
 
   const stopSpeech = () => window.speechSynthesis.cancel();
 
-  // Helper to toggle sliding menu accordions
   const toggleSlideKey = (key) => {
     setActiveSlideKey(activeSlideKey === key ? null : key);
   };
@@ -223,48 +220,56 @@ const Header = () => {
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
                 <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Navigation</h6>
                 
-                {/* --- SLIDING MENU: SCHEMES --- */}
-                <NavDropdown 
-                    title="Schemes" 
-                    id="slide-schemes" 
-                    className="slide-link-dropdown"
-                    show={activeSlideKey === 'schemes'}
-                    onClick={() => toggleSlideKey('schemes')}
-                >
+                {/* MOBILE ONLY: HOME */}
+                <Nav.Link as={Link} to="/" onClick={handleClose} className="slide-link d-lg-none">Home</Nav.Link>
+
+                {/* MOBILE ONLY: ABOUT US */}
+                <NavDropdown title="About Us" id="slide-about" className="slide-link-dropdown d-lg-none" show={activeSlideKey === 'about'} onClick={() => toggleSlideKey('about')}>
+                    <NavDropdown.Item as={Link} to="/about#introduction" onClick={handleClose}>Introduction</NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/about#objectives" onClick={handleClose}>Objectives</NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/about#mission" onClick={handleClose}>Mission & Vision</NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/about#structure" onClick={handleClose}>Organisation Structure</NavDropdown.Item>
+                </NavDropdown>
+
+                {/* MOBILE ONLY: SERVICES */}
+                <NavDropdown title="Services" id="slide-services" className="slide-link-dropdown d-lg-none" show={activeSlideKey === 'services-mob'} onClick={() => toggleSlideKey('services-mob')}>
+                    <NavDropdown.Item onClick={() => handleSectionClick('puducherry')}>Puducherry</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('karaikal')}>Karaikal</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('mahe')}>Mahe</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('yanam')}>Yanam</NavDropdown.Item>
+                </NavDropdown>
+
+                {/* SCHEMES (Common) */}
+                <NavDropdown title="Schemes" id="slide-schemes" className="slide-link-dropdown" show={activeSlideKey === 'schemes'} onClick={() => toggleSlideKey('schemes')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('mission-intl')}>Mission International</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>Medals Scheme</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('champion-dev')}>Champion Development Scheme</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('state-gov')}>State Government</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('central-gov')}>Central Government</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('joint-venture')}>Joint Venture</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('sports-academies')}>Sports Academies</NavDropdown.Item>
                 </NavDropdown>
 
-                {/* --- SLIDING MENU: INFORMATION --- */}
-                <NavDropdown 
-                    title="Information" 
-                    id="slide-info" 
-                    className="slide-link-dropdown"
-                    show={activeSlideKey === 'info'}
-                    onClick={() => toggleSlideKey('info')}
-                >
+                {/* MOBILE ONLY: SDAP */}
+                <Nav.Link onClick={() => handleSectionClick('events')} className="slide-link d-lg-none">SDAP</Nav.Link>
+
+                {/* MOBILE ONLY: INFRASTRUCTURE */}
+                <NavDropdown title="Infrastructure" id="slide-infra" className="slide-link-dropdown d-lg-none" show={activeSlideKey === 'infra-mob'} onClick={() => toggleSlideKey('infra-mob')}>
+                    <NavDropdown.Item onClick={() => handleSectionClick('ncc')}>NCC</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('nss')}>NSS</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('scouts')}>Bharat Scouts & Guides</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('yoga-cell')}>Yoga Cell</NavDropdown.Item>
+                </NavDropdown>
+
+                {/* INFORMATION (Common) */}
+                <NavDropdown title="Information" id="slide-info" className="slide-link-dropdown" show={activeSlideKey === 'info'} onClick={() => toggleSlideKey('info')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('rti')}>RTI</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('citizen-charter')}>Citizen Charter</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('gov-res')}>Gov Resolution</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('tender')}>Tender</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('circular-notice')}>Circular & Notice Policy</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('scholarship')}>Scholarship</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('harassment-committee')}>Harassment Committee</NavDropdown.Item>
                 </NavDropdown>
 
-                {/* --- SLIDING MENU: MEDIA --- */}
-                <NavDropdown 
-                    title="Media" 
-                    id="slide-media" 
-                    className="slide-link-dropdown"
-                    show={activeSlideKey === 'media'}
-                    onClick={() => toggleSlideKey('media')}
-                >
+                {/* MEDIA (Common) */}
+                <NavDropdown title="Media" id="slide-media" className="slide-link-dropdown" show={activeSlideKey === 'media'} onClick={() => toggleSlideKey('media')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('press-release')}>Press Release</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('latest-news')}>Latest News</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('annual-program')}>Annual Program</NavDropdown.Item>
