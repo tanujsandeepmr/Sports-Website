@@ -22,7 +22,8 @@ const BackToTop = () => {
     <motion.div
       style={{ 
         position: 'fixed', 
-        bottom: '30px', 
+        /* CHANGED: Increased from 30px to 100px to sit above the SearchBot */
+        bottom: '10px', 
         right: '30px', 
         zIndex: 1000,
         opacity,
@@ -41,7 +42,7 @@ const BackToTop = () => {
           strokeWidth="8"
           fill="rgba(26, 35, 126, 0.8)" /* PDY Blue with transparency */
         />
-        {/* Progress Circle (The "Unique" Part) */}
+        {/* Progress Circle */}
         <motion.circle
           cx="50" cy="50" r="40"
           stroke="#ffb300" /* PDY Gold */

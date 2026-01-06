@@ -1,0 +1,297 @@
+/* ==========================================================================
+   1. MAIN FLOATING CONTAINER (Bottom-Left)
+   ========================================================================== */
+.search-bot-container {
+  position: fixed;
+  bottom: 25px;
+  left: 30px;
+  z-index: 10000;
+  font-family: 'DM Sans', sans-serif;
+  display: block;
+}
+
+/* ==========================================================================
+   2. "POP-UP" TOOLTIP (Yellow/Gold Gradient)
+   ========================================================================== */
+.bot-tooltip {
+  position: absolute;
+  left: 75px;
+  bottom: 15px;
+  width: 220px;
+  background: linear-gradient(135deg, #f1c603 0%, #f0ec09 100%);
+  color: #1a237e;
+  padding: 12px 18px;
+  border-radius: 18px 18px 18px 2px; 
+  font-size: 0.85rem;
+  font-weight: 700;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  border: 1.5px solid #f0ec09;
+  pointer-events: none;
+  z-index: 10001;
+  animation: bounceInLeft 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55), bubbleFloat 3s ease-in-out infinite;
+}
+
+.tooltip-arrow {
+  position: absolute;
+  left: -11px;
+  bottom: -1.5px;
+  width: 0;
+  height: 0;
+  border-top: 10px solid transparent;
+  border-bottom: 0px solid transparent;
+  border-right: 12px solid #f1c603;
+}
+
+@keyframes bounceInLeft {
+  0% { opacity: 0; transform: scale(0.3) translateX(-20px); }
+  70% { transform: scale(1.1) translateX(5px); }
+  100% { opacity: 1; transform: scale(1) translateX(0); }
+}
+
+@keyframes bubbleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.wave-emoji {
+  display: inline-block;
+  margin-right: 5px;
+  animation: wave 2s infinite;
+}
+
+@keyframes wave {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(20deg); }
+}
+
+/* ==========================================================================
+   3. THE TOGGLE BUTTON (LAUNCHER)
+   ========================================================================== */
+.bot-launcher {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #1a237e;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.bot-launcher:hover {
+  transform: scale(1.1) rotate(-10deg);
+  background: #cfbb06;
+}
+
+/* ==========================================================================
+   4. CHAT BOX WINDOW
+   ========================================================================== */
+.search-chat-box {
+  position: absolute;
+  bottom: 85px;
+  left: 0;
+  width: 350px;
+  max-height: 550px;
+  background: #ffffff;
+  border-radius: 25px 25px 25px 5px; 
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  animation: slideUpBounce 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes slideUpBounce {
+  from { opacity: 0; transform: translateY(30px) scale(0.9); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* ==========================================================================
+   5. GLASS HEADER
+   ========================================================================== */
+.chat-header {
+  background: linear-gradient(135deg, #1a237e 0%, #303f9f 100%);
+  color: #ffffff;
+  padding: 20px 15px;
+  border-bottom: 3px solid #ffb300;
+}
+
+.header-content { display: flex; align-items: center; gap: 12px; }
+
+.bot-avatar-container {
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(5px);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  position: relative;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.online-indicator {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 12px;
+  height: 12px;
+  background: #4caf50;
+  border: 2px solid #1a237e;
+  border-radius: 50%;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
+}
+
+/* ==========================================================================
+   6. CHAT WINDOW & COOL BUTTON
+   ========================================================================== */
+.chat-window {
+  flex-grow: 1;
+  padding: 20px;
+  background-color: #fdfdfd;
+  background-image: radial-gradient(#eee 0.5px, transparent 0.5px);
+  background-size: 18px 18px;
+  max-height: 380px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+
+.message-bubble {
+  max-width: 85%;
+  padding: 12px 16px;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+  margin-bottom: 4px;
+}
+
+.message-bubble.bot {
+  align-self: flex-start;
+  background: #ffffff;
+  color: #333;
+  border-radius: 15px 15px 15px 2px;
+}
+
+.message-bubble.user {
+  align-self: flex-end;
+  background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%);
+  color: white;
+  border-radius: 15px 15px 2px 15px;
+}
+
+/* TAKE ME THERE BUTTON */
+.btn-go {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  background: linear-gradient(135deg, #ffb300 0%, #ff8f00 100%);
+  color: #1a237e !important;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 179, 0, 0.3);
+}
+
+/* Shimmer Animation */
+.btn-go::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -150%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.4), transparent);
+  transform: rotate(45deg);
+  animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -150%; }
+  100% { left: 150%; }
+}
+
+.btn-go:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 179, 0, 0.4);
+}
+
+/* ==========================================================================
+   7. INPUT AREA & SQUIRCLE SEND
+   ========================================================================== */
+.chat-input-area {
+  padding: 15px;
+  background: #ffffff;
+  border-top: 1px solid rgba(0,0,0,0.05);
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input-area input {
+  flex-grow: 1;
+  background: #f5f7fb;
+  border: 1px solid transparent;
+  border-radius: 30px;
+  padding: 12px 20px;
+}
+
+.chat-input-area input:focus {
+  background: #fff;
+  border-color: #1a237e;
+}
+
+.send-btn {
+  background: #1a237e;
+  color: white;
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover:not(:disabled) {
+  transform: scale(1.05);
+  background: #283593;
+}
+
+/* ==========================================================================
+   8. DARK MODE
+   ========================================================================== */
+[data-theme='dark'] .search-chat-box { background: #121212; border-color: #2c2c2c; }
+
+[data-theme='dark'] .chat-window {
+  background-color: #1a1a1a;
+  background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+[data-theme='dark'] .message-bubble.bot { background: #2d2d2d; color: #efefef; }
+[data-theme='dark'] .chat-input-area { background: #1a1a1a; border-top-color: #2c2c2c; }
+[data-theme='dark'] .chat-input-area input { background: #252525; color: white; }
+
+@media (max-width: 480px) {
+  .search-chat-box { width: 300px; left: -10px; }
+  .bot-tooltip { width: 170px; left: 70px; }
+}

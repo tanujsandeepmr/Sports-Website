@@ -9,6 +9,7 @@ import 'bootstrap-icons/font/bootstrap-icons.css';
 import Header from './components/Home/Header';
 import Footer from './components/Home/Footer';
 import BackToTop from './components/Utilities/BackToTop';
+import SearchBot from './components/Utilities/ChatBot'; 
 
 // Pages
 import Home from './components/Home/Homepage';
@@ -46,8 +47,7 @@ function AnimatedRoutes() {
 function App() {
   /**
    * INLINE STYLE FIX:
-   * We apply the background here to avoid the App.css "Module not found" error.
-   * This path looks directly into your public/Assets/Images folder.
+   * Keeps the background stable and prevents layout collapse.
    */
   const appBackgroundStyle = {
     backgroundImage: "url('/Assets/Images/BG-img.webp')",
@@ -65,7 +65,6 @@ function App() {
     <Router>
       <ScrollToTop /> 
 
-      {/* Applying the style here bypasses the CSS compiler error */}
       <div className="App" style={appBackgroundStyle}>
         <Header />
         
@@ -74,6 +73,9 @@ function App() {
         </main>
 
         <Footer />
+
+        {/* UTILITIES: Kept outside main to prevent layout interference */}
+        <SearchBot /> 
         <BackToTop />
       </div>
     </Router>

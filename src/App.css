@@ -59,11 +59,9 @@ body {
   position: relative;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;
-  /* background-image removed from here - moved to App.js inline style */
+  flex-direction: column;  
 }
 
-/* Keeping the dark overlay logic */
 .App::before {
   content: "";
   position: fixed;
