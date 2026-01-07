@@ -27,6 +27,14 @@ const SearchBot = () => {
     return () => clearInterval(timer);
   }, [isOpen]);
 
+  // Clear Chat Logic
+  const clearChat = (e) => {
+    e.stopPropagation();
+    setMessages([
+      { role: 'bot', text: 'New chat! New beginnings! New opportunities! 🧹 How else can I assist you today?' }
+    ]);
+  };
+
   const handleSendMessage = (e) => {
     e.preventDefault();
     if (!input.trim()) return;
@@ -75,7 +83,7 @@ const SearchBot = () => {
     if (match) {
       return { 
         role: 'bot', 
-        text: `I found some details about "${query}" in the ${match.title} section. Click below to go there!`,
+        text: `I found some details about "${query}" in the ${match.title} section. Shall we go there?`,
         action: match.id 
       };
     } else {
@@ -96,7 +104,7 @@ const SearchBot = () => {
 
   return (
     <div className="search-bot-container">
-      {/* Tooltip */}
+      {/* Playful Bouncing Tooltip */}
       {showTooltip && !isOpen && (
         <div className="bot-tooltip">
           <span className="wave-emoji">👋</span>
@@ -105,12 +113,12 @@ const SearchBot = () => {
         </div>
       )}
 
-      {/* Launcher */}
+      {/* Launcher Button */}
       <button className="bot-launcher" onClick={() => setIsOpen(!isOpen)}>
         <i className={`bi ${isOpen ? 'bi-x-lg' : 'bi-robot'}`}></i>
       </button>
 
-      {/* Chat Window */}
+      {/* Unique Asymmetric Chat Box */}
       {isOpen && (
         <div className="search-chat-box shadow-lg">
           <div className="chat-header">
@@ -123,6 +131,10 @@ const SearchBot = () => {
                 <h6>Sporty Assistant</h6>
                 <p>Always here to help</p>
               </div>
+              {/* Clear Chat Button */}
+              <button className="clear-chat-btn" onClick={clearChat} title="Clear Conversation">
+                <i className="bi bi-trash3"></i>
+              </button>
             </div>
           </div>
           
@@ -132,7 +144,7 @@ const SearchBot = () => {
                 {msg.text}
                 {msg.action && (
                   <button className="btn-go" onClick={() => scrollToSection(msg.action)}>
-                    Take me there <i className="bi bi-arrow-right"></i>
+                    Explore Section <i className="bi bi-geo-alt-fill"></i>
                   </button>
                 )}
               </div>

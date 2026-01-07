@@ -1,3 +1,6 @@
+/* ==========================================================================
+   1. MAIN PAGE GRID STYLES (Keep existing masonry)
+   ========================================================================== */
 .infra-section {
   background-color: var(--site-bg);
   padding: 100px 0;
@@ -24,12 +27,10 @@
   transform: scale(1.1);
 }
 
-/* Height controls for the Masonry look */
 .large-card { height: 620px; }
 .sub-card { height: 300px; }
 .wide-card { height: 300px; }
 
-/* Text Overlay */
 .infra-overlay {
   position: absolute;
   bottom: 0;
@@ -43,12 +44,86 @@
   justify-content: flex-end;
 }
 
-.infra-overlay h4, .infra-overlay h5 {
-  margin-bottom: 5px;
-  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+/* ==========================================================================
+   2. UNIQUE FUN MODAL STYLES (For the "View All" Popup)
+   ========================================================================== */
+.fun-modal-content {
+  background: #f8f9ff !important;
+  border-radius: 40px !important;
+  border: none !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
 }
 
-/* Responsive adjustments */
+[data-theme='dark'] .fun-modal-content {
+  background: #121212 !important;
+}
+
+.fun-modal-header {
+  padding: 40px 40px 20px !important;
+}
+
+/* FUN CARDS WITHIN MODAL */
+.fun-card {
+  position: relative;
+  padding: 30px;
+  border-radius: 25px;
+  height: 280px; /* Matching the height you liked */
+  color: white;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+}
+
+.fun-card:hover {
+  transform: translateY(-10px) rotate(1deg);
+}
+
+.fun-card-glass {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+/* Color Schemes for Modal Grid */
+.color-scheme-1 { background: linear-gradient(135deg, #1a237e 0%, #3949ab 100%); }
+.color-scheme-2 { background: linear-gradient(135deg, #ffb300 0%, #ff8f00 100%); color: #eaeaf0; }
+.color-scheme-3 { background: linear-gradient(135deg, #00bfa5 0%, #00695c 100%); }
+.color-scheme-4 { background: linear-gradient(135deg, #d81b60 0%, #880e4f 100%); }
+
+.fun-date-pill {
+  background: rgba(255, 255, 255, 0.2);
+  width: fit-content;
+  padding: 8px 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.fun-date-pill .m { display: block; font-size: 0.65rem; font-weight: 800; opacity: 0.8; letter-spacing: 1px; }
+.fun-date-pill .d { display: block; font-size: 1.2rem; font-weight: 900; line-height: 1; }
+
+.fun-icon-bg {
+  position: absolute;
+  bottom: -15px;
+  right: -10px;
+  font-size: 5rem;
+  opacity: 0.15;
+  transform: rotate(-15deg);
+}
+
+/* ==========================================================================
+   3. RESPONSIVE ADJUSTMENTS
+   ========================================================================== */
 @media (max-width: 991px) {
   .large-card, .sub-card, .wide-card { height: 350px; }
+  .fun-modal-content { border-radius: 20px !important; }
+}
+
+[data-theme='dark'] .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
 }

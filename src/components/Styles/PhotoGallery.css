@@ -1,4 +1,6 @@
-/* --- 13. PHOTO GALLERY SECTION --- */
+/* ==========================================================================
+   1. MAIN PAGE GRID STYLES 
+   ========================================================================== */
 .gallery-section {
   background-color: var(--site-bg);
   padding: 100px 0;
@@ -7,10 +9,7 @@
   z-index: 10;
 }
 
-.gallery-main-title {
-  color: #212529;
-}
-
+.gallery-main-title { color: #212529; }
 [data-theme='dark'] .gallery-main-title { color: #fff; }
 
 .gallery-card {
@@ -29,27 +28,16 @@
   transition: transform 0.8s cubic-bezier(0.2, 1, 0.3, 1);
 }
 
-/* Height Controls */
-.gallery-card.tall {
-  height: 600px;
-}
+/* Main Grid Height Controls */
+.gallery-card.tall { height: 600px; }
+.gallery-card.half { height: 288px; }
 
-.gallery-card.half {
-  height: 288px; /* Calculates to allow for the gap between stacked images */
-}
-
-/* Hover Effects */
-.gallery-card:hover .gallery-img {
-  transform: scale(1.1);
-}
+.gallery-card:hover .gallery-img { transform: scale(1.1); }
 
 .gallery-hover-overlay {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(26, 35, 126, 0.4); /* Navy blue with transparency */
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(26, 35, 126, 0.4);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -57,9 +45,7 @@
   transition: opacity 0.4s ease;
 }
 
-.gallery-card:hover .gallery-hover-overlay {
-  opacity: 1;
-}
+.gallery-card:hover .gallery-hover-overlay { opacity: 1; }
 
 .gallery-hover-overlay i {
   color: white;
@@ -68,22 +54,95 @@
   transition: transform 0.4s ease;
 }
 
-.gallery-card:hover .gallery-hover-overlay i {
-  transform: scale(1);
+.gallery-card:hover .gallery-hover-overlay i { transform: scale(1); }
+
+/* ==========================================================================
+   2. UNIQUE FUN MODAL STYLES 
+   ========================================================================== */
+.fun-modal-content {
+  background: #f8f9ff !important;
+  border-radius: 40px !important;
+  border: none !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25) !important;
 }
 
-/* Decorative background light circle (bottom left in design) */
+[data-theme='dark'] .fun-modal-content { background: #121212 !important; }
+
+/* Modal Cards */
+.fun-card {
+  position: relative;
+  padding: 30px;
+  border-radius: 25px;
+  height: 280px;
+  color: white;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+  background-blend-mode: multiply; /* Blends color with photo */
+  background-size: cover;
+  background-position: center;
+}
+
+.fun-card:hover {
+  transform: translateY(-10px) rotate(1deg);
+  background-blend-mode: normal; /* Reveals original photo colors */
+}
+
+/* SHARP GLASS */
+.fun-card-glass {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.15); /* Tint for text contrast */
+  backdrop-filter: blur(0px) !important; 
+  z-index: -1;
+}
+
+/* Color Rotation */
+.color-scheme-1 { background: linear-gradient(135deg, rgba(26, 35, 126, 0.8) 0%, rgba(48, 63, 159, 0.9) 100%); }
+.color-scheme-2 { background: linear-gradient(135deg, rgba(255, 179, 0, 0.8) 0%, rgba(255, 143, 0, 0.9) 100%); color: #ececec !important; }
+.color-scheme-3 { background: linear-gradient(135deg, rgba(0, 191, 165, 0.8) 0%, rgba(0, 105, 92, 0.9) 100%); }
+.color-scheme-4 { background: linear-gradient(135deg, rgba(216, 27, 96, 0.8) 0%, rgba(136, 14, 79, 0.9) 100%); }
+
+.fun-date-pill {
+  background: rgba(255, 255, 255, 0.25);
+  width: fit-content;
+  padding: 8px 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+.fun-date-pill .m { display: block; font-size: 0.65rem; font-weight: 800; opacity: 0.9; letter-spacing: 1px; }
+.fun-date-pill .d { display: block; font-size: 1.1rem; font-weight: 900; line-height: 1; }
+
+.fun-icon-bg {
+  position: absolute;
+  bottom: -15px;
+  right: -10px;
+  font-size: 5rem;
+  opacity: 0.2;
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   3. BACKGROUND & RESPONSIVE
+   ========================================================================== */
 .gallery-bg-shape {
   position: absolute;
   bottom: -100px;
   left: -100px;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(66, 146, 199, 0.1) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(66, 146, 199, 0.1) 0%, transparent 0%);
   z-index: -1;
 }
 
 @media (max-width: 991px) {
   .gallery-card.tall { height: 450px; }
   .gallery-card.half { height: 250px; }
+  .fun-modal-content { border-radius: 25px !important; }
 }
