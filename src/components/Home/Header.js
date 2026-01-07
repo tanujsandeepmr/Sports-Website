@@ -2,9 +2,11 @@ import React, { useState } from 'react';
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 
+// REQUIRED CHANGE: Import searchAllPages to use the automated JSON index
+import { searchAllPages, WebsiteContent } from '../Utilities/SearchData';
 import '../Styles/Header.css';
 
-const Header = () => {
+const Header = ({ onSearch }) => { 
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [showSlider, setShowSlider] = useState(false);
   const [currentFontSize, setCurrentFontSize] = useState(16);
@@ -14,6 +16,7 @@ const Header = () => {
 
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
+  const [filteredSuggestions, setFilteredSuggestions] = useState([]);
 
   const navigate = useNavigate();
   const location = useLocation();
@@ -23,6 +26,94 @@ const Header = () => {
     setActiveSlideKey(null);
   };
   const handleShow = () => setShowSlider(true);
+
+  // --- REQUIRED CHANGE: UPDATED TO ASYNC SEARCH ---
+  const handleInputChange = async (e) => {
+    const value = e.target.value;
+    setSearchQuery(value);
+
+    if (value.trim().length > 0) {
+      // Fetch matches from the JSON index
+      const matches = await searchAllPages(value);
+      
+      // LOG TO CONSOLE: This proves it's finding many matches (e.g. for "the")
+      console.log(`Total Matches Found for "${value}":`, matches.length);
+
+      const resultsWithIcons = matches.map((item, index) => {
+        // BUG FIX: Title Cleanup Logic
+        // If the title contains React code variables like {service.title}, we fallback 
+        // to a clean version of the ID so the user sees readable text.
+        let displayTitle = item.title;
+        if (displayTitle.includes('{') || displayTitle.includes('}')) {
+           displayTitle = item.id.replace(/[_-]/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+        }
+
+        let icon = 'bi-geo-alt';
+        const id = item.id.toLowerCase();
+        if (id.includes('gallery')) icon = 'bi-images';
+        if (id.includes('infra') || id.includes('stadium')) icon = 'bi-trophy';
+        if (id.includes('event') || id.includes('calendar')) icon = 'bi-calendar-event';
+        if (id.includes('contact')) icon = 'bi-telephone';
+        if (id.includes('about') || id.includes('intro')) icon = 'bi-info-circle';
+        
+        // BUG FIX: Composite Key for Aggressive Search
+        // We combine path, id, and index to ensure absolute uniqueness in large lists
+        return { 
+          ...item, 
+          title: displayTitle, 
+          icon, 
+          uniqueKey: `${item.path}-${item.id}-${index}` 
+        };
+      });
+
+      setFilteredSuggestions(resultsWithIcons);
+    } else {
+      setFilteredSuggestions([]);
+    }
+  };
+
+  const jumpToSection = (item) => {
+    const performScrollAndHighlight = () => {
+      const element = document.getElementById(item.id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+        element.classList.add('highlight-section');
+        setTimeout(() => element.classList.remove('highlight-section'), 2500);
+      }
+    };
+
+    if (location.pathname !== item.path) {
+      navigate(item.path);
+      setTimeout(performScrollAndHighlight, 600);
+    } else {
+      performScrollAndHighlight();
+    }
+
+    setSearchQuery("");
+    setFilteredSuggestions([]);
+    setIsSearchOpen(false);
+  };
+
+  const executeSearch = (e) => {
+    if (e) e.preventDefault();
+    if (filteredSuggestions.length > 0) {
+      jumpToSection(filteredSuggestions[0]);
+    } else if (searchQuery.trim() !== "" && onSearch) {
+      onSearch(searchQuery);
+      setSearchQuery("");
+      setIsSearchOpen(false);
+    }
+  };
+
+  const handleSearchToggle = () => {
+    if (isSearchOpen && searchQuery.trim()) {
+      executeSearch();
+    } else {
+      setIsSearchOpen(!isSearchOpen);
+      setFilteredSuggestions([]);
+      setSearchQuery("");
+    }
+  };
 
   const toggleTheme = (event) => {
     const x = event.clientX;
@@ -62,12 +153,9 @@ const Header = () => {
   };
 
   const handleSectionClick = (id) => {
-    if (location.pathname !== '/') {
-      navigate('/');
-      setTimeout(() => {
-        const element = document.getElementById(id);
-        if (element) element.scrollIntoView({ behavior: 'smooth' });
-      }, 100);
+    const item = WebsiteContent.find(i => i.id === id);
+    if (item) {
+      jumpToSection(item);
     } else {
       const element = document.getElementById(id);
       if (element) element.scrollIntoView({ behavior: 'smooth' });
@@ -89,19 +177,11 @@ const Header = () => {
     setActiveSlideKey(activeSlideKey === key ? null : key);
   };
 
-  const handleSearchToggle = () => {
-    if (isSearchOpen) {
-      setSearchQuery(""); 
-    }
-    setIsSearchOpen(!isSearchOpen);
-  };
-
   return (
     <header className="sticky-top shadow-sm w-100">
       <div className="top-bar">
         <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center h-100">
           <div className="d-flex align-items-center gap-2">
-            {/* 2. UPDATED PATH: Using Public Folder path */}
             <img src="/Assets/Images/Flag_of_India.svg" alt="India Flag" style={{ height: '22px' }} />
             <span className="small fw-bold text-white">Government of India</span>
           </div>
@@ -145,10 +225,8 @@ const Header = () => {
       <Navbar expand="lg" className="py-2 main-navbar-custom bg-white">
         <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center">
           <Navbar.Brand as={Link} to="/" className="d-flex align-items-center">
-            {/* 3. UPDATED PATH: Emblem */}
             <img src="/Assets/Images/indian_emblem.png" alt="Emblem" style={{ height: '55px' }} />
             <div className="border-start border-secondary mx-3 opacity-50 d-none d-md-block" style={{height: '40px'}}></div>
-            {/* 4. UPDATED PATH: Logo */}
             <img src="/Assets/Images/PY-Logo.png" alt="PY Logo" style={{ height: '55px' }} className="me-3" />
             <div className="lh-1 d-none d-sm-block">
               <h6 className="mb-0 fw-bold directorate-title">Directorate of Sports and Youth Affairs</h6>
@@ -201,35 +279,78 @@ const Header = () => {
               </NavDropdown>
 
               <Nav.Link onClick={() => handleSectionClick('calendar')} className="nav-link px-2 d-flex align-items-center gap-1">
-                Events
-                <span className="events-badge">NEW</span>
+                Events <span className="events-badge">NEW</span>
               </Nav.Link>
             </div>
 
-            <div className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
+            {/* EXPANDABLE KEYWORD SEARCHBAR */}
+            <form onSubmit={executeSearch} className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
               <AnimatePresence>
                 {isSearchOpen && (
-                  <motion.input
+                  <motion.div
                     initial={{ width: 0, opacity: 0 }}
-                    animate={{ width: '220px', opacity: 1 }}
+                    animate={{ width: '300px', opacity: 1 }}
                     exit={{ width: 0, opacity: 0 }}
                     transition={{ duration: 0.4, ease: "circOut" }}
-                    type="text"
-                    className="search-input"
-                    placeholder="Search site..."
-                    value={searchQuery}
-                    onChange={(e) => setSearchQuery(e.target.value)}
-                    autoFocus
-                  />
+                    className="position-relative"
+                  >
+                    <input
+                      type="text"
+                      className="search-input"
+                      placeholder="Jump to content..."
+                      value={searchQuery}
+                      onChange={handleInputChange}
+                      autoFocus
+                    />
+
+                    <AnimatePresence>
+                      {searchQuery.length > 0 && (
+                        <motion.div 
+                          initial={{ opacity: 0, y: 15 }}
+                          animate={{ opacity: 1, y: 0 }}
+                          exit={{ opacity: 0, y: 15 }}
+                          className="custom-recommendation-box"
+                        >
+                          {filteredSuggestions.length > 0 ? (
+                            <>
+                              <div className="rec-header">Found {filteredSuggestions.length} Match(es)</div>
+                              {/* BUG FIX: Added a scrollable container wrapper */}
+                              <div className="rec-scroll-container">
+                                {filteredSuggestions.map((item) => (
+                                  <div 
+                                    key={item.uniqueKey} 
+                                    className="rec-item"
+                                    onClick={() => jumpToSection(item)}
+                                  >
+                                    <div className="rec-icon-wrapper">
+                                      <i className={`bi ${item.icon}`}></i>
+                                    </div>
+                                    <div className="rec-text-wrapper">
+                                      <span className="rec-label">{item.title}</span>
+                                      <span className="rec-cat">
+                                          {item.path === '/' ? 'Home Page' : 'About Us'}
+                                      </span>
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+                            </>
+                          ) : (
+                            <div className="no-results-fun">
+                              <i className="bi bi-search-heart"></i>
+                              <p>No content matches this keyword</p>
+                            </div>
+                          )}
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </motion.div>
                 )}
               </AnimatePresence>
-              <div 
-                className="search-icon-circle" 
-                onClick={handleSearchToggle}
-              >
-                {isSearchOpen ? <i className="bi bi-x fs-4"></i> : <i className="bi bi-search"></i>}
+              <div className="search-icon-circle" onClick={handleSearchToggle}>
+                {isSearchOpen && searchQuery === "" ? <i className="bi bi-x fs-4"></i> : <i className="bi bi-search"></i>}
               </div>
-            </div>
+            </form>
 
             <div className="menu-circle-icon d-flex align-items-center justify-content-center" onClick={handleShow} style={{cursor: 'pointer'}}>
               <i className="bi bi-grid-fill fs-5"></i>

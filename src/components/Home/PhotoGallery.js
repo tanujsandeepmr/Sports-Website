@@ -16,7 +16,7 @@ const PhotoGallery = () => {
     { src: "/Assets/Images/gallery6.avif", title: "Tennis Tournament", category: "TENNIS" }
   ];
 
-  useEffect(() => {
+  useEffect(() => { 
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {

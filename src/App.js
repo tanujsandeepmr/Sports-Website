@@ -1,9 +1,12 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
+
+// 1. Import the Index Loader from your SearchData utility
+import { loadSearchIndex } from './components/Utilities/SearchData';
 
 // Layout Components
 import Header from './components/Home/Header';
@@ -16,7 +19,7 @@ import Home from './components/Home/Homepage';
 import AboutPage from './components/About_Us/About_Us_Page';
 
 /**
- * ScrollToTop Utility
+ * ScrollToTop Utility: Ensures the page starts at the top on every route change
  */
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -27,7 +30,7 @@ function ScrollToTop() {
 }
 
 /**
- * AnimatedRoutes Component
+ * AnimatedRoutes Component: Handles page transitions and routing
  */
 function AnimatedRoutes() {
   const location = useLocation();
@@ -45,10 +48,15 @@ function AnimatedRoutes() {
 }
 
 function App() {
-  /**
-   * INLINE STYLE FIX:
-   * Keeps the background stable and prevents layout collapse.
-   */
+  // STATE BRIDGE: Holds the search term from Header to pass to SearchBot
+  const [externalSearch, setExternalSearch] = useState("");
+
+  // 2. PRE-LOAD SEARCH INDEX
+  // This fetches searchIndex.json once on startup so the bot is ready immediately
+  useEffect(() => {
+    loadSearchIndex();
+  }, []);
+
   const appBackgroundStyle = {
     backgroundImage: "url('/Assets/Images/BG-img.webp')",
     backgroundSize: 'cover',
@@ -62,11 +70,12 @@ function App() {
   };
 
   return (
-    <Router>
+      <Router>
       <ScrollToTop /> 
 
       <div className="App" style={appBackgroundStyle}>
-        <Header />
+        {/* Header updates the bridge state when a user searches */}
+        <Header onSearch={(term) => setExternalSearch(term)} />
         
         <main className="content-wrapper">
           <AnimatedRoutes />
@@ -74,8 +83,12 @@ function App() {
 
         <Footer />
 
-        {/* UTILITIES: Kept outside main to prevent layout interference */}
-        <SearchBot /> 
+        {/* SearchBot watches externalSearch and opens automatically when it changes */}
+        <SearchBot 
+          externalQuery={externalSearch} 
+          resetExternalQuery={() => setExternalSearch("")} 
+        /> 
+        
         <BackToTop />
       </div>
     </Router>

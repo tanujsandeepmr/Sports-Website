@@ -1,10 +1,11 @@
 /* ==========================================================================
-   1. CORE LAYOUT & SCROLLING
+   1. CORE LAYOUT & SCROLLING (STABILIZED)
    ========================================================================== */
 html {
   margin: 0;
   padding: 0;
-  height: auto; 
+  /* FIX: Using min-height 100% prevents height re-calculations during jumps */
+  min-height: 100%;
   scroll-behavior: smooth; 
 }
 
@@ -12,19 +13,23 @@ body {
   margin: 0;
   padding: 0;
   min-height: 100vh;
-  height: auto; 
   overflow-x: hidden; 
   font-family: 'DM Sans', sans-serif !important;
   background-color: var(--site-bg);
   color: var(--text-main);
-  transition: background-color 0.8s ease, color 0.8s ease;
+  /* FIX: Reduced from 0.8s to 0.4s to prevent background 'lag' during search jumps */
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+/* FIX: Offset for Sticky Header so content isn't covered after jumping */
+section[id], div[id], article[id] {
+  scroll-margin-top: 100px; 
 }
 
 #root {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  height: auto; 
 }
 
 /* ==========================================================================
@@ -53,13 +58,13 @@ body {
 }
 
 /* ==========================================================================
-   3. GLOBAL APP WRAPPER (Background removed to fix Error)
+   3. GLOBAL APP WRAPPER
    ========================================================================== */
 .App {
   position: relative;
   min-height: 100vh;
   display: flex;
-  flex-direction: column;  
+  flex-direction: column;   
 }
 
 .App::before {
@@ -72,7 +77,8 @@ body {
   background-color: rgba(0, 0, 0, var(--overlay-opacity)); 
   z-index: 0;
   pointer-events: none;
-  transition: background-color 0.8s ease;
+  /* Sync transition with body for seamless theme switching */
+  transition: background-color 0.4s ease;
 }
 
 /* ==========================================================================
@@ -137,4 +143,16 @@ main.content-wrapper {
 
 .shadow-custom {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-} 
+}
+
+/* HIGHLIGHT EFFECT FOR SEARCH ARRIVAL */
+.highlight-section {
+  animation: section-pulse 2.5s ease-out;
+  border-radius: 10px;
+}
+
+@keyframes section-pulse {
+  0% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
+  30% { box-shadow: 0 0 40px 15px rgba(255, 179, 0, 0.4); }
+  100% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
+}

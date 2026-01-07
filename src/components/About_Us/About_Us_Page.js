@@ -1,10 +1,13 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { motion } from 'framer-motion';
+// REMOVED: useAutoSearch import (No longer needed)
 import './About_Us_Page.css';
 
 const AboutPage = () => {
-  // Background handled here to avoid Webpack/CSS path issues
+  // REMOVED: useAutoSearch();
+  // The Build-Time Search Index already contains the text for these sections.
+
   const pageHeroStyle = {
     backgroundImage:
       "linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url('/Assets/Images/About_Us_Page_BG.webp')",
@@ -37,21 +40,31 @@ const AboutPage = () => {
       <Container>
         <Row className="mb-4">
           <Col md={10} lg={8}>
-            <h1 className="about-heading-minimal">About Us</h1>
+            
+            {/* CRITICAL: Keep the IDs exactly as they are. 
+               The SearchBot needs these IDs to scroll correctly.
+            */}
+            <section id="introduction" className="mb-5">
+              <h1 className="about-heading-minimal">About Us</h1>
+              <div className="about-text-minimal">
+                <p className="about-lead">
+                  The Directorate of Sports and Youth Affairs, Puducherry, is dedicated
+                  to fostering sports excellence and youth development across the region.
+                </p>
+              </div>
+            </section>
 
-            <div className="about-text-minimal">
-              <p className="about-lead">
-                The Directorate of Sports and Youth Affairs, Puducherry, is dedicated
-                to fostering sports excellence and youth development across the region.
-              </p>
-
-              <p>
-                We strive to create a world-class environment for athletes, providing
-                modern infrastructure, financial support, and specialized training
-                programs to help our youth achieve glory at the National and
-                International levels.
-              </p>
-            </div>
+            <section id="mission-vision">
+              <div className="about-text-minimal">
+                <p>
+                  We strive to create a world-class environment for athletes, providing
+                  modern infrastructure, financial support, and specialized training
+                  programs to help our youth achieve glory at the National and
+                  International levels.
+                </p>
+              </div>
+            </section>
+            
           </Col>
         </Row>
       </Container>

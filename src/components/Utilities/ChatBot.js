@@ -1,7 +1,9 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, useCallback } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
+import { searchAllPages } from './SearchData'; 
 import './ChatBot.css';
 
-const SearchBot = () => {
+const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const [isOpen, setIsOpen] = useState(false);
   const [showTooltip, setShowTooltip] = useState(false);
   const [input, setInput] = useState('');
@@ -10,13 +12,89 @@ const SearchBot = () => {
   ]);
   
   const chatEndRef = useRef(null);
+  const navigate = useNavigate();
+  const location = useLocation();
+
+  // --- BOT LOGIC (Searching across Pre-Built Build-Time Index) ---
+  const generateBotResponse = useCallback(async (query) => {
+    const cleanInput = query.toLowerCase().trim();
+    
+    // 1. Small Talk
+    const greetings = ['hi', 'hello', 'hey', 'hii', 'start'];
+    if (greetings.includes(cleanInput)) {
+        return { 
+          role: 'bot', 
+          text: 'Hello Champ! 👋 I can help you find any section across the entire website. Try searching for "Stadium" or "Mission"!' 
+        };
+  }
+
+    // 2. FETCH AND SEARCH
+    // We await the result from our JSON index in the public folder
+    try {
+      const matches = await searchAllPages(cleanInput);
+
+      if (matches && matches.length > 0) {
+        return { 
+          role: 'bot', 
+          text: `I found ${matches.length} matching result(s) for "${query}":`,
+          actions: matches 
+        };
+      } else {
+        return { 
+          role: 'bot', 
+          text: `I couldn't find a specific match for "${query}". 😅 Please try different keywords like 'Infrastructure' or 'About'!` 
+        };
+      }
+    } catch (error) {
+      console.error("Search error:", error);
+      return { role: 'bot', text: "Oops! I'm having trouble searching right now. Please try again in a moment." };
+    }
+  }, []);
+
+  // --- SMART JUMP LOGIC ---
+  const handleActionClick = (item) => {
+    const performScroll = () => {
+      const element = document.getElementById(item.id);
+      if (element) {
+        element.scrollIntoView({ behavior: 'smooth' });
+        element.classList.add('highlight-section');
+        setTimeout(() => element.classList.remove('highlight-section'), 2500);
+      }
+    };
+
+    if (location.pathname !== item.path) {
+      navigate(item.path);
+      // Wait for page transition (700ms is safe for most React apps)
+      setTimeout(performScroll, 700);
+    } else {
+      performScroll();
+    }
+    setIsOpen(false);
+  };
+
+  // --- BRIDGE: Listen for Header Search ---
+  useEffect(() => {
+    const processExternalSearch = async () => {
+        if (externalQuery && externalQuery.trim() !== "") {
+            setIsOpen(true); 
+            const userMsg = { role: 'user', text: externalQuery };
+            
+            // Show a "searching" state or process immediately
+            const botReply = await generateBotResponse(externalQuery);
+            setMessages(prev => [...prev, userMsg, botReply]);
+            
+            if (resetExternalQuery) resetExternalQuery();
+        }
+    };
+    processExternalSearch();
+  }, [externalQuery, resetExternalQuery, generateBotResponse]);
 
   // Auto-scroll to latest message
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
-  // Tooltip Logic: Show every 30s for 5s
+  // Floating Tooltip Timer
   useEffect(() => {
     const timer = setInterval(() => {
       if (!isOpen) { 
@@ -27,114 +105,49 @@ const SearchBot = () => {
     return () => clearInterval(timer);
   }, [isOpen]);
 
-  // Clear Chat Logic
-  const clearChat = (e) => {
-    e.stopPropagation();
-    setMessages([
-      { role: 'bot', text: 'New chat! New beginnings! New opportunities! 🧹 How else can I assist you today?' }
-    ]);
-  };
-
-  const handleSendMessage = (e) => {
+  // Handle manual input
+  const handleSendMessage = async (e) => {
     e.preventDefault();
     if (!input.trim()) return;
-
-    const userMessage = { role: 'user', text: input };
-    setMessages(prev => [...prev, userMessage]);
-
-    // Bot Logic: "Thinking" simulation
-    setTimeout(() => {
-      const botReply = generateBotResponse(input);
-      setMessages(prev => [...prev, botReply]);
-    }, 600); 
-
-    setInput('');
-  };
-
-  const generateBotResponse = (query) => {
-    const cleanInput = query.toLowerCase().trim();
-    const sections = document.querySelectorAll('section');
     
-    // --- 1. SMALL TALK LOGIC ---
-    if (['hi', 'hello', 'hey', 'hii'].includes(cleanInput)) {
-      return { role: 'bot', text: 'Hello! 👋 Nice to meet you. Looking for stadiums or recent news?' };
-    }
-    if (cleanInput.includes('who are you') || cleanInput.includes('your name')) {
-      return { role: 'bot', text: 'I am your dedicated Sporty Assistant! 🤖 I can help you navigate the PDY Sports portal.' };
-    }
-    if (cleanInput.includes('how are you')) {
-      return { role: 'bot', text: 'I am fueled up and ready to help! ⚡ How can I assist you?' };
-    }
-    if (cleanInput.includes('thank')) {
-      return { role: 'bot', text: 'Always happy to help an athlete! 🏆' };
-    }
+    const userMsg = { role: 'user', text: input };
+    setMessages(prev => [...prev, userMsg]);
+    
+    const queryToProcess = input;
+    setInput('');
 
-    // --- 2. WEBSITE SEARCH LOGIC ---
-    let match = null;
-    sections.forEach(s => {
-      if (s.innerText.toLowerCase().includes(cleanInput)) {
-        match = { 
-            id: s.id, 
-            title: s.querySelector('h1, h2, h3, h4')?.innerText || "that section" 
-        };
-      }
-    });
-
-    if (match) {
-      return { 
-        role: 'bot', 
-        text: `I found some details about "${query}" in the ${match.title} section. Shall we go there?`,
-        action: match.id 
-      };
-    } else {
-      return { 
-        role: 'bot', 
-        text: "I couldn't find a direct match for that. Try asking about 'Stadiums', 'Events', or 'Ministry'!" 
-      };
-    }
-  };
-
-  const scrollToSection = (id) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setIsOpen(false);
-    }
+    // Small delay to make it feel more "human"
+    setTimeout(async () => {
+      const botReply = await generateBotResponse(queryToProcess);
+      setMessages(prev => [...prev, botReply]);
+    }, 500); 
   };
 
   return (
     <div className="search-bot-container">
-      {/* Playful Bouncing Tooltip */}
       {showTooltip && !isOpen && (
         <div className="bot-tooltip">
-          <span className="wave-emoji">👋</span>
-          Need help finding something?
+          <span className="wave-emoji">👋</span> Need help?
           <div className="tooltip-arrow"></div>
         </div>
       )}
 
-      {/* Launcher Button */}
       <button className="bot-launcher" onClick={() => setIsOpen(!isOpen)}>
         <i className={`bi ${isOpen ? 'bi-x-lg' : 'bi-robot'}`}></i>
       </button>
 
-      {/* Unique Asymmetric Chat Box */}
       {isOpen && (
         <div className="search-chat-box shadow-lg">
           <div className="chat-header">
             <div className="header-content">
               <div className="bot-avatar-container">
-                <i className="bi bi-robot"></i>
+                <i className="bi bi-robot fs-4"></i>
                 <span className="online-indicator"></span>
               </div>
-              <div className="header-text">
-                <h6>Sporty Assistant</h6>
-                <p>Always here to help</p>
+              <div className="ms-2">
+                <h6 className="mb-0">Sporty Assistant</h6>
+                <p className="mb-0" style={{fontSize: '10px', opacity: 0.8}}>Global Site Search</p>
               </div>
-              {/* Clear Chat Button */}
-              <button className="clear-chat-btn" onClick={clearChat} title="Clear Conversation">
-                <i className="bi bi-trash3"></i>
-              </button>
             </div>
           </div>
           
@@ -142,10 +155,24 @@ const SearchBot = () => {
             {messages.map((msg, i) => (
               <div key={i} className={`message-bubble ${msg.role}`}>
                 {msg.text}
-                {msg.action && (
-                  <button className="btn-go" onClick={() => scrollToSection(msg.action)}>
-                    Explore Section <i className="bi bi-geo-alt-fill"></i>
-                  </button>
+                {msg.actions && (
+                  <div className="bot-actions-list mt-2">
+                    {msg.actions.map((action, idx) => (
+                      <button 
+                        key={idx}
+                        className="btn-go w-100 mb-2 text-start d-flex justify-content-between align-items-center" 
+                        onClick={() => handleActionClick(action)}
+                      >
+                        <div className="d-flex flex-column">
+                          <span className="fw-bold" style={{fontSize: '0.85rem'}}>{action.title}</span>
+                          <span style={{fontSize: '0.7rem', opacity: 0.7}}>
+                             Found in: {action.path === '/' ? 'Home' : 'About Us'}
+                          </span>
+                        </div>
+                        <i className="bi bi-geo-alt-fill"></i>
+                      </button>
+                    ))}
+                  </div>
                 )}
               </div>
             ))}
@@ -154,13 +181,12 @@ const SearchBot = () => {
 
           <form className="chat-input-area" onSubmit={handleSendMessage}>
             <input 
-              value={input}
-              onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask me something..."
-              autoFocus
+              value={input} 
+              onChange={(e) => setInput(e.target.value)} 
+              placeholder="Type your search here..." 
             />            
-            <button type="submit" disabled={!input.trim()} className="send-btn">
-              <i className="bi bi-send-check-fill"></i>
+            <button type="submit" className="send-btn" disabled={!input.trim()}>
+              <i className="bi bi-send-fill"></i>
             </button>
           </form>
         </div>
