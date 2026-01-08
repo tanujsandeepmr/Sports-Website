@@ -3,11 +3,9 @@ const path = require('path');
 
 const BASE_DIR = path.join(__dirname, '../components');
 
-// 1. HARD-CODED PRIORITY MAP
-// If the filename matches, use THIS path regardless of folder structure
 const FILE_PATH_MAP = {
     'About_Us_Page.js': '/about-us',
-    'About_Us.js': '/', // The section on Home
+    'About_Us.js': '/', 
     'Home.js': '/'
 };
 
@@ -28,7 +26,7 @@ const searchIndex = [];
 COMPONENT_DIRS.forEach(({ dir, folderName, path: defaultPath }) => {
     if (!fs.existsSync(dir)) return;
 
-    // FORCE PAGE ENTRY for About Us
+
     if (folderName.includes('About_Us')) {
         searchIndex.push({
             uid: `manual-fixed-about-page`,
@@ -49,7 +47,7 @@ COMPONENT_DIRS.forEach(({ dir, folderName, path: defaultPath }) => {
 
         const content = fs.readFileSync(path.join(dir, file), 'utf8');
         
-        // Use Priority Map first, then fallback to folder default
+
         const routePath = FILE_PATH_MAP[file] || defaultPath;
         const idMatch = content.match(/id=["']([^"']+)["']/);
         const sectionId = idMatch ? idMatch[1] : 'top';

@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 
-import { loadSearchIndex, searchAllPages } from '../Utilities/SearchData';
+import { searchAllPages } from '../Utilities/SearchData';
 import '../Styles/Header.css';
 
 const Header = ({ onSearch }) => { 
@@ -31,12 +31,9 @@ const Header = ({ onSearch }) => {
     if (value.trim().length > 0) {
       const matches = await searchAllPages(value);
       
-      // 1. FILTER: Absolute removal of anything containing "dropdown" or generic "menu"
-      // This ensures we only see real page content
-      const resultsWithIcons = matches
+          const resultsWithIcons = matches
         .filter(item => !item.snippet.toLowerCase().includes('dropdown') && !item.snippet.toLowerCase().includes('menu'))
         .map((item, index) => {
-          // CLEANING THE TITLE: Strip dropdown noise and format
           let displayTitle = item.title.toLowerCase();
           if (displayTitle.includes('dropdown')) {
              displayTitle = item.id.replace('dropdown', '').replace(/[_-]/g, ' ').trim();
@@ -46,7 +43,7 @@ const Header = ({ onSearch }) => {
           
           displayTitle = displayTitle.replace(/\b\w/g, l => l.toUpperCase());
 
-          // 2. ICON LOGIC
+          
           let icon = 'bi-file-earmark-text';
           const id = item.id.toLowerCase();
           if (id.includes('gallery')) icon = 'bi-images';
@@ -71,7 +68,6 @@ const Header = ({ onSearch }) => {
   const jumpToSection = (item) => {
     const appElement = document.querySelector('.App');
 
-    // RECURSIVE FINDER: Hunts for the ID after the page route has updated
     const performScrollAndHighlight = (isSmooth = true, attempts = 0) => {
       const element = document.getElementById(item.id);
       
@@ -93,12 +89,10 @@ const Header = ({ onSearch }) => {
     };
 
     if (location.pathname !== item.path) {
-      // CROSS-PAGE JUMP: Add cloak and navigate
       if (appElement) appElement.classList.add('is-jumping');
       navigate(item.path);
       setTimeout(() => performScrollAndHighlight(false), 150);
     } else {
-      // SAME-PAGE JUMP
       performScrollAndHighlight(true);
     }
 

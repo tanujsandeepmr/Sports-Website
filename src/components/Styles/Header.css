@@ -608,8 +608,8 @@
 }
 
 .rec-item:hover {
-  background: linear-gradient(135deg, rgba(66, 146, 199, 0.1) 0%, rgba(6, 30, 189, 0.05) 100%);
-  border-color: rgba(66, 146, 199, 0.2);
+  background: linear-gradient(135deg, rgba(6, 54, 211, 0.1) 0%, rgba(3, 35, 241, 0.932) 100%);
+  border-color: rgba(3, 35, 241, 0.932);
   transform: translateX(5px);
 }
 
@@ -660,7 +660,7 @@
   opacity: 1;
   transform: translateX(0);
   background: #ffb300;
-  color: white;
+  color: rgb(255, 255, 255);
 }
 
 /* ==========================================================================

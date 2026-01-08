@@ -3,8 +3,8 @@
    ========================================================================== */
 .search-bot-container {
   position: fixed;
-  bottom: 75px; /* Standard spacing from bottom */
-  right: 30px;  /* Positioned to the Right */
+  bottom: 75px; 
+  right: 30px;  
   z-index: 10000;
   font-family: 'DM Sans', sans-serif;
   display: block;
@@ -15,13 +15,12 @@
    ========================================================================== */
 .bot-tooltip {
   position: absolute;
-  right: 75px; /* Sits to the LEFT of the launcher button */
+  right: 75px; 
   bottom: 15px;
   width: 220px;
   background: linear-gradient(135deg, #f1c603 0%, #f0ec09 100%);
   color: #1a237e;
   padding: 12px 18px;
-  /* ASYMMETRIC SHAPE: Rounded except bottom-right to point to bot */
   border-radius: 18px 18px 2px 18px; 
   font-size: 0.85rem;
   font-weight: 700;
@@ -29,20 +28,18 @@
   border: 1.5px solid #f0ec09;
   pointer-events: none;
   z-index: 10001;
-  /* Animation updated to slide in from the right */
   animation: bounceInRight 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55), bubbleFloat 3s ease-in-out infinite;
 }
 
-/* The Triangle Arrow pointing RIGHT to the launcher */
 .tooltip-arrow {
   position: absolute;
-  right: -11px; /* Attached to the right side of the bubble */
+  right: -11px; 
   bottom: -1px;
   width: 0;
   height: 0;
   border-top: 10px solid transparent;
   border-bottom: 0px solid transparent;
-  border-left: 12px solid #f0ec09; /* Points to the right */
+  border-left: 12px solid #f0ec09; 
 }
 
 @keyframes bounceInRight {
@@ -105,18 +102,20 @@
 }
 
 /* ==========================================================================
-   5. PROFESSIONAL HEADER & CLEAR BTN
+   5. PROFESSIONAL HEADER & NEW CLEAR BTN
    ========================================================================== */
 .chat-header {
   background: linear-gradient(135deg, #1a237e 0%, #303f9f 100%);
   color: #ffffff;
   padding: 20px 15px;
   border-bottom: 3px solid #ffb300;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .header-content { display: flex; align-items: center; gap: 12px; }
 
-.header-text { flex-grow: 1; }
 .header-text h6 { margin: 0; font-size: 1rem; font-weight: 700; }
 .header-text p { margin: 0; font-size: 0.7rem; opacity: 0.8; font-weight: 600; text-transform: uppercase; }
 
@@ -146,23 +145,66 @@
   box-shadow: 0 0 8px rgba(76, 175, 80, 0.6);
 }
 
+/* ==========================================================================
+   THE "BUZZER" CLEAR BUTTON
+   ========================================================================== */
 .clear-chat-btn {
   background: rgba(255, 255, 255, 0.1);
-  border: none;
+  border: 2px solid rgba(255, 255, 255, 0.2);
   color: white;
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
   display: flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  transition: all 0.2s ease;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
+/* Hover: Shake like a buzzer and turn red */
 .clear-chat-btn:hover {
-  background: rgba(255, 255, 255, 0.25);
-  color: #ffb300;
+  background: #ff4757;
+  border-color: #ff6b81;
+  transform: scale(1.1);
+  animation: buzzerShake 1s infinite;
+  box-shadow: 0 0 15px rgba(255, 71, 87, 0.6);
+}
+
+/* Clicking: Squish effect */
+.clear-chat-btn:active {
+  transform: scale(0.9);
+}
+
+/* The neon glow pulse */
+.btn-glow {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: white;
+  opacity: 0;
+  transition: opacity 0.3s;
+  filter: blur(10px);
+}
+
+.clear-chat-btn:hover .btn-glow {
+  opacity: 0.3;
+}
+
+/* Animations */
+@keyframes buzzerShake {
+  0% { transform: translateX(0) rotate(0); }
+  25% { transform: translateX(2px) rotate(1deg); }
+  50% { transform: translateX(-2px) rotate(-1deg); }
+  75% { transform: translateX(2px) rotate(1deg); }
+  100% { transform: translateX(0) rotate(0); }
+}
+
+/* Transition for the chat window clearing */
+.chat-window {
+  transition: all 0.3s ease-out;
 }
 
 /* ==========================================================================
@@ -177,6 +219,9 @@
   max-height: 380px;
   overflow-y: auto;
   scroll-behavior: smooth;
+  display: flex;
+  flex-direction: column;
+  position: relative;
 }
 
 .message-bubble {
@@ -201,42 +246,19 @@
   border-radius: 15px 15px 2px 15px;
 }
 
-/* TYPING DOTS ANIMATION */
-.typing-dots {
-  display: flex;
-  gap: 4px;
-  padding: 4px 0;
-}
-
-.typing-dots span {
-  width: 6px;
-  height: 6px;
-  background: #1a237e;
-  border-radius: 50%;
-  animation: dotJump 1.4s infinite ease-in-out;
-}
-
-.typing-dots span:nth-child(2) { animation-delay: 0.2s; }
-.typing-dots span:nth-child(3) { animation-delay: 0.4s; }
-
-@keyframes dotJump {
-  0%, 80%, 100% { transform: scale(0); opacity: 0.3; }
-  40% { transform: scale(1); opacity: 1; }
-}
-
 /* ==========================================================================
-   7. TAKE ME THERE BUTTON & INPUT
+   7. THE REINSTATED "SHIMMER" GO BUTTONS
    ========================================================================== */
 .btn-go {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between; /* Brought back the space-between layout */
   gap: 8px;
   margin-top: 12px;
   background: linear-gradient(135deg, #ffb300 0%, #ff8f00 100%);
   color: #1a237e !important;
   border: none;
-  padding: 8px 16px;
+  padding: 10px 16px;
   border-radius: 10px;
   font-size: 0.75rem;
   font-weight: 800;
@@ -266,6 +288,61 @@
   100% { left: 150%; }
 }
 
+/* ==========================================================================
+   8. NEW: SCROLL TO BOTTOM BUTTON
+   ========================================================================== */
+.scroll-to-bottom-btn {
+    position: sticky;
+    bottom: 5px;
+    align-self: center;
+    width: 32px;
+    height: 32px;
+    background: #ffb300;
+    color: #1a237e;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    cursor: pointer;
+    z-index: 100;
+    font-size: 1.2rem;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+/* ==========================================================================
+   9. TYPING ANIMATION
+   ========================================================================== */
+.message-bubble.typing {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: fit-content;
+  padding: 12px 16px;
+  background: #ffffff;
+  border-radius: 15px 15px 15px 2px;
+}
+
+.message-bubble.typing .dot {
+  width: 6px;
+  height: 6px;
+  background: #1a237e;
+  border-radius: 50%;
+  animation: typing 1.4s infinite ease-in-out;
+}
+
+.message-bubble.typing .dot:nth-child(2) { animation-delay: 0.2s; }
+.message-bubble.typing .dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes typing {
+  0%, 80%, 100% { transform: translateY(0); }
+  40% { transform: translateY(-6px); }
+}
+
+/* ==========================================================================
+   10. CHAT INPUT & SEND BTN
+   ========================================================================== */
 .chat-input-area {
   padding: 15px;
   background: #ffffff;
@@ -280,6 +357,7 @@
   border: 1px solid transparent;
   border-radius: 30px;
   padding: 12px 20px;
+  font-size: 0.9rem;
 }
 
 .send-btn {
@@ -296,7 +374,7 @@
 }
 
 /* ==========================================================================
-   8. DARK MODE
+   11. DARK MODE SUPPORT (Reinstated)
    ========================================================================== */
 [data-theme='dark'] .search-chat-box { background: #121212; border-color: #2c2c2c; }
 
@@ -310,7 +388,8 @@
 [data-theme='dark'] .message-bubble.bot { background: #2d2d2d; color: #efefef; }
 [data-theme='dark'] .chat-input-area { background: #1a1a1a; border-top-color: #2c2c2c; }
 [data-theme='dark'] .chat-input-area input { background: #252525; color: white; }
-[data-theme='dark'] .typing-dots span { background: #ffb300; }
+[data-theme='dark'] .message-bubble.typing { background: #2d2d2d; }
+[data-theme='dark'] .message-bubble.typing .dot { background: #ffb300; }
 
 @media (max-width: 480px) {
   .search-chat-box { width: 300px; left: -10px; }

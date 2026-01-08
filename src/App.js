@@ -34,15 +34,15 @@ function AnimatedRoutes() {
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
         
-        {/* FIX: Changed path from '/about' to '/about-us' to match searchIndex.json */}
+        
         <Route path="/about-us" element={<AboutPage />} /> 
         
-        {/* Optional: Redirect old '/about' to '/about-us' to prevent 404s */}
+        
         <Route path="/about" element={<Navigate to="/about-us" replace />} />
 
         <Route path="/all-events" element={<Home />} />
         
-        {/* Wildcard: If no path matches, go to Home */}
+        
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </AnimatePresence>
