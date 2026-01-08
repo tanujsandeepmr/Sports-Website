@@ -5,7 +5,7 @@ import './ChatBot.css';
 
 const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const [showTooltip, setShowTooltip] = useState(false);
+  const [showTooltip] = useState(false);
   const [isTyping, setIsTyping] = useState(false);
   const [showScrollBtn, setShowScrollBtn] = useState(false);
   const [input, setInput] = useState('');
@@ -28,7 +28,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const getPersonalityResponse = (cleanInput) => {
     const personalityMap = [
       {
-        keys: ['hi', 'hello', 'hey', 'hii', 'greetings', 'start', 'namaskar', 'vanakam', 'hiya', 'heya', 'sup', 'whatsup', 'vanakkam', 'namaste', 'namasthe'],
+        keys: ['hi', 'hello', 'hey', 'hii', 'greetings', 'start', 'namaskar', 'vanakam', 'hiya', 'heya', 'sup', 'whatsup', 'vanakkam', 'namaste', 'namasthe', 'hola', 'halo'],
         response: "Hello Champ! 👋 I'm ready for the game. I can help you find any section on this site. What are we looking for?"
       },
       {
@@ -88,7 +88,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
-  // --- BOT LOGIC (With Sport-Specific Phrases) ---
+  // --- BOT LOGIC ---
   const generateBotResponse = useCallback(async (query) => {
     const cleanInput = query.toLowerCase().trim();
     const personalityReply = getPersonalityResponse(cleanInput);
