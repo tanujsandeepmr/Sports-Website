@@ -5,7 +5,6 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 
-// 1. Import the Index Loader from your SearchData utility
 import { loadSearchIndex } from './components/Utilities/SearchData';
 
 // Layout Components
@@ -18,29 +17,32 @@ import SearchBot from './components/Utilities/ChatBot';
 import Home from './components/Home/Homepage';
 import AboutPage from './components/About_Us/About_Us_Page';
 
-/**
- * ScrollToTop Utility: Ensures the page starts at the top on every route change
- */
 function ScrollToTop() {
   const { pathname } = useLocation();
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (!window.location.hash) {
+      window.scrollTo(0, 0);
+    }
   }, [pathname]);
   return null;
 }
 
-/**
- * AnimatedRoutes Component: Handles page transitions and routing
- */
 function AnimatedRoutes() {
   const location = useLocation();
-
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
-        <Route path="/about" element={<AboutPage />} />           
+        
+        {/* FIX: Changed path from '/about' to '/about-us' to match searchIndex.json */}
+        <Route path="/about-us" element={<AboutPage />} /> 
+        
+        {/* Optional: Redirect old '/about' to '/about-us' to prevent 404s */}
+        <Route path="/about" element={<Navigate to="/about-us" replace />} />
+
         <Route path="/all-events" element={<Home />} />
+        
+        {/* Wildcard: If no path matches, go to Home */}
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </AnimatePresence>
@@ -48,33 +50,16 @@ function AnimatedRoutes() {
 }
 
 function App() {
-  // STATE BRIDGE: Holds the search term from Header to pass to SearchBot
   const [externalSearch, setExternalSearch] = useState("");
 
-  // 2. PRE-LOAD SEARCH INDEX
-  // This fetches searchIndex.json once on startup so the bot is ready immediately
   useEffect(() => {
     loadSearchIndex();
   }, []);
 
-  const appBackgroundStyle = {
-    backgroundImage: "url('/Assets/Images/BG-img.webp')",
-    backgroundSize: 'cover',
-    backgroundPosition: 'center',
-    backgroundRepeat: 'no-repeat',
-    backgroundAttachment: 'fixed',
-    minHeight: '100vh',
-    display: 'flex',
-    flexDirection: 'column',
-    position: 'relative'
-  };
-
   return (
-      <Router>
+    <Router>
       <ScrollToTop /> 
-
-      <div className="App" style={appBackgroundStyle}>
-        {/* Header updates the bridge state when a user searches */}
+      <div className="App">
         <Header onSearch={(term) => setExternalSearch(term)} />
         
         <main className="content-wrapper">
@@ -83,7 +68,6 @@ function App() {
 
         <Footer />
 
-        {/* SearchBot watches externalSearch and opens automatically when it changes */}
         <SearchBot 
           externalQuery={externalSearch} 
           resetExternalQuery={() => setExternalSearch("")} 

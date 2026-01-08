@@ -1,3498 +1,1482 @@
 [
   {
-    "uid": "/-AboutUs.js-0",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-AboutUs.js-1",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-AboutUs.js-2",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "react-router-dom",
-    "snippet": "react-router-dom"
-  },
-  {
-    "uid": "/-AboutUs.js-3",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "about",
-    "snippet": "about"
-  },
-  {
-    "uid": "/-AboutUs.js-4",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "about-section overflow-hidden",
-    "snippet": "about-section overflow-hidden"
-  },
-  {
-    "uid": "/-AboutUs.js-5",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "align-items-center g-5",
-    "snippet": "align-items-center g-5"
-  },
-  {
-    "uid": "/-AboutUs.js-6",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "reveal-left ${isvisible ?",
-    "snippet": "reveal-left ${isVisible ?"
-  },
-  {
-    "uid": "/-AboutUs.js-7",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "}>\r\n            <div classname=",
-    "snippet": "}>\r\n            <div className="
-  },
-  {
-    "uid": "/-AboutUs.js-8",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": ">\r\n              <div classname=",
-    "snippet": ">\r\n              <div className="
-  },
-  {
-    "uid": "/-AboutUs.js-9",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": ">\r\n                <div classname=",
-    "snippet": ">\r\n                <div className="
-  },
-  {
-    "uid": "/-AboutUs.js-10",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-AboutUs.js-11",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "}>\r\n            <div classname=",
-    "snippet": "}>\r\n            <div className="
-  },
-  {
-    "uid": "/-AboutUs.js-12",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": ">\r\n              <row classname=",
-    "snippet": ">\r\n              <Row className="
-  },
-  {
-    "uid": "/-AboutUs.js-13",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": ">\r\n                <col xs={12}>\r\n                  <img \r\n                    src=",
-    "snippet": ">\r\n                <Col xs={12}>\r\n                  <img \r\n                    src="
-  },
-  {
-    "uid": "/-AboutUs.js-14",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-AboutUs.js-15",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-AboutUs.js-16",
-    "id": "about",
-    "path": "/",
-    "title": "ABOUT",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Events.js-0",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-Events.js-1",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-Events.js-2",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "jan.",
-    "snippet": "JAN."
-  },
-  {
-    "uid": "/-Events.js-3",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-4",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-5",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-6",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-7",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-8",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-9",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-10",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-11",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-12",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-13",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-14",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-15",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-16",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-17",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-18",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-19",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-20",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-21",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-22",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-23",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-24",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-25",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "s freedom from british rule in 1947.",
-    "snippet": "s freedom from British rule in 1947."
-  },
-  {
-    "uid": "/-Events.js-26",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "aug.",
-    "snippet": "AUG."
-  },
-  {
-    "uid": "/-Events.js-27",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-28",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-29",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-30",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-31",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-32",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-33",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-34",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-35",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-36",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-37",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-38",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-39",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-40",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-41",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-42",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-43",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-44",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-45",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "},\r\n    { month:",
-    "snippet": "},\r\n    { month:"
-  },
-  {
-    "uid": "/-Events.js-46",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", day:",
-    "snippet": ", day:"
-  },
-  {
-    "uid": "/-Events.js-47",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", title:",
-    "snippet": ", title:"
-  },
-  {
-    "uid": "/-Events.js-48",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", desc:",
-    "snippet": ", desc:"
-  },
-  {
-    "uid": "/-Events.js-49",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "}\r\n  ];\r\n\r\n  return (\r\n    <section id=",
-    "snippet": "}\r\n  ];\r\n\r\n  return (\r\n    <section id="
-  },
-  {
-    "uid": "/-Events.js-50",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "ref={sectionref}>\r\n      <container fluid classname=",
-    "snippet": "ref={sectionRef}>\r\n      <Container fluid className="
-  },
-  {
-    "uid": "/-Events.js-51",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-Events.js-52",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "}>\r\n          <div classname=",
-    "snippet": "}>\r\n          <div className="
-  },
-  {
-    "uid": "/-Events.js-53",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n            <div classname=",
-    "snippet": ">\r\n            <div className="
-  },
-  {
-    "uid": "/-Events.js-54",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-Events.js-55",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "}>\r\n          <h1 classname=",
-    "snippet": "}>\r\n          <h1 className="
-  },
-  {
-    "uid": "/-Events.js-56",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n            current & upcoming <span classname=",
-    "snippet": ">\r\n            Current & Upcoming <span className="
-  },
-  {
-    "uid": "/-Events.js-57",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", prevel:",
-    "snippet": ", prevEl:"
-  },
-  {
-    "uid": "/-Events.js-58",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "}}\r\n              pagination={{ el:",
-    "snippet": "}}\r\n              pagination={{ el:"
-  },
-  {
-    "uid": "/-Events.js-59",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ", clickable: true, renderbullet: (i, classname) =>",
-    "snippet": ", clickable: true, renderBullet: (i, className) =>"
-  },
-  {
-    "uid": "/-Events.js-60",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "${classname} slider-dot",
-    "snippet": "${className} slider-dot"
-  },
-  {
-    "uid": "/-Events.js-61",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n                    <div classname=",
-    "snippet": ">\r\n                    <div className="
-  },
-  {
-    "uid": "/-Events.js-62",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n                      <div classname=",
-    "snippet": ">\r\n                      <div className="
-  },
-  {
-    "uid": "/-Events.js-63",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n                        <div classname=",
-    "snippet": ">\r\n                        <div className="
-  },
-  {
-    "uid": "/-Events.js-64",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "><h6 classname=",
-    "snippet": "><h6 className="
-  },
-  {
-    "uid": "/-Events.js-65",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "><p classname=",
-    "snippet": "><p className="
-  },
-  {
-    "uid": "/-Events.js-66",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "><i classname=",
-    "snippet": "><i className="
-  },
-  {
-    "uid": "/-Events.js-67",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "><i classname=",
-    "snippet": "><i className="
-  },
-  {
-    "uid": "/-Events.js-68",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "centered \r\n        scrollable\r\n        contentclassname=",
-    "snippet": "centered \r\n        scrollable\r\n        contentClassName="
-  },
-  {
-    "uid": "/-Events.js-69",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n        <modal.header closebutton classname=",
-    "snippet": ">\r\n        <Modal.Header closeButton className="
-  },
-  {
-    "uid": "/-Events.js-70",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n          <modal.title classname=",
-    "snippet": ">\r\n          <Modal.Title className="
-  },
-  {
-    "uid": "/-Events.js-71",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n            <small classname=",
-    "snippet": ">\r\n            <small className="
-  },
-  {
-    "uid": "/-Events.js-72",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n          <row classname=",
-    "snippet": ">\r\n          <Row className="
-  },
-  {
-    "uid": "/-Events.js-73",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": "}>\r\n                  <div classname=",
-    "snippet": "}>\r\n                  <div className="
-  },
-  {
-    "uid": "/-Events.js-74",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n                    <span classname=",
-    "snippet": ">\r\n                    <span className="
-  },
-  {
-    "uid": "/-Events.js-75",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n                    <h5 classname=",
-    "snippet": ">\r\n                    <h5 className="
-  },
-  {
-    "uid": "/-Events.js-76",
-    "id": "events",
-    "path": "/",
-    "title": "EVENTS",
-    "content": ">\r\n                    <i classname=",
-    "snippet": ">\r\n                    <i className="
-  },
-  {
-    "uid": "/-Footer.js-0",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-Footer.js-1",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-Footer.js-2",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "framer-motion",
-    "snippet": "framer-motion"
-  },
-  {
-    "uid": "/-Footer.js-3",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "bi-trophy",
-    "snippet": "bi-trophy"
-  },
-  {
-    "uid": "/-Footer.js-4",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", left:",
-    "snippet": ", left:"
-  },
-  {
-    "uid": "/-Footer.js-5",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", duration: 20 },\r\n    { icon:",
-    "snippet": ", duration: 20 },\r\n    { icon:"
-  },
-  {
-    "uid": "/-Footer.js-6",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", size:",
-    "snippet": ", size:"
-  },
-  {
-    "uid": "/-Footer.js-7",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", top:",
-    "snippet": ", top:"
-  },
-  {
-    "uid": "/-Footer.js-8",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", left:",
-    "snippet": ", left:"
-  },
-  {
-    "uid": "/-Footer.js-9",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", duration: 25 },\r\n    { icon:",
-    "snippet": ", duration: 25 },\r\n    { icon:"
-  },
-  {
-    "uid": "/-Footer.js-10",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", size:",
-    "snippet": ", size:"
-  },
-  {
-    "uid": "/-Footer.js-11",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", top:",
-    "snippet": ", top:"
-  },
-  {
-    "uid": "/-Footer.js-12",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", left:",
-    "snippet": ", left:"
-  },
-  {
-    "uid": "/-Footer.js-13",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", duration: 22 },\r\n    { icon:",
-    "snippet": ", duration: 22 },\r\n    { icon:"
-  },
-  {
-    "uid": "/-Footer.js-14",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", size:",
-    "snippet": ", size:"
-  },
-  {
-    "uid": "/-Footer.js-15",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", top:",
-    "snippet": ", top:"
-  },
-  {
-    "uid": "/-Footer.js-16",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", left:",
-    "snippet": ", left:"
-  },
-  {
-    "uid": "/-Footer.js-17",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", duration: 18 },\r\n    { icon:",
-    "snippet": ", duration: 18 },\r\n    { icon:"
-  },
-  {
-    "uid": "/-Footer.js-18",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", size:",
-    "snippet": ", size:"
-  },
-  {
-    "uid": "/-Footer.js-19",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", top:",
-    "snippet": ", top:"
-  },
-  {
-    "uid": "/-Footer.js-20",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", left:",
-    "snippet": ", left:"
-  },
-  {
-    "uid": "/-Footer.js-21",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", duration: 24 },\r\n    { icon:",
-    "snippet": ", duration: 24 },\r\n    { icon:"
-  },
-  {
-    "uid": "/-Footer.js-22",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", size:",
-    "snippet": ", size:"
-  },
-  {
-    "uid": "/-Footer.js-23",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", top:",
-    "snippet": ", top:"
-  },
-  {
-    "uid": "/-Footer.js-24",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", left:",
-    "snippet": ", left:"
-  },
-  {
-    "uid": "/-Footer.js-25",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", duration: 19 },\r\n  ];\r\n\r\n  return (\r\n    <footer classname=",
-    "snippet": ", duration: 19 },\r\n  ];\r\n\r\n  return (\r\n    <footer className="
-  },
-  {
-    "uid": "/-Footer.js-26",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n        <container>\r\n          <div classname=",
-    "snippet": ">\r\n        <Container>\r\n          <div className="
-  },
-  {
-    "uid": "/-Footer.js-27",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Footer.js-28",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Footer.js-29",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Footer.js-30",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Footer.js-31",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Footer.js-32",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "style={{ minheight:",
-    "snippet": "style={{ minHeight:"
-  },
-  {
-    "uid": "/-Footer.js-33",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "}}\r\n              style={{\r\n                position:",
-    "snippet": "}}\r\n              style={{\r\n                position:"
-  },
-  {
-    "uid": "/-Footer.js-34",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ",\r\n                lineheight: 1,\r\n                zindex: 1,\r\n                filter:",
-    "snippet": ",\r\n                lineHeight: 1,\r\n                zIndex: 1,\r\n                filter:"
-  },
-  {
-    "uid": "/-Footer.js-35",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "style={{ zindex: 5 }}>\r\n          <row classname=",
-    "snippet": "style={{ zIndex: 5 }}>\r\n          <Row className="
-  },
-  {
-    "uid": "/-Footer.js-36",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Footer.js-37",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n                <p classname=",
-    "snippet": ">\r\n                <p className="
-  },
-  {
-    "uid": "/-Footer.js-38",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><i classname=",
-    "snippet": "><i className="
-  },
-  {
-    "uid": "/-Footer.js-39",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><i classname=",
-    "snippet": "><i className="
-  },
-  {
-    "uid": "/-Footer.js-40",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n                <li classname=",
-    "snippet": ">\r\n                <li className="
-  },
-  {
-    "uid": "/-Footer.js-41",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-42",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-43",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-44",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-45",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-46",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n                <li classname=",
-    "snippet": ">\r\n                <li className="
-  },
-  {
-    "uid": "/-Footer.js-47",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-48",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-49",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Footer.js-50",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "><a href=",
-    "snippet": "><a href="
-  },
-  {
-    "uid": "/-Header.js-0",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-Header.js-1",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-Header.js-2",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "react-router-dom",
-    "snippet": "react-router-dom"
-  },
-  {
-    "uid": "/-Header.js-3",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "framer-motion",
-    "snippet": "framer-motion"
-  },
-  {
-    "uid": "/-Header.js-4",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "the",
-    "snippet": "the"
-  },
-  {
-    "uid": "/-Header.js-5",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "total matches found for",
-    "snippet": "Total Matches Found for"
-  },
-  {
-    "uid": "/-Header.js-6",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ") || displaytitle.includes(",
-    "snippet": ") || displayTitle.includes("
-  },
-  {
-    "uid": "/-Header.js-7",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ";\r\n        const id = item.id.tolowercase();\r\n        if (id.includes(",
-    "snippet": ";\r\n        const id = item.id.toLowerCase();\r\n        if (id.includes("
-  },
-  {
-    "uid": "/-Header.js-8",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")) icon =",
-    "snippet": ")) icon ="
-  },
-  {
-    "uid": "/-Header.js-9",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ";\r\n        if (id.includes(",
-    "snippet": ";\r\n        if (id.includes("
-  },
-  {
-    "uid": "/-Header.js-10",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ") || id.includes(",
-    "snippet": ") || id.includes("
-  },
-  {
-    "uid": "/-Header.js-11",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")) icon =",
-    "snippet": ")) icon ="
-  },
-  {
-    "uid": "/-Header.js-12",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ";\r\n        if (id.includes(",
-    "snippet": ";\r\n        if (id.includes("
-  },
-  {
-    "uid": "/-Header.js-13",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ") || id.includes(",
-    "snippet": ") || id.includes("
-  },
-  {
-    "uid": "/-Header.js-14",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")) icon =",
-    "snippet": ")) icon ="
-  },
-  {
-    "uid": "/-Header.js-15",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ";\r\n        if (id.includes(",
-    "snippet": ";\r\n        if (id.includes("
-  },
-  {
-    "uid": "/-Header.js-16",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")) icon =",
-    "snippet": ")) icon ="
-  },
-  {
-    "uid": "/-Header.js-17",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ";\r\n        if (id.includes(",
-    "snippet": ";\r\n        if (id.includes("
-  },
-  {
-    "uid": "/-Header.js-18",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ") || id.includes(",
-    "snippet": ") || id.includes("
-  },
-  {
-    "uid": "/-Header.js-19",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")) icon =",
-    "snippet": ")) icon ="
-  },
-  {
-    "uid": "/-Header.js-20",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "});\r\n        element.classlist.add(",
-    "snippet": "});\r\n        element.classList.add("
-  },
-  {
-    "uid": "/-Header.js-21",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ");\r\n        settimeout(() => element.classlist.remove(",
-    "snippet": ");\r\n        setTimeout(() => element.classList.remove("
-  },
-  {
-    "uid": "/-Header.js-22",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "&& onsearch) {\r\n      onsearch(searchquery);\r\n      setsearchquery(",
-    "snippet": "&& onSearch) {\r\n      onSearch(searchQuery);\r\n      setSearchQuery("
-  },
-  {
-    "uid": "/-Header.js-23",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ", newtheme ?",
-    "snippet": ", newTheme ?"
-  },
-  {
-    "uid": "/-Header.js-24",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ",\r\n          ],\r\n        },\r\n        { duration: 500, easing:",
-    "snippet": ",\r\n          ],\r\n        },\r\n        { duration: 500, easing:"
-  },
-  {
-    "uid": "/-Header.js-25",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ", pseudoelement:",
-    "snippet": ", pseudoElement:"
-  },
-  {
-    "uid": "/-Header.js-26",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "});\r\n    }\r\n    handleclose();\r\n  };\r\n\r\n  const speakpage = () => {\r\n    if (!(",
-    "snippet": "});\r\n    }\r\n    handleClose();\r\n  };\r\n\r\n  const speakPage = () => {\r\n    if (!("
-  },
-  {
-    "uid": "/-Header.js-27",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n      <div classname=",
-    "snippet": ">\r\n      <div className="
-  },
-  {
-    "uid": "/-Header.js-28",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n        <container fluid classname=",
-    "snippet": ">\r\n        <Container fluid className="
-  },
-  {
-    "uid": "/-Header.js-29",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n          <div classname=",
-    "snippet": ">\r\n          <div className="
-  },
-  {
-    "uid": "/-Header.js-30",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n            <img src=",
-    "snippet": ">\r\n            <img src="
-  },
-  {
-    "uid": "/-Header.js-31",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Header.js-32",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "style={{ height:",
-    "snippet": "style={{ height:"
-  },
-  {
-    "uid": "/-Header.js-33",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n            <button classname=",
-    "snippet": ">\r\n            <button className="
-  },
-  {
-    "uid": "/-Header.js-34",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n              <button onclick={speakpage} classname=",
-    "snippet": ">\r\n              <button onClick={speakPage} className="
-  },
-  {
-    "uid": "/-Header.js-35",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <i classname=",
-    "snippet": ">\r\n                <i className="
-  },
-  {
-    "uid": "/-Header.js-36",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "style={{fontsize:",
-    "snippet": "style={{fontSize:"
-  },
-  {
-    "uid": "/-Header.js-37",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ", border:",
-    "snippet": ", border:"
-  },
-  {
-    "uid": "/-Header.js-38",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n              <button classname=",
-    "snippet": ">\r\n              <button className="
-  },
-  {
-    "uid": "/-Header.js-39",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n              <button onclick={toggletheme} classname=",
-    "snippet": ">\r\n              <button onClick={toggleTheme} className="
-  },
-  {
-    "uid": "/-Header.js-40",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <animatepresence mode=",
-    "snippet": ">\r\n                <AnimatePresence mode="
-  },
-  {
-    "uid": "/-Header.js-41",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "initial={false}>\r\n                  <motion.div\r\n                    key={isdarkmode ?",
-    "snippet": "initial={false}>\r\n                  <motion.div\r\n                    key={isDarkMode ?"
-  },
-  {
-    "uid": "/-Header.js-42",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n        <container fluid classname=",
-    "snippet": ">\r\n        <Container fluid className="
-  },
-  {
-    "uid": "/-Header.js-43",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n          <navbar.brand as={link} to=",
-    "snippet": ">\r\n          <Navbar.Brand as={Link} to="
-  },
-  {
-    "uid": "/-Header.js-44",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n            <img src=",
-    "snippet": ">\r\n            <img src="
-  },
-  {
-    "uid": "/-Header.js-45",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Header.js-46",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "style={{ height:",
-    "snippet": "style={{ height:"
-  },
-  {
-    "uid": "/-Header.js-47",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "style={{height:",
-    "snippet": "style={{height:"
-  },
-  {
-    "uid": "/-Header.js-48",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Header.js-49",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "style={{ height:",
-    "snippet": "style={{ height:"
-  },
-  {
-    "uid": "/-Header.js-50",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "}} classname=",
-    "snippet": "}} className="
-  },
-  {
-    "uid": "/-Header.js-51",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n              <h6 classname=",
-    "snippet": ">\r\n              <h6 className="
-  },
-  {
-    "uid": "/-Header.js-52",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n            <div classname=",
-    "snippet": ">\r\n            <div className="
-  },
-  {
-    "uid": "/-Header.js-53",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n              <nav.link as={link} to=",
-    "snippet": ">\r\n              <Nav.Link as={Link} to="
-  },
-  {
-    "uid": "/-Header.js-54",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "show={activekey ===",
-    "snippet": "show={activeKey ==="
-  },
-  {
-    "uid": "/-Header.js-55",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "} onmouseenter={() => setactivekey(",
-    "snippet": "} onMouseEnter={() => setActiveKey("
-  },
-  {
-    "uid": "/-Header.js-56",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} onmouseleave={() => setactivekey(null)} onclick={() => navigate(",
-    "snippet": ")} onMouseLeave={() => setActiveKey(null)} onClick={() => navigate("
-  },
-  {
-    "uid": "/-Header.js-57",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} id=",
-    "snippet": ")} id="
-  },
-  {
-    "uid": "/-Header.js-58",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <navdropdown.item as={link} to=",
-    "snippet": ">\r\n                <NavDropdown.Item as={Link} to="
-  },
-  {
-    "uid": "/-Header.js-59",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "show={activekey ===",
-    "snippet": "show={activeKey ==="
-  },
-  {
-    "uid": "/-Header.js-60",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "} onmouseenter={() => setactivekey(",
-    "snippet": "} onMouseEnter={() => setActiveKey("
-  },
-  {
-    "uid": "/-Header.js-61",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} onmouseleave={() => setactivekey(null)} id=",
-    "snippet": ")} onMouseLeave={() => setActiveKey(null)} id="
-  },
-  {
-    "uid": "/-Header.js-62",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <navdropdown.item onclick={() => handlesectionclick(",
-    "snippet": ">\r\n                <NavDropdown.Item onClick={() => handleSectionClick("
-  },
-  {
-    "uid": "/-Header.js-63",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "show={activekey ===",
-    "snippet": "show={activeKey ==="
-  },
-  {
-    "uid": "/-Header.js-64",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "} onmouseenter={() => setactivekey(",
-    "snippet": "} onMouseEnter={() => setActiveKey("
-  },
-  {
-    "uid": "/-Header.js-65",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} onmouseleave={() => setactivekey(null)} id=",
-    "snippet": ")} onMouseLeave={() => setActiveKey(null)} id="
-  },
-  {
-    "uid": "/-Header.js-66",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <navdropdown.item onclick={() => handlesectionclick(",
-    "snippet": ">\r\n                <NavDropdown.Item onClick={() => handleSectionClick("
-  },
-  {
-    "uid": "/-Header.js-67",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} classname=",
-    "snippet": ")} className="
-  },
-  {
-    "uid": "/-Header.js-68",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "show={activekey ===",
-    "snippet": "show={activeKey ==="
-  },
-  {
-    "uid": "/-Header.js-69",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "} onmouseenter={() => setactivekey(",
-    "snippet": "} onMouseEnter={() => setActiveKey("
-  },
-  {
-    "uid": "/-Header.js-70",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} onmouseleave={() => setactivekey(null)} onclick={() => handlesectionclick(",
-    "snippet": ")} onMouseLeave={() => setActiveKey(null)} onClick={() => handleSectionClick("
-  },
-  {
-    "uid": "/-Header.js-71",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} id=",
-    "snippet": ")} id="
-  },
-  {
-    "uid": "/-Header.js-72",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <navdropdown.item onclick={() => handlesectionclick(",
-    "snippet": ">\r\n                <NavDropdown.Item onClick={() => handleSectionClick("
-  },
-  {
-    "uid": "/-Header.js-73",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "show={activekey ===",
-    "snippet": "show={activeKey ==="
-  },
-  {
-    "uid": "/-Header.js-74",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "} onmouseenter={() => setactivekey(",
-    "snippet": "} onMouseEnter={() => setActiveKey("
-  },
-  {
-    "uid": "/-Header.js-75",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} onmouseleave={() => setactivekey(null)} id=",
-    "snippet": ")} onMouseLeave={() => setActiveKey(null)} id="
-  },
-  {
-    "uid": "/-Header.js-76",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <navdropdown.item onclick={() => handlesectionclick(",
-    "snippet": ">\r\n                <NavDropdown.Item onClick={() => handleSectionClick("
-  },
-  {
-    "uid": "/-Header.js-77",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} classname=",
-    "snippet": ")} className="
-  },
-  {
-    "uid": "/-Header.js-78",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                events <span classname=",
-    "snippet": ">\r\n                Events <span className="
-  },
-  {
-    "uid": "/-Header.js-79",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "open",
-    "snippet": "open"
-  },
-  {
-    "uid": "/-Header.js-80",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "}}\r\n                    classname=",
-    "snippet": "}}\r\n                    className="
-  },
-  {
-    "uid": "/-Header.js-81",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                    <input\r\n                      type=",
-    "snippet": ">\r\n                    <input\r\n                      type="
-  },
-  {
-    "uid": "/-Header.js-82",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "placeholder=",
-    "snippet": "placeholder="
-  },
-  {
-    "uid": "/-Header.js-83",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                                      <i classname={",
-    "snippet": ">\r\n                                      <i className={"
-  },
-  {
-    "uid": "/-Header.js-84",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                                      <span classname=",
-    "snippet": ">\r\n                                      <span className="
-  },
-  {
-    "uid": "/-Header.js-85",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                                          {item.path ===",
-    "snippet": ">\r\n                                          {item.path ==="
-  },
-  {
-    "uid": "/-Header.js-86",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                              <i classname=",
-    "snippet": ">\r\n                              <i className="
-  },
-  {
-    "uid": "/-Header.js-87",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "? <i classname=",
-    "snippet": "? <i className="
-  },
-  {
-    "uid": "/-Header.js-88",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "}}>\r\n              <i classname=",
-    "snippet": "}}>\r\n              <i className="
-  },
-  {
-    "uid": "/-Header.js-89",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n            <offcanvas.header closebutton classname=",
-    "snippet": ">\r\n            <Offcanvas.Header closeButton className="
-  },
-  {
-    "uid": "/-Header.js-90",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n              <offcanvas.title classname=",
-    "snippet": ">\r\n              <Offcanvas.Title className="
-  },
-  {
-    "uid": "/-Header.js-91",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ">\r\n                <h6 classname=",
-    "snippet": ">\r\n                <h6 className="
-  },
-  {
-    "uid": "/-Header.js-92",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "id=",
-    "snippet": "id="
-  },
-  {
-    "uid": "/-Header.js-93",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "show={activeslidekey ===",
-    "snippet": "show={activeSlideKey ==="
-  },
-  {
-    "uid": "/-Header.js-94",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": "} onclick={() => toggleslidekey(",
-    "snippet": "} onClick={() => toggleSlideKey("
-  },
-  {
-    "uid": "/-Header.js-95",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")}>\r\n                    <navdropdown.item onclick={() => handlesectionclick(",
-    "snippet": ")}>\r\n                    <NavDropdown.Item onClick={() => handleSectionClick("
-  },
-  {
-    "uid": "/-Header.js-96",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} classname=",
-    "snippet": ")} className="
-  },
-  {
-    "uid": "/-Header.js-97",
-    "id": "about-us-dropdown",
-    "path": "/",
-    "title": "ABOUT US DROPDOWN",
-    "content": ")} classname=",
-    "snippet": ")} className="
-  },
-  {
-    "uid": "/-Hero.js-0",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-Hero.js-1",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-Hero.js-2",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "2 hours ago",
-    "snippet": "2 HOURS AGO"
-  },
-  {
-    "uid": "/-Hero.js-3",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "yesterday",
-    "snippet": "YESTERDAY"
-  },
-  {
-    "uid": "/-Hero.js-4",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "2 days ago",
-    "snippet": "2 DAYS AGO"
-  },
-  {
-    "uid": "/-Hero.js-5",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "home",
-    "snippet": "home"
-  },
-  {
-    "uid": "/-Hero.js-6",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "hero-stadium",
-    "snippet": "hero-stadium"
-  },
-  {
-    "uid": "/-Hero.js-7",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url(",
-    "snippet": "linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url("
-  },
-  {
-    "uid": "/-Hero.js-8",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "}}\r\n    >\r\n      <container fluid classname=",
-    "snippet": "}}\r\n    >\r\n      <Container fluid className="
-  },
-  {
-    "uid": "/-Hero.js-9",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n        <div classname=",
-    "snippet": ">\r\n        <div className="
-  },
-  {
-    "uid": "/-Hero.js-10",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n          <div classname=",
-    "snippet": ">\r\n          <div className="
-  },
-  {
-    "uid": "/-Hero.js-11",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n            <div classname=",
-    "snippet": ">\r\n            <div className="
-  },
-  {
-    "uid": "/-Hero.js-12",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">\r\n              <i classname=",
-    "snippet": ">\r\n              <i className="
-  },
-  {
-    "uid": "/-Hero.js-13",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ">what",
-    "snippet": ">What"
-  },
-  {
-    "uid": "/-Hero.js-14",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "less",
-    "snippet": "Less"
-  },
-  {
-    "uid": "/-Hero.js-15",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "more",
-    "snippet": "More"
-  },
-  {
-    "uid": "/-Hero.js-16",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "news-feed text-white",
-    "snippet": "news-feed text-white"
-  },
-  {
-    "uid": "/-Hero.js-17",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "news-item",
-    "snippet": "news-item"
-  },
-  {
-    "uid": "/-Hero.js-18",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "news-timestamp",
-    "snippet": "news-timestamp"
-  },
-  {
-    "uid": "/-Hero.js-19",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "news-text",
-    "snippet": "news-text"
-  },
-  {
-    "uid": "/-Homepage.js-0",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-Homepage.js-1",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "s in these components.\r\n\r\n  return (\r\n    <main classname=",
-    "snippet": "s in these components.\r\n\r\n  return (\r\n    <main className="
-  },
-  {
-    "uid": "/-Homepage.js-2",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": "style={{ display:",
-    "snippet": "style={{ display:"
-  },
-  {
-    "uid": "/-Homepage.js-3",
-    "id": "home",
-    "path": "/",
-    "title": "HOME",
-    "content": ", minheight:",
-    "snippet": ", minHeight:"
-  },
-  {
-    "uid": "/-Infrastructure.js-0",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-Infrastructure.js-1",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-Infrastructure.js-2",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "indira gandhi stadium",
-    "snippet": "Indira Gandhi Stadium"
-  },
-  {
-    "uid": "/-Infrastructure.js-3",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "oupplam, puducherry",
-    "snippet": "Oupplam, Puducherry"
-  },
-  {
-    "uid": "/-Infrastructure.js-4",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "stadium",
-    "snippet": "STADIUM"
-  },
-  {
-    "uid": "/-Infrastructure.js-5",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "rajiv gandhi indoor stadium",
-    "snippet": "Rajiv Gandhi Indoor Stadium"
-  },
-  {
-    "uid": "/-Infrastructure.js-6",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "oupplam, puducherry",
-    "snippet": "Oupplam, Puducherry"
-  },
-  {
-    "uid": "/-Infrastructure.js-7",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "indoor",
-    "snippet": "INDOOR"
-  },
-  {
-    "uid": "/-Infrastructure.js-8",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "dr. ysr stadium",
-    "snippet": "Dr. YSR Stadium"
-  },
-  {
-    "uid": "/-Infrastructure.js-9",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "yanam",
-    "snippet": "Yanam"
-  },
-  {
-    "uid": "/-Infrastructure.js-10",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "stadium",
-    "snippet": "STADIUM"
-  },
-  {
-    "uid": "/-Infrastructure.js-11",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "roller skating rink",
-    "snippet": "Roller Skating Rink"
-  },
-  {
-    "uid": "/-Infrastructure.js-12",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "puducherry",
-    "snippet": "Puducherry"
-  },
-  {
-    "uid": "/-Infrastructure.js-13",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "rink",
-    "snippet": "RINK"
-  },
-  {
-    "uid": "/-Infrastructure.js-14",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "sichiem stadium",
-    "snippet": "Sichiem Stadium"
-  },
-  {
-    "uid": "/-Infrastructure.js-15",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "thuthipattu, puducherry",
-    "snippet": "Thuthipattu, Puducherry"
-  },
-  {
-    "uid": "/-Infrastructure.js-16",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "stadium",
-    "snippet": "STADIUM"
-  },
-  {
-    "uid": "/-Infrastructure.js-17",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "slims stadium",
-    "snippet": "Slims Stadium"
-  },
-  {
-    "uid": "/-Infrastructure.js-18",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "puducherry",
-    "snippet": "Puducherry"
-  },
-  {
-    "uid": "/-Infrastructure.js-19",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "stadium",
-    "snippet": "STADIUM"
-  },
-  {
-    "uid": "/-Infrastructure.js-20",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "infra-section overflow-hidden",
-    "snippet": "infra-section overflow-hidden"
-  },
-  {
-    "uid": "/-Infrastructure.js-21",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "infrastructure",
-    "snippet": "infrastructure"
-  },
-  {
-    "uid": "/-Infrastructure.js-22",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "none",
-    "snippet": "none"
-  },
-  {
-    "uid": "/-Infrastructure.js-23",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n        <div classname={",
-    "snippet": ">\r\n        <div className={"
-  },
-  {
-    "uid": "/-Infrastructure.js-24",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-Infrastructure.js-25",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "}>\r\n          <div classname=",
-    "snippet": "}>\r\n          <div className="
-  },
-  {
-    "uid": "/-Infrastructure.js-26",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n            <div classname=",
-    "snippet": ">\r\n            <div className="
-  },
-  {
-    "uid": "/-Infrastructure.js-27",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-Infrastructure.js-28",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "}>\r\n          <col lg={6} md={12}>\r\n            <div classname=",
-    "snippet": "}>\r\n          <Col lg={6} md={12}>\r\n            <div className="
-  },
-  {
-    "uid": "/-Infrastructure.js-29",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n              <img src=",
-    "snippet": ">\r\n              <img src="
-  },
-  {
-    "uid": "/-Infrastructure.js-30",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Infrastructure.js-31",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                <h4 classname=",
-    "snippet": ">\r\n                <h4 className="
-  },
-  {
-    "uid": "/-Infrastructure.js-32",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n              <col xs={6}>\r\n                <div classname=",
-    "snippet": ">\r\n              <Col xs={6}>\r\n                <div className="
-  },
-  {
-    "uid": "/-Infrastructure.js-33",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                  <img src=",
-    "snippet": ">\r\n                  <img src="
-  },
-  {
-    "uid": "/-Infrastructure.js-34",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Infrastructure.js-35",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                    <h5 classname=",
-    "snippet": ">\r\n                    <h5 className="
-  },
-  {
-    "uid": "/-Infrastructure.js-36",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                  <img src=",
-    "snippet": ">\r\n                  <img src="
-  },
-  {
-    "uid": "/-Infrastructure.js-37",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Infrastructure.js-38",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                    <h5 classname=",
-    "snippet": ">\r\n                    <h5 className="
-  },
-  {
-    "uid": "/-Infrastructure.js-39",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                  <img src=",
-    "snippet": ">\r\n                  <img src="
-  },
-  {
-    "uid": "/-Infrastructure.js-40",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-Infrastructure.js-41",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                    <h5 classname=",
-    "snippet": ">\r\n                    <h5 className="
-  },
-  {
-    "uid": "/-Infrastructure.js-42",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "centered \r\n        contentclassname=",
-    "snippet": "centered \r\n        contentClassName="
-  },
-  {
-    "uid": "/-Infrastructure.js-43",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n        <modal.header closebutton classname=",
-    "snippet": ">\r\n        <Modal.Header closeButton className="
-  },
-  {
-    "uid": "/-Infrastructure.js-44",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n          <div>\r\n            <span classname=",
-    "snippet": ">\r\n          <div>\r\n            <span className="
-  },
-  {
-    "uid": "/-Infrastructure.js-45",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n          <row classname=",
-    "snippet": ">\r\n          <Row className="
-  },
-  {
-    "uid": "/-Infrastructure.js-46",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n            {allinfrastructures.map((item, index) => {\r\n              const colorscheme =",
-    "snippet": ">\r\n            {allInfrastructures.map((item, index) => {\r\n              const colorScheme ="
-  },
-  {
-    "uid": "/-Infrastructure.js-47",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "}\r\n                    style={{ \r\n                        backgroundimage:",
-    "snippet": "}\r\n                    style={{ \r\n                        backgroundImage:"
-  },
-  {
-    "uid": "/-Infrastructure.js-48",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ",\r\n                        backgroundsize:",
-    "snippet": ",\r\n                        backgroundSize:"
-  },
-  {
-    "uid": "/-Infrastructure.js-49",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ",\r\n                        backgroundposition:",
-    "snippet": ",\r\n                        backgroundPosition:"
-  },
-  {
-    "uid": "/-Infrastructure.js-50",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": "}}\r\n                  >\r\n                    <div classname=",
-    "snippet": "}}\r\n                  >\r\n                    <div className="
-  },
-  {
-    "uid": "/-Infrastructure.js-51",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                      <span classname=",
-    "snippet": ">\r\n                      <span className="
-  },
-  {
-    "uid": "/-Infrastructure.js-52",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                      <h5 classname=",
-    "snippet": ">\r\n                      <h5 className="
-  },
-  {
-    "uid": "/-Infrastructure.js-53",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                        <i classname=",
-    "snippet": ">\r\n                        <i className="
-  },
-  {
-    "uid": "/-Infrastructure.js-54",
-    "id": "infrastructure",
-    "path": "/",
-    "title": "INFRASTRUCTURE",
-    "content": ">\r\n                      <i classname=",
-    "snippet": ">\r\n                      <i className="
-  },
-  {
-    "uid": "/-OurMinistry.js-0",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-OurMinistry.js-1",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-OurMinistry.js-2",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "shri. k. kailashanathan",
-    "snippet": "Shri. K. Kailashanathan"
-  },
-  {
-    "uid": "/-OurMinistry.js-3",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "lieutenant governor",
-    "snippet": "Lieutenant Governor"
-  },
-  {
-    "uid": "/-OurMinistry.js-4",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "shri. n. rangasamy",
-    "snippet": "Shri. N. Rangasamy"
-  },
-  {
-    "uid": "/-OurMinistry.js-5",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "honorable chief minister",
-    "snippet": "Honorable Chief Minister"
-  },
-  {
-    "uid": "/-OurMinistry.js-6",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "shri. a. namassivayam",
-    "snippet": "Shri. A. Namassivayam"
-  },
-  {
-    "uid": "/-OurMinistry.js-7",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "honorable minister for sports & youth affairs",
-    "snippet": "Honorable Minister for Sports & Youth Affairs"
-  },
-  {
-    "uid": "/-OurMinistry.js-8",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "shri. t. sudhakar",
-    "snippet": "Shri. T. Sudhakar"
-  },
-  {
-    "uid": "/-OurMinistry.js-9",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "directorate of sports & youth affairs",
-    "snippet": "Directorate of Sports & Youth Affairs"
-  },
-  {
-    "uid": "/-OurMinistry.js-10",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "ministry",
-    "snippet": "ministry"
-  },
-  {
-    "uid": "/-OurMinistry.js-11",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "ministry-section overflow-hidden",
-    "snippet": "ministry-section overflow-hidden"
-  },
-  {
-    "uid": "/-OurMinistry.js-12",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "d-flex align-items-center mb-5 reveal-left ${isvisible ?",
-    "snippet": "d-flex align-items-center mb-5 reveal-left ${isVisible ?"
-  },
-  {
-    "uid": "/-OurMinistry.js-13",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "}>\r\n          <div classname=",
-    "snippet": "}>\r\n          <div className="
-  },
-  {
-    "uid": "/-OurMinistry.js-14",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-OurMinistry.js-15",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": ">\r\n                <div classname=",
-    "snippet": ">\r\n                <div className="
-  },
-  {
-    "uid": "/-OurMinistry.js-16",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": ">\r\n                      <i classname=",
-    "snippet": ">\r\n                      <i className="
-  },
-  {
-    "uid": "/-OurMinistry.js-17",
-    "id": "ministry",
-    "path": "/",
-    "title": "MINISTRY",
-    "content": ">\r\n                  <h6 classname=",
-    "snippet": ">\r\n                  <h6 className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-0",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-PhotoGallery.js-1",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-PhotoGallery.js-2",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "soccer excellence",
-    "snippet": "Soccer Excellence"
-  },
-  {
-    "uid": "/-PhotoGallery.js-3",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "football",
-    "snippet": "FOOTBALL"
-  },
-  {
-    "uid": "/-PhotoGallery.js-4",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "speed sprinting",
-    "snippet": "Speed Sprinting"
-  },
-  {
-    "uid": "/-PhotoGallery.js-5",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "athletics",
-    "snippet": "ATHLETICS"
-  },
-  {
-    "uid": "/-PhotoGallery.js-6",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "precision javelin",
-    "snippet": "Precision Javelin"
-  },
-  {
-    "uid": "/-PhotoGallery.js-7",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "track",
-    "snippet": "TRACK"
-  },
-  {
-    "uid": "/-PhotoGallery.js-8",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "hockey championship",
-    "snippet": "Hockey Championship"
-  },
-  {
-    "uid": "/-PhotoGallery.js-9",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "hockey",
-    "snippet": "HOCKEY"
-  },
-  {
-    "uid": "/-PhotoGallery.js-10",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "cricketing spirit",
-    "snippet": "Cricketing Spirit"
-  },
-  {
-    "uid": "/-PhotoGallery.js-11",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "cricket",
-    "snippet": "CRICKET"
-  },
-  {
-    "uid": "/-PhotoGallery.js-12",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "tennis tournament",
-    "snippet": "Tennis Tournament"
-  },
-  {
-    "uid": "/-PhotoGallery.js-13",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "tennis",
-    "snippet": "TENNIS"
-  },
-  {
-    "uid": "/-PhotoGallery.js-14",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "gallery",
-    "snippet": "gallery"
-  },
-  {
-    "uid": "/-PhotoGallery.js-15",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "gallery-section overflow-hidden",
-    "snippet": "gallery-section overflow-hidden"
-  },
-  {
-    "uid": "/-PhotoGallery.js-16",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "reveal-left ${isvisible ?",
-    "snippet": "reveal-left ${isVisible ?"
-  },
-  {
-    "uid": "/-PhotoGallery.js-17",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "}>\r\n          <div classname=",
-    "snippet": "}>\r\n          <div className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-18",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n            <div classname=",
-    "snippet": ">\r\n            <div className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-19",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n              <div classname=",
-    "snippet": ">\r\n              <div className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-20",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n            capturing <span classname=",
-    "snippet": ">\r\n            Capturing <span className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-21",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-PhotoGallery.js-22",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "}>\r\n          <col lg={4} md={6}>\r\n            <div classname=",
-    "snippet": "}>\r\n          <Col lg={4} md={6}>\r\n            <div className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-23",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n              <img src={allphotos[0].src} alt={allphotos[0].title} classname=",
-    "snippet": ">\r\n              <img src={allPhotos[0].src} alt={allPhotos[0].title} className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-24",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                <i classname=",
-    "snippet": ">\r\n                <i className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-25",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n              <div classname=",
-    "snippet": ">\r\n              <div className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-26",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                <img src={allphotos[1].src} alt={allphotos[1].title} classname=",
-    "snippet": ">\r\n                <img src={allPhotos[1].src} alt={allPhotos[1].title} className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-27",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                   <i classname=",
-    "snippet": ">\r\n                   <i className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-28",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                <img src={allphotos[2].src} alt={allphotos[2].title} classname=",
-    "snippet": ">\r\n                <img src={allPhotos[2].src} alt={allPhotos[2].title} className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-29",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                   <i classname=",
-    "snippet": ">\r\n                   <i className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-30",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n              <img src={allphotos[3].src} alt={allphotos[3].title} classname=",
-    "snippet": ">\r\n              <img src={allPhotos[3].src} alt={allPhotos[3].title} className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-31",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                 <i classname=",
-    "snippet": ">\r\n                 <i className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-32",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "centered \r\n        contentclassname=",
-    "snippet": "centered \r\n        contentClassName="
-  },
-  {
-    "uid": "/-PhotoGallery.js-33",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n        <modal.header closebutton classname=",
-    "snippet": ">\r\n        <Modal.Header closeButton className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-34",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n          <div>\r\n            <span classname=",
-    "snippet": ">\r\n          <div>\r\n            <span className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-35",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n          <row classname=",
-    "snippet": ">\r\n          <Row className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-36",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n            {allphotos.map((photo, index) => {\r\n              const colorscheme =",
-    "snippet": ">\r\n            {allPhotos.map((photo, index) => {\r\n              const colorScheme ="
-  },
-  {
-    "uid": "/-PhotoGallery.js-37",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": "}\r\n                    style={{ \r\n                        backgroundimage:",
-    "snippet": "}\r\n                    style={{ \r\n                        backgroundImage:"
-  },
-  {
-    "uid": "/-PhotoGallery.js-38",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ",\r\n                        backgroundsize:",
-    "snippet": ",\r\n                        backgroundSize:"
-  },
-  {
-    "uid": "/-PhotoGallery.js-39",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ",\r\n                        backgroundposition:",
-    "snippet": ",\r\n                        backgroundPosition:"
-  },
-  {
-    "uid": "/-PhotoGallery.js-40",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                      <span classname=",
-    "snippet": ">\r\n                      <span className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-41",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                      <h5 classname=",
-    "snippet": ">\r\n                      <h5 className="
-  },
-  {
-    "uid": "/-PhotoGallery.js-42",
-    "id": "gallery",
-    "path": "/",
-    "title": "GALLERY",
-    "content": ">\r\n                      <i classname=",
-    "snippet": ">\r\n                      <i className="
-  },
-  {
-    "uid": "/-services.js-0",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "react",
-    "snippet": "react"
-  },
-  {
-    "uid": "/-services.js-1",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "react-bootstrap",
-    "snippet": "react-bootstrap"
-  },
-  {
-    "uid": "/-services.js-2",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "awards",
-    "snippet": "AWARDS"
-  },
-  {
-    "uid": "/-services.js-3",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "celebrated for excellence in driving sustainable growth and creating lasting impact",
-    "snippet": "Celebrated for excellence in driving sustainable growth and creating lasting impact"
-  },
-  {
-    "uid": "/-services.js-4",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "bi-trophy-fill",
-    "snippet": "bi-trophy-fill"
-  },
-  {
-    "uid": "/-services.js-5",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "coaching centre",
-    "snippet": "COACHING CENTRE"
-  },
-  {
-    "uid": "/-services.js-6",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "bi-person-badge-fill",
-    "snippet": "bi-person-badge-fill"
-  },
-  {
-    "uid": "/-services.js-7",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "scholarship",
-    "snippet": "SCHOLARSHIP"
-  },
-  {
-    "uid": "/-services.js-8",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "empowering future leaders through recognition of academic excellence and commitment to growth.",
-    "snippet": "Empowering future leaders through recognition of academic excellence and commitment to growth."
-  },
-  {
-    "uid": "/-services.js-9",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "bi-mortarboard-fill",
-    "snippet": "bi-mortarboard-fill"
-  },
-  {
-    "uid": "/-services.js-10",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "services",
-    "snippet": "services"
-  },
-  {
-    "uid": "/-services.js-11",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "services-section overflow-hidden py-5",
-    "snippet": "services-section overflow-hidden py-5"
-  },
-  {
-    "uid": "/-services.js-12",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ",\r\n        backgroundsize:",
-    "snippet": ",\r\n        backgroundSize:"
-  },
-  {
-    "uid": "/-services.js-13",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ",\r\n        backgroundposition:",
-    "snippet": ",\r\n        backgroundPosition:"
-  },
-  {
-    "uid": "/-services.js-14",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ", \r\n        backgroundrepeat:",
-    "snippet": ", \r\n        backgroundRepeat:"
-  },
-  {
-    "uid": "/-services.js-15",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ", \r\n        backgroundcolor:",
-    "snippet": ", \r\n        backgroundColor:"
-  },
-  {
-    "uid": "/-services.js-16",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ", \r\n        backgroundattachment:",
-    "snippet": ", \r\n        backgroundAttachment:"
-  },
-  {
-    "uid": "/-services.js-17",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "}}\r\n    >\r\n      <container fluid classname=",
-    "snippet": "}}\r\n    >\r\n      <Container fluid className="
-  },
-  {
-    "uid": "/-services.js-18",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n        <div classname={",
-    "snippet": ">\r\n        <div className={"
-  },
-  {
-    "uid": "/-services.js-19",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-services.js-20",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "}>\r\n          <div classname=",
-    "snippet": "}>\r\n          <div className="
-  },
-  {
-    "uid": "/-services.js-21",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n            <div classname=",
-    "snippet": ">\r\n            <div className="
-  },
-  {
-    "uid": "/-services.js-22",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n            comprehensive <span classname=",
-    "snippet": ">\r\n            Comprehensive <span className="
-  },
-  {
-    "uid": "/-services.js-23",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n          <col lg={6} classname={",
-    "snippet": ">\r\n          <Col lg={6} className={"
-  },
-  {
-    "uid": "/-services.js-24",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-services.js-25",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "}>\r\n            <div classname=",
-    "snippet": "}>\r\n            <div className="
-  },
-  {
-    "uid": "/-services.js-26",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "alt=",
-    "snippet": "alt="
-  },
-  {
-    "uid": "/-services.js-27",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "active",
-    "snippet": "active"
-  },
-  {
-    "uid": "/-services.js-28",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "}>\r\n            <div classname=",
-    "snippet": "}>\r\n            <div className="
-  },
-  {
-    "uid": "/-services.js-29",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n                  <div classname=",
-    "snippet": ">\r\n                  <div className="
-  },
-  {
-    "uid": "/-services.js-30",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n                    <div classname=",
-    "snippet": ">\r\n                    <div className="
-  },
-  {
-    "uid": "/-services.js-31",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": "style={{ background: service.iconbg }}>\r\n                      <i classname={",
-    "snippet": "style={{ background: service.iconBg }}>\r\n                      <i className={"
-  },
-  {
-    "uid": "/-services.js-32",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n                      <div classname=",
-    "snippet": ">\r\n                      <div className="
-  },
-  {
-    "uid": "/-services.js-33",
-    "id": "services",
-    "path": "/",
-    "title": "SERVICES",
-    "content": ">\r\n                        <h4 classname=",
-    "snippet": ">\r\n                        <h4 className="
-  },
-  {
-    "uid": "/about-About_Us_Page.js-0",
+    "uid": "manual-fixed-about-page",
+    "id": "top",
+    "path": "/about-us",
+    "type": "PAGE",
+    "priority": 100,
+    "title": "ABOUT US PAGE",
+    "content": "about us dedicated information directorate sports",
+    "snippet": "Navigate to the dedicated About Us information page."
+  },
+  {
+    "uid": "idx-About_Us_Page.js-18",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
     "content": "react",
     "snippet": "react"
   },
   {
-    "uid": "/about-About_Us_Page.js-1",
+    "uid": "idx-About_Us_Page.js-64",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
     "content": "react-bootstrap",
     "snippet": "react-bootstrap"
   },
   {
-    "uid": "/about-About_Us_Page.js-2",
+    "uid": "idx-About_Us_Page.js-107",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
     "content": "framer-motion",
     "snippet": "framer-motion"
   },
   {
-    "uid": "/about-About_Us_Page.js-3",
+    "uid": "idx-About_Us_Page.js-185",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
-    "content": "linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(",
-    "snippet": "linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url("
+    "content": "./about_us_page.css",
+    "snippet": "./About_Us_Page.css"
   },
   {
-    "uid": "/about-About_Us_Page.js-4",
+    "uid": "idx-About_Us_Page.js-609",
     "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    backgroundsize:",
-    "snippet": ",\r\n    backgroundSize:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-5",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    backgroundposition:",
-    "snippet": ",\r\n    backgroundPosition:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-6",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    backgroundattachment:",
-    "snippet": ",\r\n    backgroundAttachment:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-7",
-    "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
     "content": ",\r\n    minheight:",
     "snippet": ",\r\n    minHeight:"
   },
   {
-    "uid": "/about-About_Us_Page.js-8",
+    "uid": "idx-About_Us_Page.js-1033",
     "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    display:",
-    "snippet": ",\r\n    display:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-9",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    alignitems:",
-    "snippet": ",\r\n    alignItems:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-10",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    paddingtop:",
-    "snippet": ",\r\n    paddingTop:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-11",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ",\r\n    color:",
-    "snippet": ",\r\n    color:"
-  },
-  {
-    "uid": "/about-About_Us_Page.js-12",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": "style={pageherostyle}\r\n      variants={pagevariants}\r\n      initial=",
-    "snippet": "style={pageHeroStyle}\r\n      variants={pageVariants}\r\n      initial="
-  },
-  {
-    "uid": "/about-About_Us_Page.js-13",
-    "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
     "content": "animate=",
     "snippet": "animate="
   },
   {
-    "uid": "/about-About_Us_Page.js-14",
+    "uid": "idx-About_Us_Page.js-1058",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
     "content": "exit=",
     "snippet": "exit="
   },
   {
-    "uid": "/about-About_Us_Page.js-15",
+    "uid": "idx-About_Us_Page.js-1602",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
-    "content": "transition={{ duration: 0.6, ease:",
-    "snippet": "transition={{ duration: 0.6, ease:"
+    "content": ">\r\n                  the directorate of sports and youth affairs, puducherry, is dedicated\r\n                  to fostering sports excellence and youth development across the region.\r\n                </p>\r\n              </div>\r\n            </section>\r\n\r\n            <section id=",
+    "snippet": ">\r\n                  The Directorate of Sports and Youth Affairs, Pudu..."
   },
   {
-    "uid": "/about-About_Us_Page.js-16",
+    "uid": "idx-About_Us_Page.js-1969",
     "id": "introduction",
-    "path": "/about",
+    "path": "/about-us",
+    "type": "PAGE CONTENT",
+    "priority": 50,
     "title": "INTRODUCTION",
-    "content": "}}\r\n    >\r\n      <container>\r\n        <row classname=",
-    "snippet": "}}\r\n    >\r\n      <Container>\r\n        <Row className="
+    "content": "we strive to create a world-class environment for athletes, providing\r\n                  modern infrastructure, financial support, and specialized training\r\n                  programs to help our youth achieve glory at the national and\r\n                  international levels.",
+    "snippet": "We strive to create a world-class environment for athletes, providing\r..."
   },
   {
-    "uid": "/about-About_Us_Page.js-17",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ">\r\n              <h1 classname=",
-    "snippet": ">\r\n              <h1 className="
+    "uid": "idx-AboutUs.js-51",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "react",
+    "snippet": "react"
   },
   {
-    "uid": "/about-About_Us_Page.js-18",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ">\r\n                <p classname=",
-    "snippet": ">\r\n                <p className="
+    "uid": "idx-AboutUs.js-97",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "react-bootstrap",
+    "snippet": "react-bootstrap"
   },
   {
-    "uid": "/about-About_Us_Page.js-19",
-    "id": "introduction",
-    "path": "/about",
-    "title": "INTRODUCTION",
-    "content": ">\r\n              <div classname=",
-    "snippet": ">\r\n              <div className="
+    "uid": "idx-AboutUs.js-145",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "react-router-dom",
+    "snippet": "react-router-dom"
+  },
+  {
+    "uid": "idx-AboutUs.js-249",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "../styles/aboutus.css",
+    "snippet": "../Styles/AboutUs.css"
+  },
+  {
+    "uid": "idx-AboutUs.js-917",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "about",
+    "snippet": "about"
+  },
+  {
+    "uid": "idx-AboutUs.js-935",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "about-section overflow-hidden",
+    "snippet": "about-section overflow-hidden"
+  },
+  {
+    "uid": "idx-AboutUs.js-2627",
+    "id": "about",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "ABOUT",
+    "content": "active",
+    "snippet": "active"
+  },
+  {
+    "uid": "idx-Events.js-168",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": "swiper/react",
+    "snippet": "swiper/react"
+  },
+  {
+    "uid": "idx-Events.js-234",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": "swiper/modules",
+    "snippet": "swiper/modules"
+  },
+  {
+    "uid": "idx-Events.js-260",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": "../styles/events.css",
+    "snippet": "../Styles/Events.css"
+  },
+  {
+    "uid": "idx-Events.js-319",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": "swiper/css",
+    "snippet": "swiper/css"
+  },
+  {
+    "uid": "idx-Events.js-341",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": "swiper/css/navigation",
+    "snippet": "swiper/css/navigation"
+  },
+  {
+    "uid": "idx-Events.js-374",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": "swiper/css/pagination",
+    "snippet": "swiper/css/pagination"
+  },
+  {
+    "uid": "idx-Events.js-1026",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": ", title:",
+    "snippet": ", title:"
+  },
+  {
+    "uid": "idx-Events.js-1055",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": ", desc:",
+    "snippet": ", desc:"
+  },
+  {
+    "uid": "idx-Events.js-1144",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": ", day:",
+    "snippet": ", day:"
+  },
+  {
+    "uid": "idx-Events.js-3773",
+    "id": "events",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "EVENTS",
+    "content": ", prevel:",
+    "snippet": ", prevEl:"
+  },
+  {
+    "uid": "idx-Hero.js-162",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "../styles/stadium.css",
+    "snippet": "../Styles/Stadium.css"
+  },
+  {
+    "uid": "idx-Hero.js-376",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "2 hours ago",
+    "snippet": "2 HOURS AGO"
+  },
+  {
+    "uid": "idx-Hero.js-429",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "4k sports is redefining sports infrastructure by introducing international standard turf and equipment across all major puducherry stadiums to benefit local athletes.",
+    "snippet": "4K Sports is redefining sports infrastructure by introducing internati..."
+  },
+  {
+    "uid": "idx-Hero.js-626",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "yesterday",
+    "snippet": "YESTERDAY"
+  },
+  {
+    "uid": "idx-Hero.js-677",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "training sessions for youth athletes have officially started at the indira gandhi sports complex under the guidance of certified national-level coaches.",
+    "snippet": "Training sessions for youth athletes have officially started at the In..."
+  },
+  {
+    "uid": "idx-Hero.js-860",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "2 days ago",
+    "snippet": "2 DAYS AGO"
+  },
+  {
+    "uid": "idx-Hero.js-912",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "new registration portal for the upcoming state level athletics meet is now live. athletes are encouraged to register before the weekend deadline.",
+    "snippet": "New registration portal for the upcoming State Level Athletics Meet is..."
+  },
+  {
+    "uid": "idx-Hero.js-1248",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "hero-stadium",
+    "snippet": "hero-stadium"
+  },
+  {
+    "uid": "idx-Hero.js-1826",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": ">what",
+    "snippet": ">What"
+  },
+  {
+    "uid": "idx-Hero.js-2207",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-feed text-white",
+    "snippet": "news-feed text-white"
+  },
+  {
+    "uid": "idx-Hero.js-2312",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-item",
+    "snippet": "news-item"
+  },
+  {
+    "uid": "idx-Hero.js-2371",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-timestamp",
+    "snippet": "news-timestamp"
+  },
+  {
+    "uid": "idx-Hero.js-2468",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-text",
+    "snippet": "news-text"
+  },
+  {
+    "uid": "idx-Homepage.js-118",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./hero",
+    "snippet": "./Hero"
+  },
+  {
+    "uid": "idx-Homepage.js-149",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./aboutus",
+    "snippet": "./AboutUs"
+  },
+  {
+    "uid": "idx-Homepage.js-187",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./ourministry",
+    "snippet": "./OurMinistry"
+  },
+  {
+    "uid": "idx-Homepage.js-225",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./events",
+    "snippet": "./Events"
+  },
+  {
+    "uid": "idx-Homepage.js-259",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./services",
+    "snippet": "./services"
+  },
+  {
+    "uid": "idx-Homepage.js-302",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./infrastructure",
+    "snippet": "./Infrastructure"
+  },
+  {
+    "uid": "idx-Homepage.js-348",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "./photogallery",
+    "snippet": "./PhotoGallery"
+  },
+  {
+    "uid": "idx-Homepage.js-581",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": ", minheight:",
+    "snippet": ", minHeight:"
+  },
+  {
+    "uid": "idx-Infrastructure.js-139",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "../styles/infrastructure.css",
+    "snippet": "../Styles/Infrastructure.css"
+  },
+  {
+    "uid": "idx-Infrastructure.js-395",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "/assets/images/infrapic1.jpeg",
+    "snippet": "/Assets/Images/Infrapic1.jpeg"
+  },
+  {
+    "uid": "idx-Infrastructure.js-435",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "indira gandhi stadium",
+    "snippet": "Indira Gandhi Stadium"
+  },
+  {
+    "uid": "idx-Infrastructure.js-470",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "oupplam, puducherry",
+    "snippet": "Oupplam, Puducherry"
+  },
+  {
+    "uid": "idx-Infrastructure.js-503",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "stadium",
+    "snippet": "STADIUM"
+  },
+  {
+    "uid": "idx-Infrastructure.js-567",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "rajiv gandhi indoor stadium",
+    "snippet": "Rajiv Gandhi Indoor Stadium"
+  },
+  {
+    "uid": "idx-Infrastructure.js-641",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "indoor",
+    "snippet": "INDOOR"
+  },
+  {
+    "uid": "idx-Infrastructure.js-705",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "dr. ysr stadium",
+    "snippet": "Dr. YSR Stadium"
+  },
+  {
+    "uid": "idx-Infrastructure.js-734",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "yanam",
+    "snippet": "Yanam"
+  },
+  {
+    "uid": "idx-Infrastructure.js-817",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "roller skating rink",
+    "snippet": "Roller Skating Rink"
+  },
+  {
+    "uid": "idx-Infrastructure.js-850",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "puducherry",
+    "snippet": "Puducherry"
+  },
+  {
+    "uid": "idx-Infrastructure.js-936",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "sichiem stadium",
+    "snippet": "Sichiem Stadium"
+  },
+  {
+    "uid": "idx-Infrastructure.js-965",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "thuthipattu, puducherry",
+    "snippet": "Thuthipattu, Puducherry"
+  },
+  {
+    "uid": "idx-Infrastructure.js-1068",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "slims stadium",
+    "snippet": "Slims Stadium"
+  },
+  {
+    "uid": "idx-Infrastructure.js-1528",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "infra-section overflow-hidden",
+    "snippet": "infra-section overflow-hidden"
+  },
+  {
+    "uid": "idx-Infrastructure.js-1563",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "infrastructure",
+    "snippet": "infrastructure"
+  },
+  {
+    "uid": "idx-Infrastructure.js-2549",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": ">\r\n              <img src=",
+    "snippet": ">\r\n              <img src="
+  },
+  {
+    "uid": "idx-Infrastructure.js-3068",
+    "id": "infrastructure",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": ">\r\n                  <img src=",
+    "snippet": ">\r\n                  <img src="
+  },
+  {
+    "uid": "idx-OurMinistry.js-198",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "../styles/ourministry.css",
+    "snippet": "../Styles/OurMinistry.css"
+  },
+  {
+    "uid": "idx-OurMinistry.js-757",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "shri. k. kailashanathan",
+    "snippet": "Shri. K. Kailashanathan"
+  },
+  {
+    "uid": "idx-OurMinistry.js-790",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "lieutenant governor",
+    "snippet": "Lieutenant Governor"
+  },
+  {
+    "uid": "idx-OurMinistry.js-818",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "/assets/images/lieu_gov.jpeg",
+    "snippet": "/Assets/Images/Lieu_Gov.jpeg"
+  },
+  {
+    "uid": "idx-OurMinistry.js-865",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "shri. n. rangasamy",
+    "snippet": "Shri. N. Rangasamy"
+  },
+  {
+    "uid": "idx-OurMinistry.js-893",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "honorable chief minister",
+    "snippet": "Honorable Chief Minister"
+  },
+  {
+    "uid": "idx-OurMinistry.js-926",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "/assets/images/cm.avif",
+    "snippet": "/Assets/Images/CM.avif"
+  },
+  {
+    "uid": "idx-OurMinistry.js-967",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "shri. a. namassivayam",
+    "snippet": "Shri. A. Namassivayam"
+  },
+  {
+    "uid": "idx-OurMinistry.js-998",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "honorable minister for sports & youth affairs",
+    "snippet": "Honorable Minister for Sports & Youth Affairs"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1052",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "/assets/images/sport_min.jpeg",
+    "snippet": "/Assets/Images/Sport_Min.jpeg"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1100",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "shri. t. sudhakar",
+    "snippet": "Shri. T. Sudhakar"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1127",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "directorate of sports & youth affairs",
+    "snippet": "Directorate of Sports & Youth Affairs"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1173",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "/assets/images/director.png",
+    "snippet": "/Assets/Images/Director.png"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1243",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "ministry",
+    "snippet": "ministry"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1264",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "ministry-section overflow-hidden",
+    "snippet": "ministry-section overflow-hidden"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-139",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "../styles/photogallery.css",
+    "snippet": "../Styles/PhotoGallery.css"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-383",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/gallery1.avif",
+    "snippet": "/Assets/Images/gallery1.avif"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-422",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "soccer excellence",
+    "snippet": "Soccer Excellence"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-453",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "football",
+    "snippet": "FOOTBALL"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-517",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "speed sprinting",
+    "snippet": "Speed Sprinting"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-546",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "athletics",
+    "snippet": "ATHLETICS"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-611",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "precision javelin",
+    "snippet": "Precision Javelin"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-642",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "track",
+    "snippet": "TRACK"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-704",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "hockey championship",
+    "snippet": "Hockey Championship"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-737",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "hockey",
+    "snippet": "HOCKEY"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-799",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "cricketing spirit",
+    "snippet": "Cricketing Spirit"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-830",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "cricket",
+    "snippet": "CRICKET"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-894",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "tennis tournament",
+    "snippet": "Tennis Tournament"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-925",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "tennis",
+    "snippet": "TENNIS"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-1329",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery",
+    "snippet": "gallery"
+  },
+  {
+    "uid": "idx-PhotoGallery.js-1349",
+    "id": "gallery",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery-section overflow-hidden",
+    "snippet": "gallery-section overflow-hidden"
+  },
+  {
+    "uid": "idx-services.js-132",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "../styles/services.css",
+    "snippet": "../Styles/services.css"
+  },
+  {
+    "uid": "idx-services.js-680",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "awards",
+    "snippet": "AWARDS"
+  },
+  {
+    "uid": "idx-services.js-703",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "celebrated for excellence in driving sustainable growth and creating lasting impact",
+    "snippet": "Celebrated for excellence in driving sustainable growth and creating l..."
+  },
+  {
+    "uid": "idx-services.js-934",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "coaching centre",
+    "snippet": "COACHING CENTRE"
+  },
+  {
+    "uid": "idx-services.js-966",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "coaching centre nurtures athletes with expert guidance, structured training, and top-notch facilities to reach their full potential",
+    "snippet": "Coaching Centre nurtures athletes with expert guidance, structured tra..."
+  },
+  {
+    "uid": "idx-services.js-1251",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "scholarship",
+    "snippet": "SCHOLARSHIP"
+  },
+  {
+    "uid": "idx-services.js-1279",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "empowering future leaders through recognition of academic excellence and commitment to growth.",
+    "snippet": "Empowering future leaders through recognition of academic excellence a..."
+  },
+  {
+    "uid": "idx-services.js-1549",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "services",
+    "snippet": "services"
+  },
+  {
+    "uid": "idx-services.js-1578",
+    "id": "services",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "SERVICES",
+    "content": "services-section overflow-hidden py-5",
+    "snippet": "services-section overflow-hidden py-5"
+  },
+  {
+    "uid": "idx-BackToTop.js-18",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "react",
+    "snippet": "react"
+  },
+  {
+    "uid": "idx-BackToTop.js-87",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "framer-motion",
+    "snippet": "framer-motion"
+  },
+  {
+    "uid": "idx-BackToTop.js-609",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "smooth",
+    "snippet": "smooth"
+  },
+  {
+    "uid": "idx-BackToTop.js-695",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "fixed",
+    "snippet": "fixed"
+  },
+  {
+    "uid": "idx-BackToTop.js-910",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "pointer",
+    "snippet": "pointer"
+  },
+  {
+    "uid": "idx-BackToTop.js-1056",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "height=",
+    "snippet": "height="
+  },
+  {
+    "uid": "idx-BackToTop.js-1068",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "viewbox=",
+    "snippet": "viewBox="
+  },
+  {
+    "uid": "idx-BackToTop.js-1177",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "stroke=",
+    "snippet": "stroke="
+  },
+  {
+    "uid": "idx-BackToTop.js-1222",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "strokewidth=",
+    "snippet": "strokeWidth="
+  },
+  {
+    "uid": "idx-BackToTop.js-1249",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "fill=",
+    "snippet": "fill="
+  },
+  {
+    "uid": "idx-BackToTop.js-1454",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "/* pdy gold */\r\n          strokewidth=",
+    "snippet": "/* PDY Gold */\r\n          strokeWidth="
+  },
+  {
+    "uid": "idx-BackToTop.js-1519",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "strokedasharray=",
+    "snippet": "strokeDasharray="
+  },
+  {
+    "uid": "idx-BackToTop.js-1799",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "strokelinecap=",
+    "snippet": "strokeLinecap="
+  },
+  {
+    "uid": "idx-BackToTop.js-1832",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "strokejoin=",
+    "snippet": "strokeJoin="
+  },
+  {
+    "uid": "idx-ChatBot.js-115",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "react-router-dom",
+    "snippet": "react-router-dom"
+  },
+  {
+    "uid": "idx-ChatBot.js-167",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "./searchdata",
+    "snippet": "./SearchData"
+  },
+  {
+    "uid": "idx-ChatBot.js-192",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "./chatbot.css",
+    "snippet": "./ChatBot.css"
+  },
+  {
+    "uid": "idx-ChatBot.js-487",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", text:",
+    "snippet": ", text:"
+  },
+  {
+    "uid": "idx-ChatBot.js-926",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "hello",
+    "snippet": "hello"
+  },
+  {
+    "uid": "idx-ChatBot.js-949",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "start",
+    "snippet": "start"
+  },
+  {
+    "uid": "idx-ChatBot.js-1042",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", \r\n          text:",
+    "snippet": ", \r\n          text:"
+  },
+  {
+    "uid": "idx-ChatBot.js-1157",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "stadium",
+    "snippet": "Stadium"
+  },
+  {
+    "uid": "idx-ChatBot.js-1170",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "mission",
+    "snippet": "Mission"
+  },
+  {
+    "uid": "idx-ChatBot.js-1654",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "infrastructure",
+    "snippet": "Infrastructure"
+  },
+  {
+    "uid": "idx-ChatBot.js-2151",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "t find a specific match for",
+    "snippet": "t find a specific match for"
+  },
+  {
+    "uid": "idx-ChatBot.js-2189",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ". 😅 please try different keywords like",
+    "snippet": ". 😅 Please try different keywords like"
+  },
+  {
+    "uid": "idx-ChatBot.js-2395",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "m having trouble searching right now. please try again in a moment.",
+    "snippet": "m having trouble searching right now. Please try again in a moment."
+  },
+  {
+    "uid": "idx-ChatBot.js-2762",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "highlight-section",
+    "snippet": "highlight-section"
+  },
+  {
+    "uid": "idx-ChatBot.js-4552",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ") return",
+    "snippet": ") return"
+  },
+  {
+    "uid": "idx-ChatBot.js-4567",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ";\r\n    return path.replace(",
+    "snippet": ";\r\n    return path.replace("
+  },
+  {
+    "uid": "idx-ChatBot.js-4601",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ").replace(/-/g,",
+    "snippet": ").replace(/-/g,"
+  },
+  {
+    "uid": "idx-ChatBot.js-7217",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "/>            \r\n            <button type=",
+    "snippet": "/>            \r\n            <button type="
+  },
+  {
+    "uid": "idx-Page_Transition.js-289",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "initial",
+    "snippet": "initial"
+  },
+  {
+    "uid": "idx-Page_Transition.js-314",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "animate",
+    "snippet": "animate"
+  },
+  {
+    "uid": "idx-Page_Transition.js-385",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "easeout",
+    "snippet": "easeOut"
+  },
+  {
+    "uid": "idx-SearchData.js-371",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "search index not found",
+    "snippet": "Search index not found"
+  },
+  {
+    "uid": "idx-SearchData.js-468",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "🔥 search brain loaded with",
+    "snippet": "🔥 Search Brain Loaded with"
+  },
+  {
+    "uid": "idx-SearchData.js-524",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "sections",
+    "snippet": "sections"
+  },
+  {
+    "uid": "idx-SearchData.js-607",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "❌ search load error:",
+    "snippet": "❌ Search Load Error:"
+  },
+  {
+    "uid": "idx-SearchData.js-1101",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "searchable haystack",
+    "snippet": "searchable haystack"
+  },
+  {
+    "uid": "idx-SearchData.js-1238",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ").tolowercase();\r\n\r\n    // aggressive substring match: returns true if",
+    "snippet": ").toLowerCase();\r\n\r\n    // Aggressive substring match: returns true if"
+  },
+  {
+    "uid": "idx-SearchData.js-1314",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "is inside",
+    "snippet": "is inside"
   }
 ]

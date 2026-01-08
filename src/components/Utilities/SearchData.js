@@ -45,13 +45,3 @@ export const searchAllPages = async (query) => {
   });
 };
 
-/**
- * UI Constants: Used for manual navigation links
- */
-export const WebsiteContent = [
-  { id: "infrastructure", title: "Infrastructure", path: "/" },
-  { id: "introduction", title: "About Us", path: "/about" },
-  { id: "gallery", title: "Gallery", path: "/" },
-  { id: "events", title: "Events", path: "/" },
-  { id: "services", title: "Services", path: "/" }
-];

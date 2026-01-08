@@ -117,55 +117,6 @@
   animation: none; /* Stops pulsing on hover for cleaner look */
 }
 
-/* ==========================================================================
-   EXPANDABLE SEARCHBAR
-   ========================================================================== */
-
-.search-wrapper {
-  display: flex;
-  align-items: center;
-  position: relative;
-  margin-right: 5px;
-}
-
-.search-icon-circle {
-  width: 40px;
-  height: 40px;
-  background: transparent;
-  color: #ffb300;
-  border: 2px solid var(--border-color);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  z-index: 5; /* Keep icon above the sliding input */
-}
-
-.search-icon-circle:hover {
-  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%);
-  color: white;
-  border-color: transparent;
-}
-
-.search-input {
-  background: var(--navbar-bg);
-  border: 2px solid var(--pdy-gold);
-  border-radius: 25px;
-  padding: 8px 45px 8px 15px; /* Leave space for the icon on the right */
-  outline: none;
-  color: var(--text-main);
-  font-weight: 600;
-  font-size: 0.9rem;
-  position: absolute;
-  right: 0;
-  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
-}
-
-[data-theme='dark'] .search-input {
-  background: #252525;
-}
 
 /* ==========================================================================
    5. OFFCANVAS (SLIDING MENU) DROPDOWNS
@@ -399,7 +350,7 @@
 }
 
 .search-wrapper.open .search-input {
-  width: 320px; /* Slightly wider for better recommendation text space */
+  width: 320px; 
   opacity: 1;
   visibility: visible;
 }
@@ -617,4 +568,172 @@
   font-weight: 700;
   font-size: 0.85rem;
   margin: 0;
+}
+
+/* ==========================================================================
+    SEARCH RECOMMENDATION BOX (TWO-LINE + GO BUTTON)
+   ========================================================================== */
+
+.custom-recommendation-box {
+  position: absolute;
+  top: 55px;
+  right: 0;
+  width: 380px; /* Slightly wider for the Go button */
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1.5px solid rgba(255, 179, 0, 0.3);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  padding: 10px;
+  overflow: hidden;
+}
+
+[data-theme='dark'] .custom-recommendation-box {
+  background: rgba(25, 25, 25, 0.95);
+  border-color: rgba(255, 179, 0, 0.2);
+}
+
+.rec-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* Space for content on left, button on right */
+  padding: 12px 15px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  margin-bottom: 5px;
+  border: 1px solid transparent;
+}
+
+.rec-item:hover {
+  background: linear-gradient(135deg, rgba(66, 146, 199, 0.1) 0%, rgba(6, 30, 189, 0.05) 100%);
+  border-color: rgba(66, 146, 199, 0.2);
+  transform: translateX(5px);
+}
+
+/* Text Stack (Line 1: Title, Line 2: Type) */
+.rec-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rec-label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-main);
+  line-height: 1.2;
+}
+
+.rec-type-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Color coding Page vs Section */
+.rec-type-tag.page { color: #0d6efd; }
+.rec-type-tag.section { color: #ffb300; }
+
+/* The "Go" Arrow Button */
+.rec-go-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffb300;
+  transition: all 0.3s ease;
+  opacity: 0; /* Hidden until hover */
+  transform: translateX(-10px);
+}
+
+.rec-item:hover .rec-go-btn {
+  opacity: 1;
+  transform: translateX(0);
+  background: #ffb300;
+  color: white;
+}
+
+/* ==========================================================================
+    CLOAKING & SMOOTH ARRIVAL
+   ========================================================================== */
+
+/* Prevents the 'dragging' visual bug when navigating across pages */
+.App {
+  transition: opacity 0.3s ease-in-out;
+  opacity: 1;
+}
+
+.App.is-jumping {
+  opacity: 0; /* Hide content while browser teleports to section */
+}
+
+/* Landing Highlight Effect */
+.highlight-section {
+  position: relative;
+  z-index: 100;
+  animation: landing-glow 2.5s cubic-bezier(0.4, 0, 0.2, 1);
+  border-radius: 12px;
+}
+
+@keyframes landing-glow {
+  0% { 
+    box-shadow: 0 0 0 0 rgba(255, 179, 0, 0);
+    background-color: transparent;
+  }
+  20% { 
+    box-shadow: 0 0 40px 15px rgba(255, 179, 0, 0.3);
+    background-color: rgba(255, 179, 0, 0.08);
+  }
+  100% { 
+    box-shadow: 0 0 0 0 rgba(255, 179, 0, 0);
+    background-color: transparent;
+  }
+}
+
+/* ==========================================================================
+   3. SEARCH INPUT REFINEMENTS
+   ========================================================================== */
+
+.search-input {
+  background: var(--navbar-bg);
+  border: 2px solid #ffb300;
+  border-radius: 25px;
+  padding: 8px 45px 8px 20px; 
+  outline: none;
+  color: var(--text-main);
+  font-weight: 600;
+  font-size: 0.9rem;
+  position: absolute;
+  right: 0;
+  top: -20px; 
+  height: 40px;
+  width: 0;
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  z-index: 1005;
+}
+
+.search-wrapper.open .search-input {
+  width: 340px;
+  opacity: 1;
+  visibility: visible;
+}
+
+/* Existing dropdown menu hover tweaks */
+.dropdown-item:hover {
+  background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
+  color: #ffffff !important;
+  transform: translateX(8px);
 }

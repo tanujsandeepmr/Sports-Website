@@ -1,12 +1,12 @@
 /* ==========================================================================
-   1. CORE LAYOUT & SCROLLING (STABILIZED)
+   1. CORE LAYOUT & SCROLLING 
    ========================================================================== */
 html {
   margin: 0;
   padding: 0;
-  /* FIX: Using min-height 100% prevents height re-calculations during jumps */
   min-height: 100%;
-  scroll-behavior: smooth; 
+  /* Important: Prevent browser from fighting our JS scroll */
+  scroll-behavior: auto !important; 
 }
 
 body {
@@ -15,13 +15,14 @@ body {
   min-height: 100vh;
   overflow-x: hidden; 
   font-family: 'DM Sans', sans-serif !important;
-  background-color: var(--site-bg);
+  /* Start with white, but transition quickly */
+  background-color: #ffffff; 
   color: var(--text-main);
-  /* FIX: Reduced from 0.8s to 0.4s to prevent background 'lag' during search jumps */
-  transition: background-color 0.4s ease, color 0.4s ease;
+  /* Faster transition to eliminate 'grey lag' */
+  transition: background-color 0.2s ease, color 0.2s ease;
+  background-attachment: fixed;
 }
 
-/* FIX: Offset for Sticky Header so content isn't covered after jumping */
 section[id], div[id], article[id] {
   scroll-margin-top: 100px; 
 }
@@ -58,13 +59,21 @@ section[id], div[id], article[id] {
 }
 
 /* ==========================================================================
-   3. GLOBAL APP WRAPPER
+   3. GLOBAL APP WRAPPER (THE CLOAK FIX)
    ========================================================================== */
 .App {
   position: relative;
   min-height: 100vh;
   display: flex;
   flex-direction: column;   
+  /* The Cloak: Hides the "dragging" effect during section jumps */
+  transition: opacity 0.2s ease-in-out;
+  opacity: 1;
+}
+
+/* Added via Header.js during jumpToSection */
+.App.is-jumping {
+  opacity: 0; 
 }
 
 .App::before {
@@ -77,7 +86,6 @@ section[id], div[id], article[id] {
   background-color: rgba(0, 0, 0, var(--overlay-opacity)); 
   z-index: 0;
   pointer-events: none;
-  /* Sync transition with body for seamless theme switching */
   transition: background-color 0.4s ease;
 }
 
@@ -131,9 +139,39 @@ main.content-wrapper {
     transition: none !important;
   }
 }
-
 /* ==========================================================================
-   6. UTILITY CLASSES
+   6. SEARCH RECOMMENDATION STYLING (TWO-LINE LOOK)
+   ========================================================================== */
+.rec-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rec-label {
+  font-weight: 600;
+  font-size: 14px;
+  color: inherit; /* Matches theme color */
+}
+
+.rec-type-tag {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* Page Tag Color (Blue) */
+.rec-type-tag.page {
+  color: #0d6efd;
+}
+
+/* Section Tag Color (Gold) */
+.rec-type-tag.section {
+  color: #ffb300;
+}
+/* ==========================================================================
+   7. UTILITY CLASSES
    ========================================================================== */
 .text-gradient {
   background: linear-gradient(to right, #4292c7, #061ebdd0);

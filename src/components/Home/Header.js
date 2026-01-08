@@ -2,18 +2,15 @@ import React, { useState } from 'react';
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 
-// REQUIRED CHANGE: Import searchAllPages to use the automated JSON index
-import { searchAllPages, WebsiteContent } from '../Utilities/SearchData';
+import { loadSearchIndex, searchAllPages } from '../Utilities/SearchData';
 import '../Styles/Header.css';
 
 const Header = ({ onSearch }) => { 
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [showSlider, setShowSlider] = useState(false);
   const [currentFontSize, setCurrentFontSize] = useState(16);
-
   const [activeKey, setActiveKey] = useState(null);
   const [activeSlideKey, setActiveSlideKey] = useState(null);
-
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState("");
   const [filteredSuggestions, setFilteredSuggestions] = useState([]);
@@ -27,45 +24,44 @@ const Header = ({ onSearch }) => {
   };
   const handleShow = () => setShowSlider(true);
 
-  // --- REQUIRED CHANGE: UPDATED TO ASYNC SEARCH ---
   const handleInputChange = async (e) => {
     const value = e.target.value;
     setSearchQuery(value);
 
     if (value.trim().length > 0) {
-      // Fetch matches from the JSON index
       const matches = await searchAllPages(value);
       
-      // LOG TO CONSOLE: This proves it's finding many matches (e.g. for "the")
-      console.log(`Total Matches Found for "${value}":`, matches.length);
+      // 1. FILTER: Absolute removal of anything containing "dropdown" or generic "menu"
+      // This ensures we only see real page content
+      const resultsWithIcons = matches
+        .filter(item => !item.snippet.toLowerCase().includes('dropdown') && !item.snippet.toLowerCase().includes('menu'))
+        .map((item, index) => {
+          // CLEANING THE TITLE: Strip dropdown noise and format
+          let displayTitle = item.title.toLowerCase();
+          if (displayTitle.includes('dropdown')) {
+             displayTitle = item.id.replace('dropdown', '').replace(/[_-]/g, ' ').trim();
+          } else {
+             displayTitle = item.title.replace(/[_-]/g, ' ');
+          }
+          
+          displayTitle = displayTitle.replace(/\b\w/g, l => l.toUpperCase());
 
-      const resultsWithIcons = matches.map((item, index) => {
-        // BUG FIX: Title Cleanup Logic
-        // If the title contains React code variables like {service.title}, we fallback 
-        // to a clean version of the ID so the user sees readable text.
-        let displayTitle = item.title;
-        if (displayTitle.includes('{') || displayTitle.includes('}')) {
-           displayTitle = item.id.replace(/[_-]/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
-        }
-
-        let icon = 'bi-geo-alt';
-        const id = item.id.toLowerCase();
-        if (id.includes('gallery')) icon = 'bi-images';
-        if (id.includes('infra') || id.includes('stadium')) icon = 'bi-trophy';
-        if (id.includes('event') || id.includes('calendar')) icon = 'bi-calendar-event';
-        if (id.includes('contact')) icon = 'bi-telephone';
-        if (id.includes('about') || id.includes('intro')) icon = 'bi-info-circle';
-        
-        // BUG FIX: Composite Key for Aggressive Search
-        // We combine path, id, and index to ensure absolute uniqueness in large lists
-        return { 
-          ...item, 
-          title: displayTitle, 
-          icon, 
-          uniqueKey: `${item.path}-${item.id}-${index}` 
-        };
-      });
-
+          // 2. ICON LOGIC
+          let icon = 'bi-file-earmark-text';
+          const id = item.id.toLowerCase();
+          if (id.includes('gallery')) icon = 'bi-images';
+          if (id.includes('infra')) icon = 'bi-building';
+          if (id.includes('event') || id.includes('calendar')) icon = 'bi-calendar-event';
+          if (id.includes('contact')) icon = 'bi-telephone';
+          
+          return { 
+            ...item, 
+            title: displayTitle, 
+            icon, 
+            uniqueKey: `${item.path}-${item.id}-${index}`,
+            category: item.id === "top" || item.id === "home" ? "PAGE" : "SECTION"
+          };
+        });
       setFilteredSuggestions(resultsWithIcons);
     } else {
       setFilteredSuggestions([]);
@@ -73,20 +69,37 @@ const Header = ({ onSearch }) => {
   };
 
   const jumpToSection = (item) => {
-    const performScrollAndHighlight = () => {
+    const appElement = document.querySelector('.App');
+
+    // RECURSIVE FINDER: Hunts for the ID after the page route has updated
+    const performScrollAndHighlight = (isSmooth = true, attempts = 0) => {
       const element = document.getElementById(item.id);
+      
       if (element) {
-        element.scrollIntoView({ behavior: 'smooth' });
+        element.scrollIntoView({ 
+          behavior: isSmooth ? 'smooth' : 'auto', 
+          block: 'start' 
+        });
+        
         element.classList.add('highlight-section');
+        if (appElement) appElement.classList.remove('is-jumping');
+        
         setTimeout(() => element.classList.remove('highlight-section'), 2500);
+      } else if (attempts < 15) {
+        setTimeout(() => performScrollAndHighlight(isSmooth, attempts + 1), 100);
+      } else {
+        if (appElement) appElement.classList.remove('is-jumping');
       }
     };
 
     if (location.pathname !== item.path) {
+      // CROSS-PAGE JUMP: Add cloak and navigate
+      if (appElement) appElement.classList.add('is-jumping');
       navigate(item.path);
-      setTimeout(performScrollAndHighlight, 600);
+      setTimeout(() => performScrollAndHighlight(false), 150);
     } else {
-      performScrollAndHighlight();
+      // SAME-PAGE JUMP
+      performScrollAndHighlight(true);
     }
 
     setSearchQuery("");
@@ -152,16 +165,40 @@ const Header = ({ onSearch }) => {
     document.documentElement.style.fontSize = '16px';
   };
 
-  const handleSectionClick = (id) => {
-    const item = WebsiteContent.find(i => i.id === id);
-    if (item) {
-      jumpToSection(item);
-    } else {
-      const element = document.getElementById(id);
-      if (element) element.scrollIntoView({ behavior: 'smooth' });
-    }
-    handleClose();
-  };
+const handleSectionClick = (result) => {
+  if (!result) return;
+
+  // If already on the page, scroll immediately
+  if (location.pathname === result.path) {
+    scrollToSection(result.id);
+  } else {
+    // Navigate first
+    navigate(result.path, { replace: false });
+
+    // Wait for new page to render before scrolling
+    const checkExist = setInterval(() => {
+      const el = document.getElementById(result.id);
+      if (el || result.id === "top") {
+        scrollToSection(result.id);
+        clearInterval(checkExist);
+      }
+    }, 50); // check every 50ms
+  }
+
+  // Close the search modal/dropdown
+  handleClose();
+};
+
+// Scroll helper function
+const scrollToSection = (id) => {
+  if (id && id !== "top") {
+    const element = document.getElementById(id);
+    if (element) element.scrollIntoView({ behavior: "smooth" });
+  } else {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+};
+
 
   const speakPage = () => {
     if (!('speechSynthesis' in window)) return;
@@ -283,7 +320,6 @@ const Header = ({ onSearch }) => {
               </Nav.Link>
             </div>
 
-            {/* EXPANDABLE KEYWORD SEARCHBAR */}
             <form onSubmit={executeSearch} className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
               <AnimatePresence>
                 {isSearchOpen && (
@@ -312,33 +348,39 @@ const Header = ({ onSearch }) => {
                           className="custom-recommendation-box"
                         >
                           {filteredSuggestions.length > 0 ? (
-                            <>
-                              <div className="rec-header">Found {filteredSuggestions.length} Match(es)</div>
-                              {/* BUG FIX: Added a scrollable container wrapper */}
-                              <div className="rec-scroll-container">
-                                {filteredSuggestions.map((item) => (
-                                  <div 
-                                    key={item.uniqueKey} 
-                                    className="rec-item"
-                                    onClick={() => jumpToSection(item)}
-                                  >
+                            <div className="rec-scroll-container">
+                              {filteredSuggestions.map((item) => (
+                                <div 
+                                  key={item.uniqueKey} 
+                                  className="rec-item d-flex align-items-center justify-content-between"
+                                  onClick={() => jumpToSection(item)}
+                                >
+                                  <div className="d-flex align-items-center gap-3">
                                     <div className="rec-icon-wrapper">
                                       <i className={`bi ${item.icon}`}></i>
                                     </div>
                                     <div className="rec-text-wrapper">
+                                      {/* Line 1: The Page/Section Title */}
                                       <span className="rec-label">{item.title}</span>
-                                      <span className="rec-cat">
-                                          {item.path === '/' ? 'Home Page' : 'About Us'}
+                                      
+                                      {/* Line 2: The Category Label (Page vs Section) */}
+                                      <span className={`rec-type-tag ${item.category.toLowerCase()}`}>
+                                        {item.category} — {item.path === '/' ? 'HOME' : item.path.replace('/', '').toUpperCase()}
                                       </span>
                                     </div>
                                   </div>
-                                ))}
-                              </div>
-                            </>
+
+                                  {/* NEW: THE "GO" ARROW BUTTON */}
+                                  <div className="rec-go-btn">
+                                    <i className="bi bi-arrow-right-short fs-4"></i>
+                                  </div>
+                                </div>
+                              ))}
+                            </div>
                           ) : (
                             <div className="no-results-fun">
                               <i className="bi bi-search-heart"></i>
-                              <p>No content matches this keyword</p>
+                              <p>No content matches found</p>
                             </div>
                           )}
                         </motion.div>

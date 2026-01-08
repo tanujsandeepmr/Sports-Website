@@ -26,23 +26,36 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
           role: 'bot', 
           text: 'Hello Champ! 👋 I can help you find any section across the entire website. Try searching for "Stadium" or "Mission"!' 
         };
-  }
+    }
 
     // 2. FETCH AND SEARCH
-    // We await the result from our JSON index in the public folder
     try {
-      const matches = await searchAllPages(cleanInput);
+      const rawMatches = await searchAllPages(cleanInput);
 
-      if (matches && matches.length > 0) {
+      if (rawMatches && rawMatches.length > 0) {
+        // --- DEDUPLICATION LOGIC ---
+        // We use a Map to ensure only one unique section (by ID) is shown
+        const uniqueMatchesMap = new Map();
+        
+        rawMatches.forEach(item => {
+          // If we haven't added this section ID yet, add it
+          // This prevents "Infrastructure" showing 4 times if the word appears 4 times
+          if (!uniqueMatchesMap.has(item.id)) {
+            uniqueMatchesMap.set(item.id, item);
+          }
+        });
+
+        const matches = Array.from(uniqueMatchesMap.values());
+
         return { 
           role: 'bot', 
-          text: `I found ${matches.length} matching result(s) for "${query}":`,
+          text: `I found ${matches.length} result(s) for "${query}":`,
           actions: matches 
         };
       } else {
         return { 
           role: 'bot', 
-          text: `I couldn't find a specific match for "${query}". 😅 Please try different keywords like 'Infrastructure' or 'About'!` 
+          text: `I couldn't find a specific match for "${query}". 😅 Please try different keywords like 'Infrastructure' or 'Events'!` 
         };
       }
     } catch (error) {
@@ -64,7 +77,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
     if (location.pathname !== item.path) {
       navigate(item.path);
-      // Wait for page transition (700ms is safe for most React apps)
       setTimeout(performScroll, 700);
     } else {
       performScroll();
@@ -78,23 +90,18 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
         if (externalQuery && externalQuery.trim() !== "") {
             setIsOpen(true); 
             const userMsg = { role: 'user', text: externalQuery };
-            
-            // Show a "searching" state or process immediately
             const botReply = await generateBotResponse(externalQuery);
             setMessages(prev => [...prev, userMsg, botReply]);
-            
             if (resetExternalQuery) resetExternalQuery();
         }
     };
     processExternalSearch();
   }, [externalQuery, resetExternalQuery, generateBotResponse]);
 
-  // Auto-scroll to latest message
   useEffect(() => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   }, [messages]);
 
-  // Floating Tooltip Timer
   useEffect(() => {
     const timer = setInterval(() => {
       if (!isOpen) { 
@@ -105,7 +112,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     return () => clearInterval(timer);
   }, [isOpen]);
 
-  // Handle manual input
   const handleSendMessage = async (e) => {
     e.preventDefault();
     if (!input.trim()) return;
@@ -116,11 +122,16 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     const queryToProcess = input;
     setInput('');
 
-    // Small delay to make it feel more "human"
     setTimeout(async () => {
       const botReply = await generateBotResponse(queryToProcess);
       setMessages(prev => [...prev, botReply]);
     }, 500); 
+  };
+
+  // Helper to format the path display
+  const getPageName = (path) => {
+    if (path === '/') return 'Home';
+    return path.replace('/', '').replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
   };
 
   return (
@@ -166,7 +177,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
                         <div className="d-flex flex-column">
                           <span className="fw-bold" style={{fontSize: '0.85rem'}}>{action.title}</span>
                           <span style={{fontSize: '0.7rem', opacity: 0.7}}>
-                             Found in: {action.path === '/' ? 'Home' : 'About Us'}
+                             Location: {getPageName(action.path)} Page
                           </span>
                         </div>
                         <i className="bi bi-geo-alt-fill"></i>
