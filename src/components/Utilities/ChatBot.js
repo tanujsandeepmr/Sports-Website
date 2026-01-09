@@ -11,10 +11,10 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const [input, setInput] = useState('');
   
   const sportyGreetings = [
-    'Hello! I am your Sporty Assistant. 🏟️ How can I help you today?',
-    'Clock reset! 🕒 Ready for a new round? What are we searching for?',
-    'Fresh start! 🏃‍♂️ Let\'s get back on the field. How can I assist?',
-    'Clean slate! 🏟️ What can I find for you now, Champ?'
+    'Hello! To find something, please type ONLY the keyword (e.g., "Stadium", "Events"). I will take you there instantly. 🏟️',
+    'Ready for a keyword! 🤖 Type what you are looking for. Skip the full sentences for faster results! 🏃‍♂️',
+    'Direct Search Mode Active. 🏟️ Type a keyword and I will provide the shortcut. No fillers needed!',
+    'Direct Jump Active! 🤖 Type the thing you want to find and I will take you there.'
   ];
 
   const [messages, setMessages] = useState([{ role: 'bot', text: sportyGreetings[0] }]);
@@ -24,37 +24,31 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // --- PERSONALITY LOGIC ---
+  // --- REFINED PERSONALITY LOGIC ---
   const getPersonalityResponse = (cleanInput) => {
+    const words = cleanInput.toLowerCase().split(/\W+/);
+    
     const personalityMap = [
       {
-        keys: ['hi', 'hello', 'hey', 'hii', 'greetings', 'start', 'namaskar', 'vanakam', 'hiya', 'heya', 'sup', 'whatsup', 'vanakkam', 'namaste', 'namasthe', 'hola', 'halo'],
-        response: "Hello Champ! 👋 I'm ready for the game. I can help you find any section on this site. What are we looking for?"
+        keys: ['hi', 'hello', 'hey', 'hii', 'greetings', 'namaskar', 'vanakam', 'vanakkam', 'namaste', 'hola'],
+        response: "Hello Champ! 👋 Type ONLY the keyword or section (e.g., 'Stadium') and I'll take you there!"
       },
       {
-        keys: ['morning', 'afternoon', 'evening', 'good morning', 'good afternoon', 'good evening'],
-        response: "Good day! ☀️ Time for some training? How can I assist your search today?"
+        keys: ['morning', 'afternoon', 'evening'],
+        response: "Good day! ☀️ How can I assist your search today? Keywords work best!"
       },
       {
-        keys: ['how are you', 'hows it going', 'how are things', 'how are u', 'how u', 'watup'],
-        response: "I'm in top form! 🏃‍♂️ Just finished my digital warm-ups. How are you doing today?"
+        keys: ['how are you', 'hows it going', 'how are u', 'how u', 'watup', 'how are things'],
+        response: "I'm in top form! 🏃‍♂️ Just finished my digital warm-ups. What are we looking for today?"
       },
       {
-        keys: ['thanks', 'thank you', 'thx', 'awesome', 'great', 'cool', 'nice', 'nanri', 'shukriya', 'danyavad'],
-        response: "You're welcome! 🏆 Teamwork makes the dream work. Let me know if you need anything else!"
-      },
-      {
-        keys: ['who are you', 'your name', 'what are you'],
-        response: "I'm your Sporty Assistant bot! 🤖 Think of me as your digital coach for navigating this website."
-      },
-      {
-        keys: ['bye', 'goodbye', 'see ya', 'take care', 'tata', 'cya', 'later', 'laters', 'bye bye'],
-        response: "Catch you later! 👋 Keep training hard and stay active!"
+        keys: ['thanks', 'thank you', 'thx', 'awesome', 'great', 'cool', 'nice', 'ty'],
+        response: "You're welcome! 🏆 Teamwork makes the dream work. Type another keyword to find more!"
       }
     ];
 
     for (const item of personalityMap) {
-      if (item.keys.some(key => cleanInput.includes(key))) {
+      if (item.keys.some(key => cleanInput === key || words.includes(key))) {
         return item.response;
       }
     }
@@ -66,11 +60,9 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       chatWindowRef.current.style.opacity = '0';
       chatWindowRef.current.style.transform = 'scale(0.98)';
     }
-
     setTimeout(() => {
       const randomGreet = sportyGreetings[Math.floor(Math.random() * sportyGreetings.length)];
       setMessages([{ role: 'bot', text: randomGreet }]);
-      
       if (chatWindowRef.current) {
         chatWindowRef.current.style.opacity = '1';
         chatWindowRef.current.style.transform = 'scale(1)';
@@ -88,67 +80,63 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
-  // --- BOT LOGIC ---
+  // --- REFINED BOT LOGIC (Intent-Based Priority) ---
   const generateBotResponse = useCallback(async (query) => {
     const cleanInput = query.toLowerCase().trim();
+
+    // 1. PHASE 1: IMMEDIATE CONVERSATIONAL CHECK
+    // Catches "thanks", "thx", "how are you" before they trigger the search engine
+    const immediateMatches = ['how are you', 'hows it going', 'how are things', 'thanks', 'thank you', 'thx', 'ty', 'cool', 'nice', 'awesome'];
+    if (immediateMatches.includes(cleanInput)) {
+      const personalityReply = getPersonalityResponse(cleanInput);
+      if (personalityReply) return { role: 'bot', text: personalityReply };
+    }
+
+    // 2. PHASE 2: CLEANING & EXTRACTION
+    const greetings = ['hi', 'hello', 'hey', 'namaskar', 'vanakam', 'vanakkam', 'namaste', 'morning', 'afternoon', 'evening', 'hola'];
+    const fillers = [
+      'need help finding about', 'help me to find', 'help me find', 'looking for', 
+      'tell me about', 'show me', 'where is', 'i want to see', 'find', 'search', 
+      'info about', 'details on', 'can you', 'please', 'stuff about', 'need help', 
+      'help me', 'finding', 'about', 'to find'
+    ];
+    
+    let searchTerms = cleanInput;
+    [...fillers, ...greetings].forEach(word => {
+      // \b ensures we don't strip "hi" out of "gandhi"
+      const regex = new RegExp(`\\b${word}\\b`, 'gi');
+      searchTerms = searchTerms.replace(regex, '');
+    });
+    searchTerms = searchTerms.trim();
+
+    // 3. PHASE 3: SEARCH PRIORITY (If keywords remain, ignore all small talk)
+    if (searchTerms.length >= 2) {
+      try {
+        const results = await searchAllPages(searchTerms);
+        if (results && results.length > 0) {
+          const uniqueMatches = Array.from(new Map(results.map(item => [item.id, item])).values());
+          const isFuzzy = !uniqueMatches[0].isExact;
+          
+          return { 
+            role: 'bot', 
+            text: isFuzzy ? `Reviewing the replay... 📺 Best matches for "${searchTerms}":` : `Goal! ⚽ Found sections for "${searchTerms}":`,
+            actions: uniqueMatches 
+          };
+        }
+      } catch (error) {
+        console.error("Search error", error);
+      }
+    }
+
+    // 4. PHASE 4: FALLBACK PERSONALITY (Handle standalone greetings)
     const personalityReply = getPersonalityResponse(cleanInput);
     if (personalityReply) return { role: 'bot', text: personalityReply };
 
-    try {
-      const results = await searchAllPages(cleanInput);
-      
-      if (results && results.length > 0) {
-        const uniqueMatchesMap = new Map();
-        results.forEach(item => { 
-            if (!uniqueMatchesMap.has(item.id)) uniqueMatchesMap.set(item.id, item); 
-        });
-        
-        const matches = Array.from(uniqueMatchesMap.values());
-        const isFuzzy = !matches[0].isExact;
-
-        // SUCCESS PHRASES
-        const successPhrases = [
-          `Goal! ⚽ I found ${matches.length} result(s) for "${query}":`,
-          `It's a Six! 🏏 Found ${matches.length} matching area(s):`,
-          `Slam Dunk! 🏀 Check out these ${matches.length} result(s):`,
-          `Touchdown! 🏈 I've located ${matches.length} section(s) for you:`,
-          `Ace! 🎾 Found exactly what you need in ${matches.length} place(s):`
-        ];
-
-        // FUZZY PHRASES
-        const fuzzyPhrases = [
-          `Close call! 🚩 No exact match for "${query}", but did you mean these?`,
-          `Reviewing the replay... 📺 I found these similar results:`,
-          `Outside edge! 🏏 No direct hit for "${query}", but try these:`
-        ];
-
-        const responseText = isFuzzy 
-          ? fuzzyPhrases[Math.floor(Math.random() * fuzzyPhrases.length)]
-          : successPhrases[Math.floor(Math.random() * successPhrases.length)];
-
-        return { 
-          role: 'bot', 
-          text: responseText,
-          actions: matches 
-        };
-      } else {
-        // FAIL PHRASES
-        const failPhrases = [
-          `Swing and a miss! ⚾ I couldn't find anything for "${query}".`,
-          `Clean Bowled! 🏏 No results for "${query}".`,
-          `Offside! 🏁 I couldn't find a match for that query.`,
-          `Double Fault! 🎾 No sections found for "${query}".`,
-          `Shot Clock Violation! 🏀 No matches found this time.`
-        ];
-
-        return { 
-          role: 'bot', 
-          text: `${failPhrases[Math.floor(Math.random() * failPhrases.length)]} Try keywords like 'Mission' or 'Events'.` 
-        };
-      }
-    } catch (error) {
-      return { role: 'bot', text: "Technical timeout! 🛑 Having trouble searching right now." };
-    }
+    // 5. FAIL FALLBACK
+    return { 
+      role: 'bot', 
+      text: `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}". Please type a keyword like 'Events' or 'Stadium'.` 
+    };
   }, []);
 
   const handleActionClick = (item) => {
@@ -213,13 +201,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
   return (
     <div className="search-bot-container">
-      {showTooltip && !isOpen && (
-        <div className="bot-tooltip">
-          <span className="wave-emoji">👋</span> Need help?
-          <div className="tooltip-arrow"></div>
-        </div>
-      )}
-
       <button className="bot-launcher" onClick={() => setIsOpen(!isOpen)}>
         <i className={`bi ${isOpen ? 'bi-x-lg' : 'bi-robot'}`}></i>
       </button>
@@ -290,7 +271,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
             <input 
               value={input} 
               onChange={(e) => setInput(e.target.value)} 
-              placeholder="Type your search here..." 
+              placeholder="Keyword only (e.g. Stadium, Events)..." 
             />            
             <button type="submit" className="send-btn" disabled={!input.trim() || isTyping}>
               <i className="bi bi-send-fill"></i>

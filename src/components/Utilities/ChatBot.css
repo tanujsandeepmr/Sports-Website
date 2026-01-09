@@ -102,7 +102,7 @@
 }
 
 /* ==========================================================================
-   5. PROFESSIONAL HEADER & NEW CLEAR BTN
+   5. PROFESSIONAL HEADER & CHAT CLEAR BTN
    ========================================================================== */
 .chat-header {
   background: linear-gradient(135deg, #1a237e 0%, #303f9f 100%);
@@ -289,7 +289,7 @@
 }
 
 /* ==========================================================================
-   8. NEW: SCROLL TO BOTTOM BUTTON
+   8. SCROLL TO BOTTOM BUTTON
    ========================================================================== */
 .scroll-to-bottom-btn {
     position: sticky;
@@ -374,7 +374,7 @@
 }
 
 /* ==========================================================================
-   11. DARK MODE SUPPORT (Reinstated)
+   11. DARK MODE SUPPORT 
    ========================================================================== */
 [data-theme='dark'] .search-chat-box { background: #121212; border-color: #2c2c2c; }
 
