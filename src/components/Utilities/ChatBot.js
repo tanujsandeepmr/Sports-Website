@@ -24,7 +24,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // --- REFINED PERSONALITY LOGIC ---
+  // --- PERSONALITY LOGIC ---
   const getPersonalityResponse = (cleanInput) => {
     const words = cleanInput.toLowerCase().split(/\W+/);
     
@@ -34,7 +34,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
         response: "Hello Champ! 👋 Type ONLY the keyword or section (e.g., 'Stadium') and I'll take you there!"
       },
       {
-        keys: ['morning', 'afternoon', 'evening'],
+        keys: ['morning', 'afternoon', 'evening', 'good morning', 'good afternoon', 'good evening'],
         response: "Good day! ☀️ How can I assist your search today? Keywords work best!"
       },
       {
@@ -80,12 +80,11 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
-  // --- REFINED BOT LOGIC (Intent-Based Priority) ---
+  // --- BOT LOGIC (Intent-Based Priority) ---
   const generateBotResponse = useCallback(async (query) => {
     const cleanInput = query.toLowerCase().trim();
 
     // 1. PHASE 1: IMMEDIATE CONVERSATIONAL CHECK
-    // Catches "thanks", "thx", "how are you" before they trigger the search engine
     const immediateMatches = ['how are you', 'hows it going', 'how are things', 'thanks', 'thank you', 'thx', 'ty', 'cool', 'nice', 'awesome'];
     if (immediateMatches.includes(cleanInput)) {
       const personalityReply = getPersonalityResponse(cleanInput);
@@ -98,12 +97,11 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       'need help finding about', 'help me to find', 'help me find', 'looking for', 
       'tell me about', 'show me', 'where is', 'i want to see', 'find', 'search', 
       'info about', 'details on', 'can you', 'please', 'stuff about', 'need help', 
-      'help me', 'finding', 'about', 'to find'
+      'help me', 'finding', 'about', 'to find', 'help me to find info about'
     ];
     
     let searchTerms = cleanInput;
-    [...fillers, ...greetings].forEach(word => {
-      // \b ensures we don't strip "hi" out of "gandhi"
+    [...fillers, ...greetings].forEach(word => {      
       const regex = new RegExp(`\\b${word}\\b`, 'gi');
       searchTerms = searchTerms.replace(regex, '');
     });
