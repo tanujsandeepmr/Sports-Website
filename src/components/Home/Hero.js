@@ -1,13 +1,10 @@
 import React, { useState } from 'react';
 import { Container } from 'react-bootstrap';
-// 1. IMPORT REMOVED: We no longer import the background from src
-import '../Styles/Stadium.css';
+import '../Styles/Hero.css';
 
 const Hero = () => {
-  // State to handle the More/Less toggle
   const [showAll, setShowAll] = useState(false);
 
-  // Your news data array
   const newsItems = [
     {
       time: "2 HOURS AGO",
@@ -26,39 +23,41 @@ const Hero = () => {
     }
   ];
 
-  // Determine which items to display
   const displayedNews = showAll ? newsItems : newsItems.slice(0, 2);
 
   return (
-    <section 
-      id="home" 
-      className="hero-stadium" 
-      // 2. UPDATED PATH: Pointing directly to the Assets folder in public
-      style={{ 
-        backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('/Assets/Images/BG-img.webp')` 
-      }}
-    >
-      <Container fluid className="px-lg-5">
-        <div className="glass-card">
-          <div className="d-flex justify-content-between align-items-center mb-3 text-white">
+    <section id="home" className="hero-stadium-fixed-layer">
+      {/* --- LAYER 1: THE VIDEO BACKGROUND --- */}
+      <div className="hero-bg-video-wrapper">
+        <video autoPlay muted loop playsInline className="hero-video-full">
+          <source src="/Assets/Videos/Stadium.mp4" type="video/mp4" />
+        </video>
+        <div className="hero-video-tint-overlay"></div>
+      </div>
+
+      {/* --- LAYER 2: THE OVERLAY CONTENT --- */}
+      <Container fluid className="hero-foreground-content">
+        <div className="glass-news-box">
+          <div className="d-flex justify-content-between align-items-center mb-4 text-white">
             <div className="d-flex align-items-center">
-              <i className="bi bi-bell-fill bell-icon"></i>
-              <h5 className="mb-0 fw-bold">What's New</h5>
+              <i className="bi bi-bell-fill bell-icon-sporty me-2"></i>
+              <h5 className="mb-0 fw-bold header-title">What's New</h5>
             </div>
-            {/* Toggle Button: Changes text based on state */}
             <button 
               onClick={() => setShowAll(!showAll)} 
-              className="more-toggle-btn border-0 bg-transparent"
+              className="more-toggle-sporty-btn"
             >
-              {showAll ? 'Less' : 'More'}
+              {showAll ? 'Show Less' : 'Read More'}
             </button>
           </div>
           
-          <div className="news-feed text-white">
+          <div className="news-stack-container">
             {displayedNews.map((item, index) => (
-              <div className="news-item" key={index}>
-                <small className="news-timestamp" style={{color: item.color}}>● {item.time}</small>
-                <p className="news-text">{item.text}</p>
+              <div className="news-individual-box" key={index}>
+                <small className="news-timestamp-label" style={{color: item.color}}>
+                  <span className="dot">●</span> {item.time}
+                </small>
+                <p className="news-description-text text-white mb-0">{item.text}</p>
               </div>
             ))}
           </div>

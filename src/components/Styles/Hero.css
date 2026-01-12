@@ -1,0 +1,154 @@
+/* ==========================================================================
+   1. HERO SECTION & VIDEO LAYERING (FIXED ALIGNMENT)
+   ========================================================================== */
+.hero-stadium-fixed-layer {
+  position: relative;
+  width: 100%;
+  height: 100vh;      /* Strict screen height */
+  max-height: 90vh;  /* Prevents extra scroll bars */
+  overflow: hidden;   /* Crops any video overflow at the bottom */
+  display: flex;
+  
+  /* --- CONTROL BOX ALIGNMENT HERE --- */
+  align-items: center;     /* Vertical: flex-start (top), center, flex-end (bottom) */
+  justify-content: flex-start; /* Horizontal: flex-start (left), center, flex-end (right) */
+  
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.hero-bg-video-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+
+.hero-video-full {
+  width: 100%;
+  height: 100%;
+  /* --- CONTROL VIDEO ALIGNMENT HERE --- */
+  object-fit: cover; 
+  object-position: center center; /* Change to 'top' if you want to see the top of the video */
+  display: block; /* Removes tiny default gap at bottom */
+}
+
+.hero-video-tint-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Changed background to rgba to allow video to be visible through the tint */
+  background: rgba(0, 0, 0, 0.5); 
+  z-index: -1;
+}
+
+/* ==========================================================================
+   2. THE GLASS CARD & RESTORED BELL
+   ========================================================================== */
+.hero-foreground-content {
+  position: relative;
+  z-index: 10;
+  padding: 0 5% !important; /* Distance from the screen edges */
+}
+
+.glass-news-box {
+  background: rgba(255, 255, 255, 0.1); 
+  backdrop-filter: blur(18px); 
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 30px;
+  width: 100%;
+  /* --- CONTROL BOX SIZE HERE --- */
+  max-width: 500px; 
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Energized Bell Animation */
+.bell-icon {
+  display: inline-block;
+  font-size: 1.4rem;
+  margin-right: 12px;
+  color: #ffeb3b;
+  /* Faster ring cycle (2s) */
+  animation: ring 2s ease-in-out infinite;
+  transform-origin: top center;
+}
+
+@keyframes ring {
+  0% { transform: rotate(0); }
+  5% { transform: rotate(35deg); }
+  10% { transform: rotate(-32deg); }
+  15% { transform: rotate(25deg); }
+  20% { transform: rotate(-20deg); }
+  25% { transform: rotate(10deg); }
+  30% { transform: rotate(0); }
+  100% { transform: rotate(0); }
+}
+
+/* ==========================================================================
+   3. INDIVIDUAL NEWS BOXES & SHIMMER
+   ========================================================================== */
+.news-individual-box {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 18px;
+  border-radius: 15px;
+  margin-bottom: 15px;
+  border-left: 5px solid #ffeb3b;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.news-individual-box::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -150%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(to right, transparent, rgba(255,255,255,0.1), transparent);
+  transform: rotate(45deg);
+  animation: shimmer 4s infinite;
+}
+
+@keyframes shimmer {
+  0% { left: -150%; }
+  100% { left: 150%; }
+}
+
+.news-individual-box:hover {
+  transform: translateX(10px);
+  background: rgba(0, 0, 0, 0.45);
+  box-shadow: 0 5px 15px rgba(255, 235, 59, 0.1);
+}
+
+/* ==========================================================================
+   4. BUTTON STYLING
+   ========================================================================== */
+.more-toggle-sporty-btn {
+  color: #ffeb3b;
+  border: 1.5px solid #ffeb3b;
+  background: transparent;
+  padding: 6px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  z-index: 1;
+}
+
+.more-toggle-sporty-btn:hover {
+  background: #ffeb3b;
+  color: #000;
+  box-shadow: 0 0 20px rgba(255, 235, 59, 0.5);
+  transform: scale(1.05);
+}

@@ -270,17 +270,17 @@
     "snippet": ", prevEl:"
   },
   {
-    "uid": "idx-Hero.js-162",
+    "uid": "idx-Hero.js-95",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": "../styles/stadium.css",
-    "snippet": "../Styles/Stadium.css"
+    "content": "../styles/hero.css",
+    "snippet": "../Styles/Hero.css"
   },
   {
-    "uid": "idx-Hero.js-376",
+    "uid": "idx-Hero.js-236",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -290,7 +290,7 @@
     "snippet": "2 HOURS AGO"
   },
   {
-    "uid": "idx-Hero.js-429",
+    "uid": "idx-Hero.js-289",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -300,7 +300,7 @@
     "snippet": "4K Sports is redefining sports infrastructure by introducing internati..."
   },
   {
-    "uid": "idx-Hero.js-626",
+    "uid": "idx-Hero.js-486",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -310,7 +310,7 @@
     "snippet": "YESTERDAY"
   },
   {
-    "uid": "idx-Hero.js-677",
+    "uid": "idx-Hero.js-537",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -320,7 +320,7 @@
     "snippet": "Training sessions for youth athletes have officially started at the In..."
   },
   {
-    "uid": "idx-Hero.js-860",
+    "uid": "idx-Hero.js-720",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -330,7 +330,7 @@
     "snippet": "2 DAYS AGO"
   },
   {
-    "uid": "idx-Hero.js-912",
+    "uid": "idx-Hero.js-772",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -340,64 +340,154 @@
     "snippet": "New registration portal for the upcoming State Level Athletics Meet is..."
   },
   {
-    "uid": "idx-Hero.js-1248",
+    "uid": "idx-Hero.js-1053",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": "hero-stadium",
-    "snippet": "hero-stadium"
+    "content": "hero-stadium-fixed-layer",
+    "snippet": "hero-stadium-fixed-layer"
   },
   {
-    "uid": "idx-Hero.js-1826",
+    "uid": "idx-Hero.js-1156",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": ">what",
-    "snippet": ">What"
+    "content": "hero-bg-video-wrapper",
+    "snippet": "hero-bg-video-wrapper"
   },
   {
-    "uid": "idx-Hero.js-2207",
+    "uid": "idx-Hero.js-1239",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": "news-feed text-white",
-    "snippet": "news-feed text-white"
+    "content": "hero-video-full",
+    "snippet": "hero-video-full"
   },
   {
-    "uid": "idx-Hero.js-2312",
+    "uid": "idx-Hero.js-1281",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": "news-item",
-    "snippet": "news-item"
+    "content": "/assets/videos/stadium.mp4",
+    "snippet": "/Assets/Videos/Stadium.mp4"
   },
   {
-    "uid": "idx-Hero.js-2371",
+    "uid": "idx-Hero.js-1315",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": "news-timestamp",
-    "snippet": "news-timestamp"
+    "content": "video/mp4",
+    "snippet": "video/mp4"
   },
   {
-    "uid": "idx-Hero.js-2468",
+    "uid": "idx-Hero.js-1372",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": "news-text",
-    "snippet": "news-text"
+    "content": "hero-video-tint-overlay",
+    "snippet": "hero-video-tint-overlay"
+  },
+  {
+    "uid": "idx-Hero.js-1507",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "hero-foreground-content",
+    "snippet": "hero-foreground-content"
+  },
+  {
+    "uid": "idx-Hero.js-1558",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "glass-news-box",
+    "snippet": "glass-news-box"
+  },
+  {
+    "uid": "idx-Hero.js-1830",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "mb-0 fw-bold header-title",
+    "snippet": "mb-0 fw-bold header-title"
+  },
+  {
+    "uid": "idx-Hero.js-1857",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "what's new",
+    "snippet": "What's New"
+  },
+  {
+    "uid": "idx-Hero.js-2060",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "show less",
+    "snippet": "Show Less"
+  },
+  {
+    "uid": "idx-Hero.js-2074",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "read more",
+    "snippet": "Read More"
+  },
+  {
+    "uid": "idx-Hero.js-2166",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-stack-container",
+    "snippet": "news-stack-container"
+  },
+  {
+    "uid": "idx-Hero.js-2271",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-individual-box",
+    "snippet": "news-individual-box"
+  },
+  {
+    "uid": "idx-Hero.js-2340",
+    "id": "home",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "news-timestamp-label",
+    "snippet": "news-timestamp-label"
   },
   {
     "uid": "idx-Homepage.js-118",
