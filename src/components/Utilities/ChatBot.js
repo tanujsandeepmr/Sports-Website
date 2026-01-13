@@ -5,7 +5,7 @@ import './ChatBot.css';
 
 const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const [isOpen, setIsOpen] = useState(false);
-  const [showTooltip] = useState(false);
+  const [showTooltip, setShowTooltip] = useState(false);
   const [isTyping, setIsTyping] = useState(false);
   const [showScrollBtn, setShowScrollBtn] = useState(false);
   const [input, setInput] = useState('');
@@ -24,13 +24,43 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // --- PERSONALITY LOGIC ---
+  // --- UPDATED TOOLTIP TIMER LOGIC ---
+  useEffect(() => {
+    // If the chat is already open, ensure tooltip is off and stop timers
+    if (isOpen) {
+      setShowTooltip(false);
+      return;
+    }
+
+    // Function to trigger the pop-up
+    const triggerPopUp = () => {
+      setShowTooltip(true);
+      
+      // Auto-hide the tooltip after exactly 5 seconds
+      setTimeout(() => {
+        setShowTooltip(false);
+      }, 5000);
+    };
+
+    // Initial nudge 5 seconds after page load
+    const initialNudge = setTimeout(triggerPopUp, 5000);
+
+    // Set interval to repeat every 30 seconds
+    const interval = setInterval(triggerPopUp, 30000);
+
+    return () => {
+      clearTimeout(initialNudge);
+      clearInterval(interval);
+    };
+  }, [isOpen]);
+
+  // --- REFINED PERSONALITY LOGIC (Strict Whole-Word Matching) ---
   const getPersonalityResponse = (cleanInput) => {
     const words = cleanInput.toLowerCase().split(/\W+/);
     
     const personalityMap = [
       {
-        keys: ['hi', 'hello', 'hey', 'hii', 'greetings', 'namaskar', 'vanakam', 'vanakkam', 'namaste', 'hola'],
+        keys: ['hi', 'hello', 'hey', 'hii', 'greetings', 'start', 'namaskar', 'vanakam', 'vanakkam', 'namaste', 'hola'],
         response: "Hello Champ! 👋 Type ONLY the keyword or section (e.g., 'Stadium') and I'll take you there!"
       },
       {
@@ -84,14 +114,12 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const generateBotResponse = useCallback(async (query) => {
     const cleanInput = query.toLowerCase().trim();
 
-    // 1. PHASE 1: IMMEDIATE CONVERSATIONAL CHECK
     const immediateMatches = ['how are you', 'hows it going', 'how are things', 'thanks', 'thank you', 'thx', 'ty', 'cool', 'nice', 'awesome'];
     if (immediateMatches.includes(cleanInput)) {
       const personalityReply = getPersonalityResponse(cleanInput);
       if (personalityReply) return { role: 'bot', text: personalityReply };
     }
 
-    // 2. PHASE 2: CLEANING & EXTRACTION
     const greetings = ['hi', 'hello', 'hey', 'namaskar', 'vanakam', 'vanakkam', 'namaste', 'morning', 'afternoon', 'evening', 'hola'];
     const fillers = [
       'need help finding about', 'help me to find', 'help me find', 'looking for', 
@@ -107,7 +135,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     });
     searchTerms = searchTerms.trim();
 
-    // 3. PHASE 3: SEARCH PRIORITY (If keywords remain, ignore all small talk)
     if (searchTerms.length >= 2) {
       try {
         const results = await searchAllPages(searchTerms);
@@ -115,9 +142,30 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
           const uniqueMatches = Array.from(new Map(results.map(item => [item.id, item])).values());
           const isFuzzy = !uniqueMatches[0].isExact;
           
+          const successPhrases = [
+            `Goal! ⚽ I found ${uniqueMatches.length} section(s) for "${searchTerms}":`,
+            `It's a Six! 🏏 Found ${uniqueMatches.length} matching area(s):`,
+            `Slam Dunk! 🏀 Check out these ${uniqueMatches.length} results:`,
+            `Touchdown! 🏈 I've located ${uniqueMatches.length} section(s) for you:`,
+            `Bullseye! 🎯 I found ${uniqueMatches.length} match(es) for "${searchTerms}":`,
+            `Grand Slam! 🎾 Here are the ${uniqueMatches.length} section(s) you need:`,
+            `Hole-in-one! ⛳ Found ${uniqueMatches.length} result(s):`
+          ];
+
+          const fuzzyPhrases = [
+            `Close call! 🚩 No exact match for "${searchTerms}", but check these replays:`,
+            `Reviewing the replay... 📺 I found these similar results for "${searchTerms}":`,
+            `Photo finish! 📸 No direct hit, but these are close in the standings:`,
+            `Outside edge! 🏏 No direct hit for "${searchTerms}", but try these:`
+          ];
+
+          const responseText = isFuzzy 
+            ? fuzzyPhrases[Math.floor(Math.random() * fuzzyPhrases.length)]
+            : successPhrases[Math.floor(Math.random() * successPhrases.length)];
+
           return { 
             role: 'bot', 
-            text: isFuzzy ? `Reviewing the replay... 📺 Best matches for "${searchTerms}":` : `Goal! ⚽ Found sections for "${searchTerms}":`,
+            text: responseText,
             actions: uniqueMatches 
           };
         }
@@ -126,18 +174,27 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       }
     }
 
-    // 4. PHASE 4: FALLBACK PERSONALITY (Handle standalone greetings)
     const personalityReply = getPersonalityResponse(cleanInput);
     if (personalityReply) return { role: 'bot', text: personalityReply };
 
-    // 5. FAIL FALLBACK
+    const failPhrases = [
+      `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}".`,
+      `Clean Bowled! 🏏 I couldn't find anything matching that query.`,
+      `Double Fault! 🎾 No sections found for "${searchTerms || cleanInput}".`,
+      `Shot clock violation! 🏀 No matches found this time.`,
+      `Red Card! 🟥 I couldn't find any data for that keyword.`,
+      `Offside! 🏁 No sections match "${searchTerms || cleanInput}" in my playbook.`
+    ];
+
     return { 
       role: 'bot', 
-      text: `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}". Please type a keyword like 'Events' or 'Stadium'.` 
+      text: `${failPhrases[Math.floor(Math.random() * failPhrases.length)]} Please type a simple keyword like 'Events' or 'Stadium'.` 
     };
   }, []);
 
   const handleActionClick = (item) => {
+    setIsOpen(false);
+
     const performScroll = () => {
       const element = document.getElementById(item.id);
       if (element) {
@@ -146,13 +203,13 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
         setTimeout(() => element.classList.remove('highlight-section'), 2500);
       }
     };
+
     if (location.pathname !== item.path) {
       navigate(item.path);
-      setTimeout(performScroll, 700);
+      setTimeout(performScroll, 1000); 
     } else {
       performScroll();
     }
-    setIsOpen(false);
   };
 
   useEffect(() => {
@@ -199,7 +256,18 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
   return (
     <div className="search-bot-container">
-      <button className="bot-launcher" onClick={() => setIsOpen(!isOpen)}>
+      {/* TOOLTIP JSX - Managed by the 30s/5s logic */}
+      {showTooltip && !isOpen && (
+        <div className="bot-tooltip">
+          <span className="wave-emoji">👋</span> Need help?
+          <div className="tooltip-arrow"></div>
+        </div>
+      )}
+
+      <button className="bot-launcher" onClick={() => {
+        setIsOpen(!isOpen);
+        setShowTooltip(false); // Hide tooltip immediately when bot is opened
+      }}>
         <i className={`bi ${isOpen ? 'bi-x-lg' : 'bi-robot'}`}></i>
       </button>
 

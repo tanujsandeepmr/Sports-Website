@@ -30,8 +30,7 @@ const Header = ({ onSearch }) => {
 
     if (value.trim().length > 0) {
       const matches = await searchAllPages(value);
-      
-          const resultsWithIcons = matches
+      const resultsWithIcons = matches
         .filter(item => !item.snippet.toLowerCase().includes('dropdown') && !item.snippet.toLowerCase().includes('menu'))
         .map((item, index) => {
           let displayTitle = item.title.toLowerCase();
@@ -40,9 +39,7 @@ const Header = ({ onSearch }) => {
           } else {
              displayTitle = item.title.replace(/[_-]/g, ' ');
           }
-          
           displayTitle = displayTitle.replace(/\b\w/g, l => l.toUpperCase());
-
           
           let icon = 'bi-file-earmark-text';
           const id = item.id.toLowerCase();
@@ -67,19 +64,12 @@ const Header = ({ onSearch }) => {
 
   const jumpToSection = (item) => {
     const appElement = document.querySelector('.App');
-
     const performScrollAndHighlight = (isSmooth = true, attempts = 0) => {
       const element = document.getElementById(item.id);
-      
       if (element) {
-        element.scrollIntoView({ 
-          behavior: isSmooth ? 'smooth' : 'auto', 
-          block: 'start' 
-        });
-        
+        element.scrollIntoView({ behavior: isSmooth ? 'smooth' : 'auto', block: 'start' });
         element.classList.add('highlight-section');
         if (appElement) appElement.classList.remove('is-jumping');
-        
         setTimeout(() => element.classList.remove('highlight-section'), 2500);
       } else if (attempts < 15) {
         setTimeout(() => performScrollAndHighlight(isSmooth, attempts + 1), 100);
@@ -159,40 +149,24 @@ const Header = ({ onSearch }) => {
     document.documentElement.style.fontSize = '16px';
   };
 
-const handleSectionClick = (result) => {
-  if (!result) return;
+  const handleSectionClick = (id) => {
+    if (location.pathname === "/") {
+      scrollToSection(id);
+    } else {
+      navigate("/");
+      setTimeout(() => scrollToSection(id), 150);
+    }
+    handleClose();
+  };
 
-  // If already on the page, scroll immediately
-  if (location.pathname === result.path) {
-    scrollToSection(result.id);
-  } else {
-    // Navigate first
-    navigate(result.path, { replace: false });
-
-    // Wait for new page to render before scrolling
-    const checkExist = setInterval(() => {
-      const el = document.getElementById(result.id);
-      if (el || result.id === "top") {
-        scrollToSection(result.id);
-        clearInterval(checkExist);
-      }
-    }, 50); // check every 50ms
-  }
-
-  // Close the search modal/dropdown
-  handleClose();
-};
-
-// Scroll helper function
-const scrollToSection = (id) => {
-  if (id && id !== "top") {
-    const element = document.getElementById(id);
-    if (element) element.scrollIntoView({ behavior: "smooth" });
-  } else {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }
-};
-
+  const scrollToSection = (id) => {
+    if (id && id !== "top") {
+      const element = document.getElementById(id);
+      if (element) element.scrollIntoView({ behavior: "smooth" });
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  };
 
   const speakPage = () => {
     if (!('speechSynthesis' in window)) return;
@@ -218,7 +192,12 @@ const scrollToSection = (id) => {
           </div>
 
           <div className="d-none d-md-flex align-items-center gap-3">
-            <button className="top-bar-btn border-0 bg-transparent text-white small fw-bold">Skip to Main Content</button>
+            <button 
+             className="top-bar-btn border-0 bg-transparent text-white small fw-bold"
+             onClick={() => jumpToSection({ path: '/', id: 'about' })} // Match the ID used in your Home page
+               >
+               Skip to Main Content
+            </button>
             <div className="d-flex align-items-center gap-2 border-start ps-3">
               <button onClick={speakPage} className="top-bar-btn d-flex align-items-center gap-1 border-0 bg-transparent text-white">
                 <i className="bi bi-volume-up-fill fs-5"></i> 
@@ -266,6 +245,7 @@ const scrollToSection = (id) => {
           </Navbar.Brand>
 
           <div className="d-flex align-items-center gap-2">
+            {/* PC NAVIGATION: Hidden on Mobile, visible on lg screens */}
             <div className="d-none d-lg-flex align-items-center gap-0 fw-bold">
               <Nav.Link as={Link} to="/" className="nav-link px-2">Home</Nav.Link>
               
@@ -314,6 +294,7 @@ const scrollToSection = (id) => {
               </Nav.Link>
             </div>
 
+            {/* SEARCH COMPONENT */}
             <form onSubmit={executeSearch} className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
               <AnimatePresence>
                 {isSearchOpen && (
@@ -332,7 +313,6 @@ const scrollToSection = (id) => {
                       onChange={handleInputChange}
                       autoFocus
                     />
-
                     <AnimatePresence>
                       {searchQuery.length > 0 && (
                         <motion.div 
@@ -354,17 +334,12 @@ const scrollToSection = (id) => {
                                       <i className={`bi ${item.icon}`}></i>
                                     </div>
                                     <div className="rec-text-wrapper">
-                                      {/* Line 1: The Page/Section Title */}
                                       <span className="rec-label">{item.title}</span>
-                                      
-                                      {/* Line 2: The Category Label (Page vs Section) */}
                                       <span className={`rec-type-tag ${item.category.toLowerCase()}`}>
                                         {item.category} — {item.path === '/' ? 'HOME' : item.path.replace('/', '').toUpperCase()}
                                       </span>
                                     </div>
                                   </div>
-
-                                  {/* NEW: THE "GO" ARROW BUTTON */}
                                   <div className="rec-go-btn">
                                     <i className="bi bi-arrow-right-short fs-4"></i>
                                   </div>
@@ -393,13 +368,43 @@ const scrollToSection = (id) => {
             </div>
           </div>
 
+          {/* SLIDING MENU (OFFCANVAS) */}
           <Offcanvas show={showSlider} onHide={handleClose} placement="end" className="custom-sliding-menu">
             <Offcanvas.Header closeButton className="border-bottom">
-              <Offcanvas.Title className="fw-bold text-primary">Directorate of Sports and Youth Affairs</Offcanvas.Title>
+              <Offcanvas.Title className="fw-bold text-primary">Directorate of Sports</Offcanvas.Title>
             </Offcanvas.Header>
             <Offcanvas.Body>
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
-                <h6 className="text-muted small fw-bold text-uppercase px-3 mt-3">Information Hub</h6>
+                
+                {/* 1. MOBILE ONLY NAVIGATION GROUP */}
+                <div className="d-lg-none">
+                  <h6 className="slide-menu-section-title px-3 mt-3">Navigation</h6>
+                  <Nav.Link as={Link} to="/" onClick={handleClose} className="slide-link">Home</Nav.Link>
+                  
+                  <NavDropdown title="About Us" id="slide-about" className="slide-link-dropdown" show={activeSlideKey === 'about-slide'} onClick={() => toggleSlideKey('about-slide')}>
+                    <NavDropdown.Item as={Link} to="/about#introduction" onClick={handleClose}>Introduction</NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/about#objectives" onClick={handleClose}>Objectives</NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/about#mission" onClick={handleClose}>Mission & Vision</NavDropdown.Item>
+                  </NavDropdown>
+
+                  <NavDropdown title="Services" id="slide-services" className="slide-link-dropdown" show={activeSlideKey === 'services-slide'} onClick={() => toggleSlideKey('services-slide')}>
+                    <NavDropdown.Item onClick={() => handleSectionClick('ncc')}>NCC</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('nss')}>NSS</NavDropdown.Item>
+                  </NavDropdown>
+
+                  <NavDropdown title="Infrastructure" id="slide-infra" className="slide-link-dropdown" show={activeSlideKey === 'infra-slide'} onClick={() => toggleSlideKey('infra-slide')}>
+                    <NavDropdown.Item onClick={() => handleSectionClick('puducherry')}>Puducherry</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('karaikal')}>Karaikal</NavDropdown.Item>
+                  </NavDropdown>
+
+                  <Nav.Link onClick={() => handleSectionClick('calendar')} className="slide-link">
+                    Events <span className="events-badge">NEW</span>
+                  </Nav.Link>
+                  <div className="border-bottom my-3 mx-3 opacity-25"></div>
+                </div>
+
+                {/* 2. SHARED INFORMATION HUB (PC & MOBILE) */}
+                <h6 className="slide-menu-section-title px-3 mt-3">Information Hub</h6>
                 <NavDropdown title="Information" id="slide-info" className="slide-link-dropdown" show={activeSlideKey === 'info'} onClick={() => toggleSlideKey('info')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('rti')}>RTI</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('citizen-charter')}>Citizen Charter</NavDropdown.Item>
