@@ -1,18 +1,15 @@
 /* ==========================================================================
-   1. HERO SECTION & VIDEO LAYERING (FIXED ALIGNMENT)
+   1. HERO SECTION & VIDEO LAYERING 
    ========================================================================== */
 .hero-stadium-fixed-layer {
   position: relative;
   width: 100%;
-  height: 100vh;      /* Strict screen height */
-  max-height: 90vh;  /* Prevents extra scroll bars */
-  overflow: hidden;   /* Crops any video overflow at the bottom */
+  height: 90vh;
+  max-height: 90vh; 
+  overflow: hidden;
   display: flex;
-  
-  /* --- CONTROL BOX ALIGNMENT HERE --- */
-  align-items: center;     /* Vertical: flex-start (top), center, flex-end (bottom) */
-  justify-content: flex-start; /* Horizontal: flex-start (left), center, flex-end (right) */
-  
+  align-items: center; 
+  justify-content: flex-start; 
   padding: 0 !important;
   margin: 0 !important;
 }
@@ -29,10 +26,8 @@
 .hero-video-full {
   width: 100%;
   height: 100%;
-  /* --- CONTROL VIDEO ALIGNMENT HERE --- */
   object-fit: cover; 
-  object-position: center center; /* Change to 'top' if you want to see the top of the video */
-  display: block; /* Removes tiny default gap at bottom */
+  display: block; 
 }
 
 .hero-video-tint-overlay {
@@ -41,18 +36,17 @@
   left: 0;
   width: 100%;
   height: 100%;
-  /* Changed background to rgba to allow video to be visible through the tint */
   background: rgba(0, 0, 0, 0.5); 
   z-index: -1;
 }
 
 /* ==========================================================================
-   2. THE GLASS CARD & RESTORED BELL
+   2. THE GLASS CARD & ANIMATED BELL
    ========================================================================== */
 .hero-foreground-content {
   position: relative;
   z-index: 10;
-  padding: 0 5% !important; /* Distance from the screen edges */
+  padding: 0 5% !important; 
 }
 
 .glass-news-box {
@@ -63,40 +57,69 @@
   border-radius: 24px;
   padding: 30px;
   width: 100%;
-  /* --- CONTROL BOX SIZE HERE --- */
-  max-width: 500px; 
+  max-width: 800px; 
   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
   position: relative;
   overflow: hidden;
+  transform-style: preserve-3d;
 }
 
-/* Energized Bell Animation */
+/* ==========================================================================
+   BELL ICON 
+   ========================================================================== */
 .bell-icon {
-  display: inline-block;
-  font-size: 1.4rem;
+  display: inline-block !important; 
+  font-size: 1.6rem;
+  color: #e9a106;
   margin-right: 12px;
-  color: #ffeb3b;
-  /* Faster ring cycle (2s) */
-  animation: ring 2s ease-in-out infinite;
-  transform-origin: top center;
+  position: relative;
+  z-index: 20; 
+  transform-origin: top center; 
+  
+   animation: 
+    ring-vibrate 2s ease-in-out infinite,
+    glow-pulse 2s ease-in-out infinite;
+  
+  transform: translateZ(0);
+  will-change: transform, filter;
 }
 
-@keyframes ring {
+/* Movement Animation */
+@keyframes ring-vibrate {
   0% { transform: rotate(0); }
-  5% { transform: rotate(35deg); }
-  10% { transform: rotate(-32deg); }
-  15% { transform: rotate(25deg); }
-  20% { transform: rotate(-20deg); }
+  5% { transform: rotate(25deg); }
+  10% { transform: rotate(-22deg); }
+  15% { transform: rotate(18deg); }
+  20% { transform: rotate(-14deg); }
   25% { transform: rotate(10deg); }
-  30% { transform: rotate(0); }
+  30% { transform: rotate(-5deg); }
+  35% { transform: rotate(0); }
   100% { transform: rotate(0); }
+}
+
+/* Glowing Pulse Animation */
+@keyframes glow-pulse {
+  0% { 
+    filter: drop-shadow(0 0 2px rgba(255, 235, 59, 0.2)); 
+  }
+  15% { 
+    /* The peak of the glow happens while the bell is ringing */
+    filter: drop-shadow(0 0 15px rgba(255, 235, 59, 0.8)) 
+            drop-shadow(0 0 25px rgba(255, 235, 59, 0.4)); 
+  }
+  35% { 
+    filter: drop-shadow(0 0 2px rgba(255, 235, 59, 0.2)); 
+  }
+  100% { 
+    filter: drop-shadow(0 0 2px rgba(255, 235, 59, 0.2)); 
+  }
 }
 
 /* ==========================================================================
    3. INDIVIDUAL NEWS BOXES & SHIMMER
    ========================================================================== */
 .news-individual-box {
-  background: rgba(0, 0, 0, 0.3);
+  background: rgba(0, 0, 0, 0.4);
   padding: 18px;
   border-radius: 15px;
   margin-bottom: 15px;
@@ -106,6 +129,7 @@
   transition: all 0.3s ease;
 }
 
+/* Shimmer overlay */
 .news-individual-box::after {
   content: '';
   position: absolute;
@@ -125,8 +149,8 @@
 
 .news-individual-box:hover {
   transform: translateX(10px);
-  background: rgba(0, 0, 0, 0.45);
-  box-shadow: 0 5px 15px rgba(255, 235, 59, 0.1);
+  background: rgba(0, 0, 0, 0.55);
+  box-shadow: 0 5px 15px rgba(255, 235, 59, 0.2);
 }
 
 /* ==========================================================================
@@ -149,6 +173,6 @@
 .more-toggle-sporty-btn:hover {
   background: #ffeb3b;
   color: #000;
-  box-shadow: 0 0 20px rgba(255, 235, 59, 0.5);
+  box-shadow: 0 0 20px rgba(255, 235, 59, 0.6);
   transform: scale(1.05);
 }

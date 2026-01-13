@@ -27,7 +27,7 @@ const Hero = () => {
 
   return (
     <section id="home" className="hero-stadium-fixed-layer">
-      {/* --- LAYER 1: THE VIDEO BACKGROUND --- */}
+      {/* LAYER 1: VIDEO */}
       <div className="hero-bg-video-wrapper">
         <video autoPlay muted loop playsInline className="hero-video-full">
           <source src="/Assets/Videos/Stadium.mp4" type="video/mp4" />
@@ -35,12 +35,12 @@ const Hero = () => {
         <div className="hero-video-tint-overlay"></div>
       </div>
 
-      {/* --- LAYER 2: THE OVERLAY CONTENT --- */}
+      {/* LAYER 2: CONTENT */}
       <Container fluid className="hero-foreground-content">
         <div className="glass-news-box">
           <div className="d-flex justify-content-between align-items-center mb-4 text-white">
             <div className="d-flex align-items-center">
-              <i className="bi bi-bell-fill bell-icon-sporty me-2"></i>
+              <i className="bi bi-bell-fill bell-icon me-2"></i>
               <h5 className="mb-0 fw-bold header-title">What's New</h5>
             </div>
             <button 
