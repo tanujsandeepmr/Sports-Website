@@ -350,7 +350,7 @@
     "snippet": "hero-stadium-fixed-layer"
   },
   {
-    "uid": "idx-Hero.js-1156",
+    "uid": "idx-Hero.js-1133",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -360,7 +360,7 @@
     "snippet": "hero-bg-video-wrapper"
   },
   {
-    "uid": "idx-Hero.js-1239",
+    "uid": "idx-Hero.js-1216",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -370,7 +370,7 @@
     "snippet": "hero-video-full"
   },
   {
-    "uid": "idx-Hero.js-1281",
+    "uid": "idx-Hero.js-1258",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -380,7 +380,7 @@
     "snippet": "/Assets/Videos/Stadium.mp4"
   },
   {
-    "uid": "idx-Hero.js-1315",
+    "uid": "idx-Hero.js-1292",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -390,7 +390,7 @@
     "snippet": "video/mp4"
   },
   {
-    "uid": "idx-Hero.js-1372",
+    "uid": "idx-Hero.js-1349",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -400,7 +400,7 @@
     "snippet": "hero-video-tint-overlay"
   },
   {
-    "uid": "idx-Hero.js-1507",
+    "uid": "idx-Hero.js-1464",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -410,7 +410,7 @@
     "snippet": "hero-foreground-content"
   },
   {
-    "uid": "idx-Hero.js-1558",
+    "uid": "idx-Hero.js-1515",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -420,7 +420,7 @@
     "snippet": "glass-news-box"
   },
   {
-    "uid": "idx-Hero.js-1830",
+    "uid": "idx-Hero.js-1780",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -430,7 +430,7 @@
     "snippet": "mb-0 fw-bold header-title"
   },
   {
-    "uid": "idx-Hero.js-1857",
+    "uid": "idx-Hero.js-1807",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -440,7 +440,7 @@
     "snippet": "What's New"
   },
   {
-    "uid": "idx-Hero.js-2060",
+    "uid": "idx-Hero.js-2010",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -450,7 +450,7 @@
     "snippet": "Show Less"
   },
   {
-    "uid": "idx-Hero.js-2074",
+    "uid": "idx-Hero.js-2024",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -460,7 +460,7 @@
     "snippet": "Read More"
   },
   {
-    "uid": "idx-Hero.js-2166",
+    "uid": "idx-Hero.js-2116",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -470,7 +470,7 @@
     "snippet": "news-stack-container"
   },
   {
-    "uid": "idx-Hero.js-2271",
+    "uid": "idx-Hero.js-2221",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -480,7 +480,7 @@
     "snippet": "news-individual-box"
   },
   {
-    "uid": "idx-Hero.js-2340",
+    "uid": "idx-Hero.js-2290",
     "id": "home",
     "path": "/",
     "type": "HOME SECTION",
@@ -1320,7 +1320,7 @@
     "snippet": "./ChatBot.css"
   },
   {
-    "uid": "idx-ChatBot.js-518",
+    "uid": "idx-ChatBot.js-534",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1330,7 +1330,7 @@
     "snippet": ");\r\n  \r\n  const sportyGreetings = ["
   },
   {
-    "uid": "idx-ChatBot.js-623",
+    "uid": "idx-ChatBot.js-639",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1340,7 +1340,7 @@
     "snippet": "Stadium"
   },
   {
-    "uid": "idx-ChatBot.js-634",
+    "uid": "idx-ChatBot.js-650",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1350,7 +1350,7 @@
     "snippet": "Events"
   },
   {
-    "uid": "idx-ChatBot.js-1450",
+    "uid": "idx-ChatBot.js-2293",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1360,7 +1360,7 @@
     "snippet": "hello"
   },
   {
-    "uid": "idx-ChatBot.js-1473",
+    "uid": "idx-ChatBot.js-2316",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1370,7 +1370,17 @@
     "snippet": "greetings"
   },
   {
-    "uid": "idx-ChatBot.js-1486",
+    "uid": "idx-ChatBot.js-2329",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "start",
+    "snippet": "start"
+  },
+  {
+    "uid": "idx-ChatBot.js-2338",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1380,7 +1390,7 @@
     "snippet": "namaskar"
   },
   {
-    "uid": "idx-ChatBot.js-1498",
+    "uid": "idx-ChatBot.js-2350",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1390,7 +1400,7 @@
     "snippet": "vanakam"
   },
   {
-    "uid": "idx-ChatBot.js-1509",
+    "uid": "idx-ChatBot.js-2361",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1400,7 +1410,7 @@
     "snippet": "vanakkam"
   },
   {
-    "uid": "idx-ChatBot.js-1521",
+    "uid": "idx-ChatBot.js-2373",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1410,7 +1420,7 @@
     "snippet": "namaste"
   },
   {
-    "uid": "idx-ChatBot.js-1560",
+    "uid": "idx-ChatBot.js-2412",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1420,7 +1430,7 @@
     "snippet": "Hello Champ! 👋 Type ONLY the keyword or section (e.g.,"
   },
   {
-    "uid": "idx-ChatBot.js-1625",
+    "uid": "idx-ChatBot.js-2477",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1430,7 +1440,7 @@
     "snippet": ") and I"
   },
   {
-    "uid": "idx-ChatBot.js-1700",
+    "uid": "idx-ChatBot.js-2552",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1440,7 +1450,7 @@
     "snippet": "afternoon"
   },
   {
-    "uid": "idx-ChatBot.js-1713",
+    "uid": "idx-ChatBot.js-2565",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1450,7 +1460,7 @@
     "snippet": "evening"
   },
   {
-    "uid": "idx-ChatBot.js-1724",
+    "uid": "idx-ChatBot.js-2576",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1460,7 +1470,7 @@
     "snippet": "good morning"
   },
   {
-    "uid": "idx-ChatBot.js-1740",
+    "uid": "idx-ChatBot.js-2592",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1470,7 +1480,7 @@
     "snippet": "good afternoon"
   },
   {
-    "uid": "idx-ChatBot.js-1758",
+    "uid": "idx-ChatBot.js-2610",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1480,7 +1490,7 @@
     "snippet": "good evening"
   },
   {
-    "uid": "idx-ChatBot.js-1794",
+    "uid": "idx-ChatBot.js-2646",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1490,7 +1500,7 @@
     "snippet": "Good day! ☀️ How can I assist your search today? Keywords work best!"
   },
   {
-    "uid": "idx-ChatBot.js-1900",
+    "uid": "idx-ChatBot.js-2752",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1500,7 +1510,7 @@
     "snippet": "how are you"
   },
   {
-    "uid": "idx-ChatBot.js-1915",
+    "uid": "idx-ChatBot.js-2767",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1510,7 +1520,7 @@
     "snippet": "hows it going"
   },
   {
-    "uid": "idx-ChatBot.js-1932",
+    "uid": "idx-ChatBot.js-2784",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1520,7 +1530,7 @@
     "snippet": "how are u"
   },
   {
-    "uid": "idx-ChatBot.js-1945",
+    "uid": "idx-ChatBot.js-2797",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1530,7 +1540,7 @@
     "snippet": "how u"
   },
   {
-    "uid": "idx-ChatBot.js-1954",
+    "uid": "idx-ChatBot.js-2806",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1540,7 +1550,7 @@
     "snippet": "watup"
   },
   {
-    "uid": "idx-ChatBot.js-1963",
+    "uid": "idx-ChatBot.js-2815",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1550,7 +1560,7 @@
     "snippet": "how are things"
   },
   {
-    "uid": "idx-ChatBot.js-2003",
+    "uid": "idx-ChatBot.js-2855",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1560,7 +1570,7 @@
     "snippet": "m in top form! 🏃‍♂️ Just finished my digital warm-ups. What are we lo..."
   },
   {
-    "uid": "idx-ChatBot.js-2127",
+    "uid": "idx-ChatBot.js-2979",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1570,7 +1580,7 @@
     "snippet": "thanks"
   },
   {
-    "uid": "idx-ChatBot.js-2137",
+    "uid": "idx-ChatBot.js-2989",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1580,7 +1590,7 @@
     "snippet": "thank you"
   },
   {
-    "uid": "idx-ChatBot.js-2157",
+    "uid": "idx-ChatBot.js-3009",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1590,7 +1600,7 @@
     "snippet": "awesome"
   },
   {
-    "uid": "idx-ChatBot.js-2168",
+    "uid": "idx-ChatBot.js-3020",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1600,7 +1610,7 @@
     "snippet": "great"
   },
   {
-    "uid": "idx-ChatBot.js-2196",
+    "uid": "idx-ChatBot.js-3048",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1610,7 +1620,7 @@
     "snippet": "],\r\n        response:"
   },
   {
-    "uid": "idx-ChatBot.js-2223",
+    "uid": "idx-ChatBot.js-3075",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1620,7 +1630,7 @@
     "snippet": "re welcome! 🏆 Teamwork makes the dream work. Type another keyword to ..."
   },
   {
-    "uid": "idx-ChatBot.js-2629",
+    "uid": "idx-ChatBot.js-3481",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1630,7 +1640,7 @@
     "snippet": ";\r\n      chatWindowRef.current.style.transform ="
   },
   {
-    "uid": "idx-ChatBot.js-2964",
+    "uid": "idx-ChatBot.js-3816",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1640,7 +1650,7 @@
     "snippet": ";\r\n        chatWindowRef.current.style.transform ="
   },
   {
-    "uid": "idx-ChatBot.js-4093",
+    "uid": "idx-ChatBot.js-4852",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1650,7 +1660,7 @@
     "snippet": "morning"
   },
   {
-    "uid": "idx-ChatBot.js-4167",
+    "uid": "idx-ChatBot.js-4926",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1660,7 +1670,7 @@
     "snippet": "need help finding about"
   },
   {
-    "uid": "idx-ChatBot.js-4194",
+    "uid": "idx-ChatBot.js-4953",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1670,7 +1680,7 @@
     "snippet": "help me to find"
   },
   {
-    "uid": "idx-ChatBot.js-4213",
+    "uid": "idx-ChatBot.js-4972",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1680,7 +1690,7 @@
     "snippet": "help me find"
   },
   {
-    "uid": "idx-ChatBot.js-4229",
+    "uid": "idx-ChatBot.js-4988",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1690,7 +1700,7 @@
     "snippet": "looking for"
   },
   {
-    "uid": "idx-ChatBot.js-4252",
+    "uid": "idx-ChatBot.js-5011",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1700,7 +1710,7 @@
     "snippet": "tell me about"
   },
   {
-    "uid": "idx-ChatBot.js-4269",
+    "uid": "idx-ChatBot.js-5028",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1710,7 +1720,7 @@
     "snippet": "show me"
   },
   {
-    "uid": "idx-ChatBot.js-4280",
+    "uid": "idx-ChatBot.js-5039",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1720,7 +1730,7 @@
     "snippet": "where is"
   },
   {
-    "uid": "idx-ChatBot.js-4292",
+    "uid": "idx-ChatBot.js-5051",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1730,7 +1740,7 @@
     "snippet": "i want to see"
   },
   {
-    "uid": "idx-ChatBot.js-4317",
+    "uid": "idx-ChatBot.js-5076",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1740,7 +1750,7 @@
     "snippet": "search"
   },
   {
-    "uid": "idx-ChatBot.js-4335",
+    "uid": "idx-ChatBot.js-5094",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1750,7 +1760,7 @@
     "snippet": "info about"
   },
   {
-    "uid": "idx-ChatBot.js-4349",
+    "uid": "idx-ChatBot.js-5108",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1760,7 +1770,7 @@
     "snippet": "details on"
   },
   {
-    "uid": "idx-ChatBot.js-4363",
+    "uid": "idx-ChatBot.js-5122",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1770,7 +1780,7 @@
     "snippet": "can you"
   },
   {
-    "uid": "idx-ChatBot.js-4374",
+    "uid": "idx-ChatBot.js-5133",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1780,7 +1790,7 @@
     "snippet": "please"
   },
   {
-    "uid": "idx-ChatBot.js-4384",
+    "uid": "idx-ChatBot.js-5143",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1790,7 +1800,7 @@
     "snippet": "stuff about"
   },
   {
-    "uid": "idx-ChatBot.js-4399",
+    "uid": "idx-ChatBot.js-5158",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1800,7 +1810,7 @@
     "snippet": "need help"
   },
   {
-    "uid": "idx-ChatBot.js-4420",
+    "uid": "idx-ChatBot.js-5179",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1810,7 +1820,7 @@
     "snippet": "help me"
   },
   {
-    "uid": "idx-ChatBot.js-4431",
+    "uid": "idx-ChatBot.js-5190",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1820,7 +1830,7 @@
     "snippet": "finding"
   },
   {
-    "uid": "idx-ChatBot.js-4442",
+    "uid": "idx-ChatBot.js-5201",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1830,7 +1840,7 @@
     "snippet": "about"
   },
   {
-    "uid": "idx-ChatBot.js-4451",
+    "uid": "idx-ChatBot.js-5210",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1840,7 +1850,7 @@
     "snippet": "to find"
   },
   {
-    "uid": "idx-ChatBot.js-4462",
+    "uid": "idx-ChatBot.js-5221",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1850,7 +1860,7 @@
     "snippet": "help me to find info about"
   },
   {
-    "uid": "idx-ChatBot.js-4648",
+    "uid": "idx-ChatBot.js-5407",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1860,27 +1870,77 @@
     "snippet": ");\r\n      searchTerms = searchTerms.replace(regex,"
   },
   {
-    "uid": "idx-ChatBot.js-5201",
+    "uid": "idx-ChatBot.js-6132",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "UTILITIES",
-    "content": ", \r\n            text: isfuzzy ?",
-    "snippet": ", \r\n            text: isFuzzy ?"
+    "content": "touchdown! 🏈 i",
+    "snippet": "Touchdown! 🏈 I"
   },
   {
-    "uid": "idx-ChatBot.js-5300",
+    "uid": "idx-ChatBot.js-6457",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "UTILITIES",
-    "content": "goal! ⚽ found sections for",
-    "snippet": "Goal! ⚽ Found sections for"
+    "content": "];\r\n\r\n          const fuzzyphrases = [",
+    "snippet": "];\r\n\r\n          const fuzzyPhrases = ["
   },
   {
-    "uid": "idx-ChatBot.js-5771",
+    "uid": "idx-ChatBot.js-7597",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "t find anything matching that query.",
+    "snippet": "t find anything matching that query."
+  },
+  {
+    "uid": "idx-ChatBot.js-7644",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "double fault! 🎾 no sections found for",
+    "snippet": "Double Fault! 🎾 No sections found for"
+  },
+  {
+    "uid": "idx-ChatBot.js-7810",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "t find any data for that keyword.",
+    "snippet": "t find any data for that keyword."
+  },
+  {
+    "uid": "idx-ChatBot.js-7854",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "offside! 🏁 no sections match",
+    "snippet": "Offside! 🏁 No sections match"
+  },
+  {
+    "uid": "idx-ChatBot.js-7914",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "in my playbook.",
+    "snippet": "in my playbook."
+  },
+  {
+    "uid": "idx-ChatBot.js-7975",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1890,7 +1950,7 @@
     "snippet": ", \r\n      text:"
   },
   {
-    "uid": "idx-ChatBot.js-7799",
+    "uid": "idx-ChatBot.js-10012",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1900,7 +1960,7 @@
     "snippet": ") return"
   },
   {
-    "uid": "idx-ChatBot.js-7814",
+    "uid": "idx-ChatBot.js-10027",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1910,7 +1970,7 @@
     "snippet": ";\r\n    return path.replace("
   },
   {
-    "uid": "idx-ChatBot.js-7848",
+    "uid": "idx-ChatBot.js-10061",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1920,7 +1980,7 @@
     "snippet": ").replace(/-/g,"
   },
   {
-    "uid": "idx-ChatBot.js-10980",
+    "uid": "idx-ChatBot.js-13563",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",

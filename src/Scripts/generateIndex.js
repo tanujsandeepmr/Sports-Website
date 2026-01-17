@@ -88,5 +88,5 @@ try {
 
     if (fs.existsSync(outputPath)) fs.unlinkSync(outputPath);
     fs.writeFileSync(outputPath, JSON.stringify(finalIndex, null, 2));
-    console.log(`🚀 New searchIndex.json generated! Search bar and chatbot should work with the updated features`);
+    console.log(`🚀 New searchIndex.json generated!`);
 } catch (err) { console.error('❌ ERROR:', err); }
