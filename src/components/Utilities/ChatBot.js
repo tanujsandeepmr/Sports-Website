@@ -24,28 +24,21 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // --- UPDATED TOOLTIP TIMER LOGIC ---
+  // --- POP CLOUD LOGIC (30s interval, 5s visibility) ---
   useEffect(() => {
-    // If the chat is already open, ensure tooltip is off and stop timers
     if (isOpen) {
       setShowTooltip(false);
       return;
     }
 
-    // Function to trigger the pop-up
     const triggerPopUp = () => {
       setShowTooltip(true);
-      
-      // Auto-hide the tooltip after exactly 5 seconds
       setTimeout(() => {
         setShowTooltip(false);
       }, 5000);
     };
 
-    // Initial nudge 5 seconds after page load
-    const initialNudge = setTimeout(triggerPopUp, 5000);
-
-    // Set interval to repeat every 30 seconds
+    const initialNudge = setTimeout(triggerPopUp, 5000); 
     const interval = setInterval(triggerPopUp, 30000);
 
     return () => {
@@ -54,7 +47,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     };
   }, [isOpen]);
 
-  // --- REFINED PERSONALITY LOGIC (Strict Whole-Word Matching) ---
+  // --- REFINED PERSONALITY LOGIC ---
   const getPersonalityResponse = (cleanInput) => {
     const words = cleanInput.toLowerCase().split(/\W+/);
     
@@ -74,6 +67,10 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       {
         keys: ['thanks', 'thank you', 'thx', 'awesome', 'great', 'cool', 'nice', 'ty'],
         response: "You're welcome! 🏆 Teamwork makes the dream work. Type another keyword to find more!"
+      },
+      {
+        keys: ['bye', 'goodbye', 'exit', 'see ya', 'later', 'gn', 'goodnight'],
+        response: "See you at the finish line! 🏁 I'll be here if you need to find anything else. Goodbye! 👋"
       }
     ];
 
@@ -114,13 +111,11 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const generateBotResponse = useCallback(async (query) => {
     const cleanInput = query.toLowerCase().trim();
 
-    const immediateMatches = ['how are you', 'hows it going', 'how are things', 'thanks', 'thank you', 'thx', 'ty', 'cool', 'nice', 'awesome'];
-    if (immediateMatches.includes(cleanInput)) {
-      const personalityReply = getPersonalityResponse(cleanInput);
-      if (personalityReply) return { role: 'bot', text: personalityReply };
-    }
+    // 1. Check Personality FIRST (Social triggers like Hi/Bye)
+    const personalityReply = getPersonalityResponse(cleanInput);
+    if (personalityReply) return { role: 'bot', text: personalityReply };
 
-    const greetings = ['hi', 'hello', 'hey', 'namaskar', 'vanakam', 'vanakkam', 'namaste', 'morning', 'afternoon', 'evening', 'hola'];
+    // 2. Process search if not a social trigger
     const fillers = [
       'need help finding about', 'help me to find', 'help me find', 'looking for', 
       'tell me about', 'show me', 'where is', 'i want to see', 'find', 'search', 
@@ -129,7 +124,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     ];
     
     let searchTerms = cleanInput;
-    [...fillers, ...greetings].forEach(word => {      
+    fillers.forEach(word => {      
       const regex = new RegExp(`\\b${word}\\b`, 'gi');
       searchTerms = searchTerms.replace(regex, '');
     });
@@ -174,9 +169,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       }
     }
 
-    const personalityReply = getPersonalityResponse(cleanInput);
-    if (personalityReply) return { role: 'bot', text: personalityReply };
-
+    // 3. RESTORED FAIL PHRASES
     const failPhrases = [
       `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}".`,
       `Clean Bowled! 🏏 I couldn't find anything matching that query.`,
@@ -194,7 +187,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
   const handleActionClick = (item) => {
     setIsOpen(false);
-
     const performScroll = () => {
       const element = document.getElementById(item.id);
       if (element) {
@@ -256,18 +248,17 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
   return (
     <div className="search-bot-container">
-      {/* TOOLTIP JSX - Managed by the 30s/5s logic */}
-      {showTooltip && !isOpen && (
-        <div className="bot-tooltip">
-          <span className="wave-emoji">👋</span> Need help?
-          <div className="tooltip-arrow"></div>
-        </div>
-      )}
+  {/* UPDATED: We always render the div, but toggle the 'visible' class */}
+  <div className={`bot-tooltip ${showTooltip && !isOpen ? 'visible' : ''}`}>
+    <span className="wave-emoji">👋</span> Need help finding something?
+    <div className="tooltip-arrow"></div>
+  </div>
 
-      <button className="bot-launcher" onClick={() => {
-        setIsOpen(!isOpen);
-        setShowTooltip(false); // Hide tooltip immediately when bot is opened
-      }}>
+  <button className="bot-launcher" onClick={() => {
+    setIsOpen(!isOpen);
+    setShowTooltip(false);
+  }}>
+    
         <i className={`bi ${isOpen ? 'bi-x-lg' : 'bi-robot'}`}></i>
       </button>
 
@@ -297,11 +288,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
                 {msg.actions && (
                   <div className="bot-actions-list mt-2">
                     {msg.actions.map((action, idx) => (
-                      <button 
-                        key={idx}
-                        className="btn-go w-100" 
-                        onClick={() => handleActionClick(action)}
-                      >
+                      <button key={idx} className="btn-go w-100" onClick={() => handleActionClick(action)}>
                         <div className="d-flex flex-column text-start">
                           <span className="fw-bold">{action.title}</span>
                           <span className="location-tag">

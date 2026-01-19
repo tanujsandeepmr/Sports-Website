@@ -1,6 +1,7 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { motion } from 'framer-motion';
+import PartnersCarousel from "../PartnersCarousel/PartnersCarousel";
 import '../Styles/Footer.css';
 
 const Footer = () => {
@@ -19,20 +20,21 @@ const Footer = () => {
       {/* --- PARTNER LOGOS BAR --- */}
       <div className="logo-strip py-5 bg-white">
         <Container>
-          <div className="d-flex justify-content-between align-items-center flex-wrap gap-4">
-            {/* 2. UPDATED PATHS: Pointing directly to public/Assets/Images/ */}
+          {/* <div className="d-flex justify-content-between align-items-center flex-wrap gap-4">
+     
             <img src="/Assets/Images/makeinindia.jpeg" alt="Make In India" className="partner-logo" />
             <img src="/Assets/Images/india.gov.in.png" alt="India.gov.in" className="partner-logo" />
             <img src="/Assets/Images/NIC.png" alt="NIC" className="partner-logo" />
             <img src="/Assets/Images/minisofelec.jpeg" alt="Ministry of Electronics" className="partner-logo" />
             <img src="/Assets/Images/G2O.png" alt="G20" className="partner-logo" />
-          </div>
+          </div> */}
+          <PartnersCarousel />
         </Container>
       </div>
 
       {/* --- BLUE FOOTER CONTENT --- */}
       <div className="footer-content text-white pt-5 pb-0 position-relative overflow-hidden" style={{ minHeight: '450px' }}>
-        
+
         {/* --- UNIQUE FLOATING BACKGROUND SHAPES --- */}
         <div className="footer-floating-decorations">
           {floatingShapes.map((shape, index) => (
@@ -42,7 +44,7 @@ const Footer = () => {
               animate={{
                 y: [0, -40, 0],
                 rotate: [0, 15, -15, 0],
-                opacity: [0.3, 0.5, 0.3] 
+                opacity: [0.3, 0.5, 0.3]
               }}
               transition={{
                 duration: shape.duration,
@@ -75,7 +77,7 @@ const Footer = () => {
                   <p className="mb-0">Puducherry</p>
                 </div>
               </div>
-              
+
               <div className="contact-info small opacity-90">
                 <p className="mb-3">For any query regarding this website, please contact the Web Information Manager: T. Sudhakar, Director of School Education.</p>
                 <p className="mb-1"><i className="bi bi-telephone-fill me-2"></i> Phone: 0413-2207202</p>

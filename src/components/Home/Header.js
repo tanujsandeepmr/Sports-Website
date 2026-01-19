@@ -409,7 +409,7 @@ const Header = ({ onSearch }) => {
                     <NavDropdown.Item onClick={() => handleSectionClick('rti')}>RTI</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('citizen-charter')}>Citizen Charter</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('gov-res')}>Gov Resolution</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('tender')}>Tender</NavDropdown.Item>
+                    <NavDropdown.Item as={Link} to="/tender" onClick={() => handleSectionClick('tender')}>Tender</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('scholarship')}>Scholarship</NavDropdown.Item>
                 </NavDropdown>
                 <Nav.Link onClick={() => handleSectionClick('policy')} className="slide-link">Policy</Nav.Link>

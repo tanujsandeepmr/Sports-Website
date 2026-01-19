@@ -1,12 +1,9 @@
 import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { motion } from 'framer-motion';
-// REMOVED: useAutoSearch import (No longer needed)
 import './About_Us_Page.css';
 
 const AboutPage = () => {
-  // REMOVED: useAutoSearch();
-  // The Build-Time Search Index already contains the text for these sections.
 
   const pageHeroStyle = {
     backgroundImage:
@@ -41,9 +38,7 @@ const AboutPage = () => {
         <Row className="mb-4">
           <Col md={10} lg={8}>
             
-            {/* CRITICAL: Keep the IDs exactly as they are. 
-               The SearchBot needs these IDs to scroll correctly.
-            */}
+            {}
             <section id="introduction" className="mb-5">
               <h1 className="about-heading-minimal">About Us</h1>
               <div className="about-text-minimal">

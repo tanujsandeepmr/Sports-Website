@@ -415,8 +415,7 @@
 }
 
 /* ==========================================================================
-   ADD THIS: SECTION HIGHLIGHT EFFECT
-   (Triggered after navigation and loader disappearance)
+   SECTION HIGHLIGHT EFFECT
    ========================================================================== */
 .highlight-section {
   animation: flash-highlight 2.5s ease-out;
@@ -438,7 +437,7 @@
 }
 
 /* ==========================================================================
-   UPDATE THIS: PREVENT LOADER OVERLAP
+   PREVENT LOADER OVERLAP
    ========================================================================== */
 .search-bot-container {
   position: fixed;
@@ -448,4 +447,51 @@
   z-index: 10000; 
   font-family: 'DM Sans', sans-serif;
   display: block;
+}
+
+/* ==========================================================================
+   DARK MODE OVERRIDES
+   ========================================================================== */
+[data-theme='dark'] .search-chat-box {
+    background: #121212 !important; 
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .chat-window {
+    background-color: #1a1a1a !important;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 0.5px, transparent 0.5px);  
+}
+
+[data-theme='dark'] .message-bubble.bot {
+    background: #252525 !important;
+    color: #e0e0e0 !important;
+    border-left: 3px solid #ffb300;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme='dark'] .chat-input-area {
+    background: #121212 !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .chat-input-area input {
+    background: #2a2a2a !important;
+    border: 1px solid #444 !important;
+    color: #ffffff !important;
+}
+
+[data-theme='dark'] .chat-input-area input::placeholder {
+    color: #8a8484;
+}
+
+[data-theme='dark'] .chat-input-area input:focus {
+    border-color: #ffb300 !important; /* Gold focus in dark mode */
+}
+
+[data-theme='dark'] .location-tag {
+    color: #180101 !important; /* Lighten the location text */
+}
+
+[data-theme='dark'] .btn-go {
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
 }

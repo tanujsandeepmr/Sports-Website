@@ -16,6 +16,7 @@ import SearchBot from './components/Utilities/ChatBot';
 // Pages
 import Home from './components/Home/Homepage';
 import AboutPage from './components/About_Us/About_Us_Page';
+import Tender from './components/Tender/Tender';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -37,7 +38,7 @@ function AnimatedRoutes() {
         
         <Route path="/about-us" element={<AboutPage />} /> 
         
-        
+        <Route path="/tender" element={<Tender />} /> 
         <Route path="/about" element={<Navigate to="/about-us" replace />} />
 
         <Route path="/all-events" element={<Home />} />

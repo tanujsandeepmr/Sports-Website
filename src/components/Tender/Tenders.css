@@ -1,0 +1,188 @@
+/* === Filter Section === */
+.tenders-filter-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.tenders-filter-container {
+  display: flex;
+  align-items: center;
+  background-color: #e8f0ff;
+  border-radius: 8px;
+  width: 90%;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.filter-title {
+  background-color: #1d4c93;
+  color: #fff;
+  font-weight: 600;
+  padding: 15px 25px;
+  clip-path: polygon(0 0, 100% 0, 93% 50%, 100% 100%, 0 100%);
+  white-space: nowrap;
+}
+
+.filter-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  padding: 10px 20px;
+  flex-wrap: wrap;
+}
+
+/* Center the From and To date fields */
+.filter-field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0 15px;
+}
+
+.filter-field label {
+  font-size: 13px;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.filter-field input[type="date"] {
+  padding: 7px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  outline: none;
+  background-color: #fff;
+}
+
+/* Push the button to the right side */
+.apply-filter-btn {
+  background-color: #fcb900;
+  color: #000;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-left: auto; /* pushes it to the right */
+}
+
+.apply-filter-btn:hover {
+  background-color: #ffd24d;
+}
+
+/* Table Styling */
+.tenders-table-container {
+  width: 90%;
+  margin: 30px auto;
+}
+
+.tenders-heading {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: rgb(248, 243, 243);
+}
+
+.tenders-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 0.95rem;
+}
+
+.tenders-table th {
+  background-color: #184a94;
+  color: white;
+  padding: 12px;
+  text-align: left;
+}
+
+.tenders-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.tenders-table tr:nth-child(even) {
+  background-color: #f7f7f7;
+}
+
+.view-btn {
+  background-color: #184a94;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.view-btn:hover {
+  background-color: #4a7bc5;
+}
+
+/* ===== Pagination ===== */
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.pagination-btn {
+  border: 1px;
+  background-color: white;
+  color: #333;
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.pagination-btn.active {
+  background-color: #184a94;
+  color: white;
+  border-color: #184a94;
+}
+
+.pagination-btn:hover:not(.active) {
+  background-color: #f1f1f1;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Dark Mode Overrides for Tenders */
+[data-theme='dark'] .tenders-table {
+    background-color: #1a1a1a !important;
+    color: #ffffff;
+}
+
+[data-theme='dark'] .tenders-table td {
+    border-bottom: 1px solid #333;
+    color: #e0e0e0;
+}
+
+[data-theme='dark'] .tenders-table tr:nth-child(even) {
+    background-color: #252525 !important;
+}
+
+[data-theme='dark'] .tenders-filter-container {
+    background-color: #252525 !important;
+}
+
+[data-theme='dark'] .filter-field label {
+    color: #bbb;
+}
+
+[data-theme='dark'] .filter-field input[type="date"] {
+    background-color: #333;
+    border-color: #444;
+    color: white;
+}

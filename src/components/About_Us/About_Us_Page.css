@@ -1,7 +1,6 @@
 /* --- PAGE WRAPPER --- */
 .about-page-wrapper {
   min-height: 100vh;
-  /* Image properties removed from here to prevent build errors */
   display: flex;
   align-items: center; 
   padding-top: 100px;
