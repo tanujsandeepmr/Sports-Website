@@ -5,8 +5,10 @@ html {
   margin: 0;
   padding: 0;
   min-height: 100%;
-  /* Important: Prevent browser from fighting our JS scroll */
-  scroll-behavior: auto !important; 
+  /* ✅ THE FIX: Standardize scroll behavior and add offset for sticky header */
+  scroll-behavior: smooth !important; 
+  /* Adjust 120px to match your Header height + extra breathing room */
+  scroll-padding-top: 110px; 
 }
 
 body {
@@ -15,16 +17,20 @@ body {
   min-height: 100vh;
   overflow-x: hidden; 
   font-family: 'DM Sans', sans-serif !important;
-  /* Start with white, but transition quickly */
   background-color: #ffffff; 
   color: var(--text-main);
-  /* Faster transition to eliminate 'grey lag' */
   transition: background-color 0.2s ease, color 0.2s ease;
   background-attachment: fixed;
 }
 
-section[id], div[id], article[id] {
-  scroll-margin-top: 100px; 
+/* ✅ Universal targeting for section jumps and Skip Link */
+main:focus, section:focus {
+  outline: none; /* Removes the blue box when using the skip link */
+}
+
+section[id], div[id], article[id], main {
+  /* This ensures standard anchor links also respect the offset */
+  scroll-margin-top: 120px; 
 }
 
 #root {
@@ -66,12 +72,10 @@ section[id], div[id], article[id] {
   min-height: 100vh;
   display: flex;
   flex-direction: column;   
-  /* The Cloak: Hides the "dragging" effect during section jumps */
   transition: opacity 0.2s ease-in-out;
   opacity: 1;
 }
 
-/* Added via Header.js during jumpToSection */
 .App.is-jumping {
   opacity: 0; 
 }
@@ -140,7 +144,7 @@ main.content-wrapper {
   }
 }
 /* ==========================================================================
-   6. SEARCH RECOMMENDATION STYLING (TWO-LINE LOOK)
+   6. SEARCH RECOMMENDATION STYLING
    ========================================================================== */
 .rec-text-wrapper {
   display: flex;
@@ -151,7 +155,7 @@ main.content-wrapper {
 .rec-label {
   font-weight: 600;
   font-size: 14px;
-  color: inherit; /* Matches theme color */
+  color: inherit;
 }
 
 .rec-type-tag {
@@ -161,12 +165,10 @@ main.content-wrapper {
   text-transform: uppercase;
 }
 
-/* Page Tag Color (Blue) */
 .rec-type-tag.page {
   color: #0d6efd;
 }
 
-/* Section Tag Color (Gold) */
 .rec-type-tag.section {
   color: #ffb300;
 }
@@ -183,7 +185,6 @@ main.content-wrapper {
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
 }
 
-/* HIGHLIGHT EFFECT FOR SEARCH ARRIVAL */
 .highlight-section {
   animation: section-pulse 2.5s ease-out;
   border-radius: 10px;

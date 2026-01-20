@@ -40,7 +40,7 @@
     "snippet": "framer-motion"
   },
   {
-    "uid": "idx-About_Us_Page.js-185",
+    "uid": "idx-About_Us_Page.js-132",
     "id": "introduction",
     "path": "/about-us",
     "type": "PAGE CONTENT",
@@ -50,7 +50,7 @@
     "snippet": "./About_Us_Page.css"
   },
   {
-    "uid": "idx-About_Us_Page.js-609",
+    "uid": "idx-About_Us_Page.js-444",
     "id": "introduction",
     "path": "/about-us",
     "type": "PAGE CONTENT",
@@ -60,7 +60,7 @@
     "snippet": ",\r\n    minHeight:"
   },
   {
-    "uid": "idx-About_Us_Page.js-1033",
+    "uid": "idx-About_Us_Page.js-868",
     "id": "introduction",
     "path": "/about-us",
     "type": "PAGE CONTENT",
@@ -70,7 +70,7 @@
     "snippet": "animate="
   },
   {
-    "uid": "idx-About_Us_Page.js-1058",
+    "uid": "idx-About_Us_Page.js-893",
     "id": "introduction",
     "path": "/about-us",
     "type": "PAGE CONTENT",
@@ -80,7 +80,7 @@
     "snippet": "exit="
   },
   {
-    "uid": "idx-About_Us_Page.js-1602",
+    "uid": "idx-About_Us_Page.js-1307",
     "id": "introduction",
     "path": "/about-us",
     "type": "PAGE CONTENT",
@@ -90,7 +90,7 @@
     "snippet": ">\r\n                  The Directorate of Sports and Youth Affairs, Pudu..."
   },
   {
-    "uid": "idx-About_Us_Page.js-1969",
+    "uid": "idx-About_Us_Page.js-1674",
     "id": "introduction",
     "path": "/about-us",
     "type": "PAGE CONTENT",
@@ -1250,7 +1250,7 @@
     "snippet": ", alt:"
   },
   {
-    "uid": "idx-Tender.jsx-32",
+    "uid": "idx-Tender.jsx-52",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1260,37 +1260,17 @@
     "snippet": "react"
   },
   {
-    "uid": "idx-Tender.jsx-63",
+    "uid": "idx-Tender.jsx-84",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "TENDER",
-    "content": "../homepages/header",
-    "snippet": "../HomePages/Header"
+    "content": "framer-motion",
+    "snippet": "framer-motion"
   },
   {
-    "uid": "idx-Tender.jsx-118",
-    "id": "top",
-    "path": "/tender",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "TENDER",
-    "content": "../partnerscarousel/partnerscarousel",
-    "snippet": "../PartnersCarousel/PartnersCarousel"
-  },
-  {
-    "uid": "idx-Tender.jsx-180",
-    "id": "top",
-    "path": "/tender",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "TENDER",
-    "content": "../homepages/footer",
-    "snippet": "../HomePages/Footer"
-  },
-  {
-    "uid": "idx-Tender.jsx-210",
+    "uid": "idx-Tender.jsx-127",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1300,17 +1280,97 @@
     "snippet": "./Tenders.css"
   },
   {
-    "uid": "idx-Tender.jsx-298",
+    "uid": "idx-Tender.jsx-243",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "TENDER",
-    "content": ");\n    const [todate, settodate] = usestate(",
-    "snippet": ");\n    const [toDate, setToDate] = useState("
+    "content": "architect cum interior designer appointment",
+    "snippet": "Architect cum Interior Designer Appointment"
   },
   {
-    "uid": "idx-Tender.jsx-689",
+    "uid": "idx-Tender.jsx-315",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "appointment of architect cum interior designer for establishment of ministry office at jawaharlal nehru stadium, new delhi sports authority of india.",
+    "snippet": "Appointment of Architect cum Interior Designer for Establishment of Mi..."
+  },
+  {
+    "uid": "idx-Tender.jsx-491",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "2025-11-06",
+    "snippet": "2025-11-06"
+  },
+  {
+    "uid": "idx-Tender.jsx-526",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "2025-11-04",
+    "snippet": "2025-11-04"
+  },
+  {
+    "uid": "idx-Tender.jsx-558",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "assets/tenderspdffile/tender1.pdf",
+    "snippet": "Assets/Tenderspdffile/tender1.pdf"
+  },
+  {
+    "uid": "idx-Tender.jsx-654",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "procurement of acl recovery device",
+    "snippet": "Procurement Of ACL Recovery Device"
+  },
+  {
+    "uid": "idx-Tender.jsx-717",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "procurement of action (acl recovery assessment device) through proprietary article certificate (pac) sports authority of india.",
+    "snippet": "Procurement Of Action (ACL Recovery Assessment Device) through Proprie..."
+  },
+  {
+    "uid": "idx-Tender.jsx-871",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "2025-11-08",
+    "snippet": "2025-11-08"
+  },
+  {
+    "uid": "idx-Tender.jsx-906",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "2025-11-07",
+    "snippet": "2025-11-07"
+  },
+  {
+    "uid": "idx-Tender.jsx-1036",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1320,7 +1380,7 @@
     "snippet": ",\n            description:"
   },
   {
-    "uid": "idx-Tender.jsx-883",
+    "uid": "idx-Tender.jsx-1171",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1330,7 +1390,7 @@
     "snippet": ",\n            startDate:"
   },
   {
-    "uid": "idx-Tender.jsx-920",
+    "uid": "idx-Tender.jsx-1208",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1340,7 +1400,7 @@
     "snippet": ",\n            endDate:"
   },
   {
-    "uid": "idx-Tender.jsx-955",
+    "uid": "idx-Tender.jsx-1243",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1350,7 +1410,37 @@
     "snippet": ",\n            file:"
   },
   {
-    "uid": "idx-Tender.jsx-6420",
+    "uid": "idx-Tender.jsx-4145",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": ");\n    const [todate, settodate] = usestate(",
+    "snippet": ");\n    const [toDate, setToDate] = useState("
+  },
+  {
+    "uid": "idx-Tender.jsx-5927",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "initial=",
+    "snippet": "initial="
+  },
+  {
+    "uid": "idx-Tender.jsx-5956",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "animate=",
+    "snippet": "animate="
+  },
+  {
+    "uid": "idx-Tender.jsx-6775",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1360,7 +1450,7 @@
     "snippet": ">\n                            <label>To</label>\n                      ..."
   },
   {
-    "uid": "idx-Tender.jsx-8165",
+    "uid": "idx-Tender.jsx-8742",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1370,7 +1460,7 @@
     "snippet": ",\n                                            month:"
   },
   {
-    "uid": "idx-Tender.jsx-10359",
+    "uid": "idx-Tender.jsx-10949",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1378,6 +1468,16 @@
     "title": "TENDER",
     "content": "active",
     "snippet": "active"
+  },
+  {
+    "uid": "idx-Tender.jsx-11438",
+    "id": "top",
+    "path": "/tender",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "TENDER",
+    "content": "next &raquo;",
+    "snippet": "Next &raquo;"
   },
   {
     "uid": "idx-BackToTop.js-18",

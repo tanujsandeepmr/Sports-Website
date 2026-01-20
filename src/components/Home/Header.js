@@ -24,6 +24,47 @@ const Header = ({ onSearch }) => {
   };
   const handleShow = () => setShowSlider(true);
 
+  // ✅ SMART SKIP LOGIC: With Increased Offset for extra breathing room
+  const handleSkipToMain = (e) => {
+    e.preventDefault();
+
+    // 1. Target key containers used across your app
+    const sections = document.querySelectorAll('section, main, .ncc-page, .about-page-wrapper');
+    
+    // 2. INCREASED OFFSET: 150px provides about 2 extra lines of space below header
+    const headerOffset = -5; 
+    const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+    let targetElement = null;
+
+    // 3. Find the next section that is currently below the viewport
+    for (let section of sections) {
+      const sectionTop = section.offsetTop;
+      // Look for a section at least 50px below current scroll line
+      if (sectionTop > currentScroll + headerOffset + 50) {
+        targetElement = section;
+        break; 
+      }
+    }
+
+    if (targetElement) {
+      window.scrollTo({
+        top: targetElement.offsetTop - headerOffset,
+        behavior: 'smooth'
+      });
+      
+      targetElement.setAttribute('tabindex', '-1');
+      targetElement.focus({ preventScroll: true });
+    } else {
+      // Fallback: If at bottom, return to the first main content area
+      const firstMain = document.querySelector('main');
+      window.scrollTo({
+        top: firstMain ? firstMain.offsetTop - headerOffset : 0,
+        behavior: 'smooth'
+      });
+    }
+  };
+
   const handleInputChange = async (e) => {
     const value = e.target.value;
     setSearchQuery(value);
@@ -193,11 +234,12 @@ const Header = ({ onSearch }) => {
 
           <div className="d-none d-md-flex align-items-center gap-3">
             <button 
-             className="top-bar-btn border-0 bg-transparent text-white small fw-bold"
-             onClick={() => jumpToSection({ path: '/', id: 'about' })} // Match the ID used in your Home page
-               >
-               Skip to Main Content
+              className="top-bar-btn border-0 bg-transparent text-white small fw-bold"
+              onClick={handleSkipToMain}
+            >
+              Skip to Main Content
             </button>
+
             <div className="d-flex align-items-center gap-2 border-start ps-3">
               <button onClick={speakPage} className="top-bar-btn d-flex align-items-center gap-1 border-0 bg-transparent text-white">
                 <i className="bi bi-volume-up-fill fs-5"></i> 
@@ -245,7 +287,6 @@ const Header = ({ onSearch }) => {
           </Navbar.Brand>
 
           <div className="d-flex align-items-center gap-2">
-            {/* PC NAVIGATION: Hidden on Mobile, visible on lg screens */}
             <div className="d-none d-lg-flex align-items-center gap-0 fw-bold">
               <Nav.Link as={Link} to="/" className="nav-link px-2">Home</Nav.Link>
               
@@ -294,7 +335,6 @@ const Header = ({ onSearch }) => {
               </Nav.Link>
             </div>
 
-            {/* SEARCH COMPONENT */}
             <form onSubmit={executeSearch} className={`search-wrapper ${isSearchOpen ? 'open' : ''}`}>
               <AnimatePresence>
                 {isSearchOpen && (
@@ -368,15 +408,12 @@ const Header = ({ onSearch }) => {
             </div>
           </div>
 
-          {/* SLIDING MENU (OFFCANVAS) */}
           <Offcanvas show={showSlider} onHide={handleClose} placement="end" className="custom-sliding-menu">
             <Offcanvas.Header closeButton className="border-bottom">
               <Offcanvas.Title className="fw-bold text-primary">Directorate of Sports</Offcanvas.Title>
             </Offcanvas.Header>
             <Offcanvas.Body>
               <Nav className="flex-column gap-2 fw-bold slide-menu-nav">
-                
-                {/* 1. MOBILE ONLY NAVIGATION GROUP */}
                 <div className="d-lg-none">
                   <h6 className="slide-menu-section-title px-3 mt-3">Navigation</h6>
                   <Nav.Link as={Link} to="/" onClick={handleClose} className="slide-link">Home</Nav.Link>
@@ -403,7 +440,6 @@ const Header = ({ onSearch }) => {
                   <div className="border-bottom my-3 mx-3 opacity-25"></div>
                 </div>
 
-                {/* 2. SHARED INFORMATION HUB (PC & MOBILE) */}
                 <h6 className="slide-menu-section-title px-3 mt-3">Information Hub</h6>
                 <NavDropdown title="Information" id="slide-info" className="slide-link-dropdown" show={activeSlideKey === 'info'} onClick={() => toggleSlideKey('info')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('rti')}>RTI</NavDropdown.Item>
