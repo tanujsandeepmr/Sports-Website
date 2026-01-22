@@ -1270,7 +1270,7 @@
     "snippet": "framer-motion"
   },
   {
-    "uid": "idx-Tender.jsx-127",
+    "uid": "idx-Tender.jsx-109",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1280,7 +1280,7 @@
     "snippet": "./Tenders.css"
   },
   {
-    "uid": "idx-Tender.jsx-243",
+    "uid": "idx-Tender.jsx-225",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1290,7 +1290,7 @@
     "snippet": "Architect cum Interior Designer Appointment"
   },
   {
-    "uid": "idx-Tender.jsx-315",
+    "uid": "idx-Tender.jsx-297",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1300,7 +1300,7 @@
     "snippet": "Appointment of Architect cum Interior Designer for Establishment of Mi..."
   },
   {
-    "uid": "idx-Tender.jsx-491",
+    "uid": "idx-Tender.jsx-473",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1310,7 +1310,7 @@
     "snippet": "2025-11-06"
   },
   {
-    "uid": "idx-Tender.jsx-526",
+    "uid": "idx-Tender.jsx-508",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1320,7 +1320,7 @@
     "snippet": "2025-11-04"
   },
   {
-    "uid": "idx-Tender.jsx-558",
+    "uid": "idx-Tender.jsx-540",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1330,7 +1330,7 @@
     "snippet": "Assets/Tenderspdffile/tender1.pdf"
   },
   {
-    "uid": "idx-Tender.jsx-654",
+    "uid": "idx-Tender.jsx-636",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1340,7 +1340,7 @@
     "snippet": "Procurement Of ACL Recovery Device"
   },
   {
-    "uid": "idx-Tender.jsx-717",
+    "uid": "idx-Tender.jsx-699",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1350,7 +1350,7 @@
     "snippet": "Procurement Of Action (ACL Recovery Assessment Device) through Proprie..."
   },
   {
-    "uid": "idx-Tender.jsx-871",
+    "uid": "idx-Tender.jsx-853",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1360,7 +1360,7 @@
     "snippet": "2025-11-08"
   },
   {
-    "uid": "idx-Tender.jsx-906",
+    "uid": "idx-Tender.jsx-888",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1370,7 +1370,7 @@
     "snippet": "2025-11-07"
   },
   {
-    "uid": "idx-Tender.jsx-1036",
+    "uid": "idx-Tender.jsx-1018",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1380,7 +1380,7 @@
     "snippet": ",\n            description:"
   },
   {
-    "uid": "idx-Tender.jsx-1171",
+    "uid": "idx-Tender.jsx-1153",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1390,7 +1390,7 @@
     "snippet": ",\n            startDate:"
   },
   {
-    "uid": "idx-Tender.jsx-1208",
+    "uid": "idx-Tender.jsx-1190",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1400,7 +1400,7 @@
     "snippet": ",\n            endDate:"
   },
   {
-    "uid": "idx-Tender.jsx-1243",
+    "uid": "idx-Tender.jsx-1225",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1410,7 +1410,7 @@
     "snippet": ",\n            file:"
   },
   {
-    "uid": "idx-Tender.jsx-4145",
+    "uid": "idx-Tender.jsx-4127",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1420,7 +1420,7 @@
     "snippet": ");\n    const [toDate, setToDate] = useState("
   },
   {
-    "uid": "idx-Tender.jsx-5927",
+    "uid": "idx-Tender.jsx-5909",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1430,7 +1430,7 @@
     "snippet": "initial="
   },
   {
-    "uid": "idx-Tender.jsx-5956",
+    "uid": "idx-Tender.jsx-5938",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1440,7 +1440,7 @@
     "snippet": "animate="
   },
   {
-    "uid": "idx-Tender.jsx-6775",
+    "uid": "idx-Tender.jsx-6757",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1450,7 +1450,7 @@
     "snippet": ">\n                            <label>To</label>\n                      ..."
   },
   {
-    "uid": "idx-Tender.jsx-8742",
+    "uid": "idx-Tender.jsx-8724",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1460,7 +1460,7 @@
     "snippet": ",\n                                            month:"
   },
   {
-    "uid": "idx-Tender.jsx-10949",
+    "uid": "idx-Tender.jsx-10931",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -1470,7 +1470,7 @@
     "snippet": "active"
   },
   {
-    "uid": "idx-Tender.jsx-11438",
+    "uid": "idx-Tender.jsx-11420",
     "id": "top",
     "path": "/tender",
     "type": "PAGE CONTENT",
@@ -2220,7 +2220,17 @@
     "snippet": "help me to find info about"
   },
   {
-    "uid": "idx-ChatBot.js-5087",
+    "uid": "idx-ChatBot.js-4950",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "give details about",
+    "snippet": "give details about"
+  },
+  {
+    "uid": "idx-ChatBot.js-5109",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2230,7 +2240,7 @@
     "snippet": ");\r\n      searchTerms = searchTerms.replace(regex,"
   },
   {
-    "uid": "idx-ChatBot.js-5812",
+    "uid": "idx-ChatBot.js-5834",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2240,7 +2250,7 @@
     "snippet": "Touchdown! 🏈 I"
   },
   {
-    "uid": "idx-ChatBot.js-6137",
+    "uid": "idx-ChatBot.js-6159",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2250,7 +2260,7 @@
     "snippet": "];\r\n\r\n          const fuzzyPhrases = ["
   },
   {
-    "uid": "idx-ChatBot.js-7167",
+    "uid": "idx-ChatBot.js-7180",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2260,7 +2270,7 @@
     "snippet": "t find anything matching that query."
   },
   {
-    "uid": "idx-ChatBot.js-7214",
+    "uid": "idx-ChatBot.js-7227",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2270,7 +2280,7 @@
     "snippet": "Double Fault! 🎾 No sections found for"
   },
   {
-    "uid": "idx-ChatBot.js-7380",
+    "uid": "idx-ChatBot.js-7393",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2280,7 +2290,7 @@
     "snippet": "t find any data for that keyword."
   },
   {
-    "uid": "idx-ChatBot.js-7424",
+    "uid": "idx-ChatBot.js-7437",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2290,7 +2300,7 @@
     "snippet": "Offside! 🏁 No sections match"
   },
   {
-    "uid": "idx-ChatBot.js-7484",
+    "uid": "idx-ChatBot.js-7497",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2300,7 +2310,7 @@
     "snippet": "in my playbook."
   },
   {
-    "uid": "idx-ChatBot.js-7545",
+    "uid": "idx-ChatBot.js-7558",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2310,7 +2320,7 @@
     "snippet": ", \r\n      text:"
   },
   {
-    "uid": "idx-ChatBot.js-9580",
+    "uid": "idx-ChatBot.js-9593",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2320,7 +2330,7 @@
     "snippet": ") return"
   },
   {
-    "uid": "idx-ChatBot.js-9595",
+    "uid": "idx-ChatBot.js-9608",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2330,7 +2340,7 @@
     "snippet": ";\r\n    return path.replace("
   },
   {
-    "uid": "idx-ChatBot.js-9629",
+    "uid": "idx-ChatBot.js-9642",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2340,7 +2350,7 @@
     "snippet": ").replace(/-/g,"
   },
   {
-    "uid": "idx-ChatBot.js-9891",
+    "uid": "idx-ChatBot.js-9827",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2350,7 +2360,7 @@
     "snippet": "visible"
   },
   {
-    "uid": "idx-ChatBot.js-12986",
+    "uid": "idx-ChatBot.js-12922",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",

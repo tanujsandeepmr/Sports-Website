@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useMemo } from "react";
-import { motion } from "framer-motion"; // ✅ Import motion
+import { motion } from "framer-motion"; 
 import "./Tenders.css";
 
     // ✅ Sample tender data

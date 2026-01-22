@@ -120,7 +120,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       'need help finding about', 'help me to find', 'help me find', 'looking for', 
       'tell me about', 'show me', 'where is', 'i want to see', 'find', 'search', 
       'info about', 'details on', 'can you', 'please', 'stuff about', 'need help', 
-      'help me', 'finding', 'about', 'to find', 'help me to find info about'
+      'help me', 'finding', 'about', 'to find', 'help me to find info about', 'give details about'
     ];
     
     let searchTerms = cleanInput;
@@ -169,7 +169,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
       }
     }
 
-    // 3. RESTORED FAIL PHRASES
+    // 3. FAIL PHRASES
     const failPhrases = [
       `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}".`,
       `Clean Bowled! 🏏 I couldn't find anything matching that query.`,
@@ -248,7 +248,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
   return (
     <div className="search-bot-container">
-  {/* UPDATED: We always render the div, but toggle the 'visible' class */}
   <div className={`bot-tooltip ${showTooltip && !isOpen ? 'visible' : ''}`}>
     <span className="wave-emoji">👋</span> Need help finding something?
     <div className="tooltip-arrow"></div>
