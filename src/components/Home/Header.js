@@ -237,7 +237,7 @@ const Header = ({ onSearch }) => {
               className="top-bar-btn border-0 bg-transparent text-white small fw-bold"
               onClick={handleSkipToMain}
             >
-              Skip to Main Content
+              Skip to Main Con tent
             </button>
 
             <div className="d-flex align-items-center gap-2 border-start ps-3">

@@ -1,11 +1,52 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { motion } from 'framer-motion';
 import PartnersCarousel from "../PartnersCarousel/PartnersCarousel";
 import '../Styles/Footer.css';
 
 const Footer = () => {
-  // Define the floating background shapes
+  // ✅ 1. Initialize from localStorage. Default to 0 if nothing is found.
+  const [visitorCount, setVisitorCount] = useState(() => {
+    const cached = localStorage.getItem('cached_visitor_count');
+    return cached ? parseInt(cached) : 0; 
+  });
+
+  useEffect(() => {
+    const fetchGlobalCount = async () => {
+      const hasCounted = sessionStorage.getItem('global_session_counted');
+
+      try {
+        const proxy = "https://api.allorigins.win/get?url=";
+        const targetUrl = !hasCounted 
+          ? `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count/up`
+          : `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count`;
+
+        const response = await fetch(`${proxy}${encodeURIComponent(targetUrl)}`);
+        const data = await response.json();
+        
+        // Parse the nested contents from the proxy
+        const result = JSON.parse(data.contents);
+
+        if (result && typeof result.count === 'number') {
+          // ✅ 2. Update state with the fresh count from the server
+          const newCount = result.count;
+          
+          setVisitorCount(newCount);
+          // ✅ 3. Save this value so it shows up immediately on reload
+          localStorage.setItem('cached_visitor_count', newCount.toString());
+
+          if (!hasCounted) {
+            sessionStorage.setItem('global_session_counted', 'true');
+          }
+        }
+      } catch (error) {
+        console.error("Counter Error:", error);
+      }
+    };
+
+    fetchGlobalCount();
+  }, []);
+
   const floatingShapes = [
     { icon: 'bi-trophy', size: '180px', top: '5%', left: '2%', duration: 20 },
     { icon: 'bi-award', size: '140px', top: '35%', left: '82%', duration: 25 },
@@ -17,60 +58,29 @@ const Footer = () => {
 
   return (
     <footer className="main-footer">
-      {/* --- PARTNER LOGOS BAR --- */}
       <div className="logo-strip py-5 bg-white">
         <Container>
-          {/* <div className="d-flex justify-content-between align-items-center flex-wrap gap-4">
-     
-            <img src="/Assets/Images/makeinindia.jpeg" alt="Make In India" className="partner-logo" />
-            <img src="/Assets/Images/india.gov.in.png" alt="India.gov.in" className="partner-logo" />
-            <img src="/Assets/Images/NIC.png" alt="NIC" className="partner-logo" />
-            <img src="/Assets/Images/minisofelec.jpeg" alt="Ministry of Electronics" className="partner-logo" />
-            <img src="/Assets/Images/G2O.png" alt="G20" className="partner-logo" />
-          </div> */}
           <PartnersCarousel />
         </Container>
       </div>
 
-      {/* --- BLUE FOOTER CONTENT --- */}
       <div className="footer-content text-white pt-5 pb-0 position-relative overflow-hidden" style={{ minHeight: '450px' }}>
-
-        {/* --- UNIQUE FLOATING BACKGROUND SHAPES --- */}
         <div className="footer-floating-decorations">
           {floatingShapes.map((shape, index) => (
             <motion.i
               key={index}
               className={`bi ${shape.icon} floating-element`}
-              animate={{
-                y: [0, -40, 0],
-                rotate: [0, 15, -15, 0],
-                opacity: [0.3, 0.5, 0.3]
-              }}
-              transition={{
-                duration: shape.duration,
-                repeat: Infinity,
-                ease: "easeInOut"
-              }}
-              style={{
-                position: 'absolute',
-                fontSize: shape.size,
-                top: shape.top,
-                left: shape.left,
-                display: 'inline-block',
-                lineHeight: 1,
-                zIndex: 1,
-                filter: 'blur(1px)'
-              }}
+              animate={{ y: [0, -40, 0], rotate: [0, 15, -15, 0], opacity: [0.3, 0.5, 0.3] }}
+              transition={{ duration: shape.duration, repeat: Infinity, ease: "easeInOut" }}
+              style={{ position: 'absolute', fontSize: shape.size, top: shape.top, left: shape.left, zIndex: 1, filter: 'blur(1px)' }}
             />
           ))}
         </div>
 
         <Container fluid className="px-lg-5 position-relative" style={{ zIndex: 5 }}>
           <Row className="g-5">
-            {/* Left Section: Contact Info */}
             <Col lg={5}>
               <div className="d-flex align-items-center mb-4">
-                {/* 3. UPDATED LOGO PATH */}
                 <img src="/Assets/Images/PY-Logo.png" alt="Govt Logo" className="footer-govt-logo me-3" />
                 <div>
                   <h5 className="mb-0 fw-bold">Directorate of Sports and Youth Affairs</h5>
@@ -84,12 +94,16 @@ const Footer = () => {
                 <p className="mb-4"><i className="bi bi-envelope-fill me-2"></i> Email: dse-edn@py.gov.in</p>
               </div>
 
-              <div className="visitor-badge py-2 px-4 rounded-pill d-inline-block shadow-sm">
-                Visitors: 2859
+              {/* VISITOR BADGE */}
+              <div className="visitor-badge py-2 px-4 rounded-pill d-inline-flex align-items-center shadow-sm" 
+                   style={{ background: '#ffb300', color: '#1a237e', border: '1px solid #ffa000' }}>
+                <span className="live-pulse-dot me-2"></span>
+                <i className="bi bi-people-fill me-2"></i>
+                <span className="fw-bold">Visitors: {visitorCount.toLocaleString()}</span>
               </div>
             </Col>
 
-            {/* Middle Section: Links Column 1 */}
+            {/* Links Columns */}
             <Col lg={3} md={6}>
               <ul className="footer-links list-unstyled ps-lg-5">
                 <li className="mb-3"><a href="#sitemap">SiteMap</a></li>
@@ -100,7 +114,6 @@ const Footer = () => {
               </ul>
             </Col>
 
-            {/* Right Section: Links Column 2 */}
             <Col lg={4} md={6}>
               <ul className="footer-links list-unstyled">
                 <li className="mb-3"><a href="#program">School Immunization Programme</a></li>
@@ -112,11 +125,7 @@ const Footer = () => {
           </Row>
 
           <hr className="mt-5 mb-4 opacity-25" />
-
-          {/* Copyright Section */}
-          <div className="text-center small opacity-75 pb-4 mb-0">
-            © Designed by SV (Prototype)
-          </div>
+          <div className="text-center small opacity-75 pb-4 mb-0">© Designed by SV (Prototype)</div>
         </Container>
       </div>
     </footer>

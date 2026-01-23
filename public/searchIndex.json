@@ -1616,8 +1616,8 @@
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "UTILITIES",
-    "content": "strokejoin=",
-    "snippet": "strokeJoin="
+    "content": "strokelinejoin=",
+    "snippet": "strokeLinejoin="
   },
   {
     "uid": "idx-ChatBot.js-115",

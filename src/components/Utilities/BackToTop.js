@@ -59,7 +59,7 @@ const BackToTop = () => {
           stroke="white"
           strokeWidth="6"
           strokeLinecap="round"
-          strokeJoin="round"
+          strokeLinejoin="round"
         />
       </svg>
     </motion.div>
