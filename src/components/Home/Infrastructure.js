@@ -33,9 +33,7 @@ const Infrastructure = () => {
 
   return (
     <section className="infra-section overflow-hidden" id="infrastructure" ref={sectionRef}>
-      {/* HIDDEN KEYWORDS FOR BOT: 
-          This ensures the automated scanner picks up stadium names 
-          stored in your array even when the Modal is closed.
+      {/* HIDDEN KEYWORDS FOR BOT
       */}
       <div style={{ display: 'none' }}>
         {allInfrastructures.map(infra => infra.title).join(", ")}

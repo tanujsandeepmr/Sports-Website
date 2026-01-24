@@ -40,13 +40,11 @@
   margin-top: 0 !important; 
   padding: 60px 0 40px 0;
   position: relative;
-  /* Lower z-index here allows us to control children better */
   z-index: 1; 
   color: white;
   overflow: hidden; 
 }
 
-/* Create the gradient as a pseudo-element so it stays behind the icons */
 .footer-content::before {
   content: "";
   position: absolute;
@@ -85,7 +83,7 @@
 .footer-content .container,
 .footer-content .container-fluid {
   position: relative;
-  z-index: 5; /* Clearly higher than decorations */
+  z-index: 5;
 }
 
 .footer-govt-logo {

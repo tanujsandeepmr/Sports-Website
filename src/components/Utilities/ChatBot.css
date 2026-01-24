@@ -29,14 +29,13 @@
   pointer-events: none;
   z-index: 10001;
   
-  /* --- Added for 5s disappear logic --- */
+  /* --- 5s disappear logic --- */
   opacity: 0;
   visibility: hidden;
   transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
   transform: scale(0.8) translateX(20px);
 }
 
-/* This class is toggled by your React Timer */
 .bot-tooltip.visible {
   opacity: 1;
   visibility: visible;
@@ -322,7 +321,7 @@
 }
 
 /* ==========================================================================
-   9. TYPING ANIMATION (Fixed dots visibility)
+   9. TYPING ANIMATION 
    ========================================================================== */
 .message-bubble.typing {
   display: flex;
@@ -485,11 +484,11 @@
 }
 
 [data-theme='dark'] .chat-input-area input:focus {
-    border-color: #ffb300 !important; /* Gold focus in dark mode */
+    border-color: #ffb300 !important; 
 }
 
 [data-theme='dark'] .location-tag {
-    color: #180101 !important; /* Lighten the location text */
+    color: #180101 !important; 
 }
 
 [data-theme='dark'] .btn-go {

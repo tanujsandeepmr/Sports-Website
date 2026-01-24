@@ -36,11 +36,9 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  /* Default position for all images */
   object-position: center top; 
 }
 
-/* Target CM Photo for manual vertical adjustment */
 .cm-photo {
   object-position: center 10%; 
 }
@@ -65,14 +63,8 @@
 
 
 .row > div:nth-child(4) .ministry-img {
-  /* MANUAL EDIT HERE: 
-     First value is Horizontal (center), 
-     Second value is Vertical (currently 20%).
-     0% = Top, 50% = Center, 100% = Bottom.
-  */
-  object-position: center 10% !important; 
+object-position: center 10% !important; 
   
-  /* Zoom in slightly if moving the image up leaves a gap */
   transform: scale(1.0); 
 }
 

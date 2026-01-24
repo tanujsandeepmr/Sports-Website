@@ -67,7 +67,7 @@
   position: relative;
   padding: 30px;
   border-radius: 25px;
-  height: 280px; /* Matching the height you liked */
+  height: 280px; 
   color: white;
   overflow: hidden;
   transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);

@@ -53,7 +53,6 @@ const Services = () => {
       className="services-section overflow-hidden py-5" 
       ref={sectionRef}
       style={{
-        /* 2. UPDATED BACKGROUND PATH: Using absolute path from public folder */
         backgroundImage: `linear-gradient(var(--services-overlay, rgba(255,255,255,0.8)), var(--services-overlay, rgba(255,255,255,0.8))), url('/Assets/Images/Servicesbg.jpg')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center', 
@@ -78,7 +77,6 @@ const Services = () => {
         <Row className="g-5 align-items-center">
           <Col lg={6} className={`reveal-left ${isVisible ? 'active' : ''}`}>
             <div className="services-image-container">
-              {/* 3. UPDATED IMAGE PATH: Using absolute path */}
               <img src="/Assets/Images/Services.jpg" alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
             </div>
           </Col>

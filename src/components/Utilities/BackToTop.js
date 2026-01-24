@@ -3,8 +3,6 @@ import { motion, useScroll, useSpring, useTransform } from 'framer-motion';
 
 const BackToTop = () => {
   const { scrollYProgress } = useScroll();
-  
-  // Smooth out the progress value for the circle stroke
   const scrollValue = useSpring(scrollYProgress, {
     stiffness: 100,
     damping: 30
@@ -22,7 +20,6 @@ const BackToTop = () => {
     <motion.div
       style={{ 
         position: 'fixed', 
-        /* CHANGED: Increased from 30px to 100px to sit above the SearchBot */
         bottom: '10px', 
         right: '30px', 
         zIndex: 1000,
@@ -40,12 +37,12 @@ const BackToTop = () => {
           cx="50" cy="50" r="40"
           stroke="rgba(255, 255, 255, 0.2)"
           strokeWidth="8"
-          fill="rgba(26, 35, 126, 0.8)" /* PDY Blue with transparency */
+          fill="rgba(26, 35, 126, 0.8)" 
         />
         {/* Progress Circle */}
         <motion.circle
           cx="50" cy="50" r="40"
-          stroke="#ffb300" /* PDY Gold */
+          stroke="#ffb300"
           strokeWidth="8"
           fill="none"
           strokeDasharray="0 1"

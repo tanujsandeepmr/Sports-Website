@@ -5,7 +5,7 @@ import PartnersCarousel from "../PartnersCarousel/PartnersCarousel";
 import '../Styles/Footer.css';
 
 const Footer = () => {
-  // ✅ 1. Initialize from localStorage. Default to 0 if nothing is found.
+  // Initializing from localStorage. Default to 0 if nothing is found. 
   const [visitorCount, setVisitorCount] = useState(() => {
     const cached = localStorage.getItem('cached_visitor_count');
     return cached ? parseInt(cached) : 0; 
@@ -28,11 +28,11 @@ const Footer = () => {
         const result = JSON.parse(data.contents);
 
         if (result && typeof result.count === 'number') {
-          // ✅ 2. Update state with the fresh count from the server
+          // Updating state with the fresh count from the server
           const newCount = result.count;
           
           setVisitorCount(newCount);
-          // ✅ 3. Save this value so it shows up immediately on reload
+          // Saving this value so it shows up immediately on reload
           localStorage.setItem('cached_visitor_count', newCount.toString());
 
           if (!hasCounted) {

@@ -24,23 +24,22 @@ const Header = ({ onSearch }) => {
   };
   const handleShow = () => setShowSlider(true);
 
-  // ✅ SMART SKIP LOGIC: With Increased Offset for extra breathing room
+  // SMART SKIP LOGIC
   const handleSkipToMain = (e) => {
     e.preventDefault();
 
     // 1. Target key containers used across your app
     const sections = document.querySelectorAll('section, main, .ncc-page, .about-page-wrapper');
     
-    // 2. INCREASED OFFSET: 150px provides about 2 extra lines of space below header
+    // 2. OFFSET
     const headerOffset = -5; 
     const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
 
     let targetElement = null;
 
-    // 3. Find the next section that is currently below the viewport
+    // 3. Finding the next section that is currently below the viewport
     for (let section of sections) {
       const sectionTop = section.offsetTop;
-      // Look for a section at least 50px below current scroll line
       if (sectionTop > currentScroll + headerOffset + 50) {
         targetElement = section;
         break; 

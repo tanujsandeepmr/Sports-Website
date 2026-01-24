@@ -6,7 +6,7 @@
   position: relative;
   background-attachment: scroll; 
   background-size: cover;
-  background-position: center -150px; /* Your manual alignment */
+  background-position: center -150px; 
   width: 100%;
   overflow: hidden;
   z-index: 1;

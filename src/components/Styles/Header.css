@@ -674,7 +674,7 @@
 }
 
 .App.is-jumping {
-  opacity: 1; /* Hide content while browser teleports to section */
+  opacity: 1; /* Hiding content while browser teleports to section */
 }
 
 /* Landing Highlight Effect */
