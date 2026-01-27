@@ -2,22 +2,18 @@
    DROPDOWN NAVIGATION 
    ========================================================================== */
 
-/* 1. Dropdown visibility on hover for desktop */
 @media (min-width: 992px) {
   .hover-dropdown .dropdown-menu {
-    /* We let React's 'show' prop handle visibility */
     margin-top: 0 !important;
     pointer-events: auto !important;
     transition: opacity 0.15s ease-in-out; 
   }
 }
 
-/* 2. Remove default large Bootstrap arrow */
 .dropdown-toggle::after {
   display: none !important; 
 }
 
-/* 3. Add the tiny minimalist chevron manually */
 .hover-dropdown .dropdown-toggle::before {
   content: "";
   order: 2; 
@@ -64,7 +60,6 @@
   opacity: 0.5;
 }
 
-/* 4. Toggle Styling (Desktop) */
 .hover-dropdown .dropdown-toggle {
   background: transparent !important;
   color: var(--text-main) !important;
@@ -90,14 +85,14 @@
    ========================================================================== */
 
 .events-badge {
-  background-color: #ffb300; /* PDY Gold */
-  color: #1a237e; /* PDY Blue */
+  background-color: #ffb300; 
+  color: #1a237e; 
   font-size: 9px;
   font-weight: 800;
   padding: 1px 5px;
   border-radius: 4px;
   position: relative;
-  top: -8px; /* Positioned above the text */
+  top: -8px; 
   box-shadow: 0 0 0 0 rgba(255, 179, 0, 0.7);
   animation: pulse-gold 2s infinite;
   letter-spacing: 0.5px;
@@ -110,11 +105,10 @@
   100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
 }
 
-/* Change badge color on hover to maintain contrast against blue gradient */
 .nav-link:hover .events-badge {
   background-color: #ffffff;
   color: #061ebdd0;
-  animation: none; /* Stops pulsing on hover for cleaner look */
+  animation: none; 
 }
 
 
@@ -122,7 +116,6 @@
    5. OFFCANVAS (SLIDING MENU) DROPDOWNS
    ========================================================================== */
 
-/* Style the parent toggle to look like other slide links */
 .slide-link-dropdown .dropdown-toggle {
   color: var(--text-main) !important;
   font-weight: 600 !important;
@@ -144,7 +137,6 @@
   color: #ffffff !important;
 }
 
-/* Minimalist arrow for the sliding menu */
 .slide-link-dropdown .dropdown-toggle::before {
   content: "";
   order: 2;
@@ -157,7 +149,6 @@
   transition: transform 0.3s ease;
 }
 
-/* Rotate arrow when the accordion is OPEN */
 .slide-link-dropdown.show .dropdown-toggle::before {
   transform: rotate(-135deg);
 }
@@ -166,7 +157,6 @@
   border-color: #ffffff;
 }
 
-/* Sidebar Menu container (Accordion style) */
 .slide-link-dropdown .dropdown-menu {
   background-color: transparent !important;
   border: none !important;
@@ -188,7 +178,7 @@
 }
 
 .slide-link-dropdown .dropdown-item:hover {
-  background: rgba(66, 146, 199, 0.1) !important; /* Subtle highlight */
+  background: rgba(66, 146, 199, 0.1) !important; 
   color: #4292c7 !important;
   transform: translateX(5px);
 }
@@ -201,6 +191,11 @@
   min-height: 50px;
   display: flex;
   align-items: center;
+}
+
+.top-bar-btn i {
+    position: relative;
+    right: -5px; 
 }
 
 .top-bar-btn {
@@ -295,7 +290,7 @@
 
 
 /* ==========================================================================
-   EXPANDABLE SEARCHBAR (UPDATED FOR CUSTOM AUTO-COMPLETE)
+   EXPANDABLE SEARCHBAR 
    ========================================================================== */
 
 .search-wrapper {
@@ -318,7 +313,7 @@
   justify-content: center;
   cursor: pointer;
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  z-index: 1010; /* Above the recommendation box */
+  z-index: 1010; 
   position: relative;
 }
 
@@ -361,12 +356,12 @@
 }
 
 /* ==========================================================================
-   FUN CUSTOM RECOMMENDATION BOX (GLASSMORPHISM)
+   CUSTOM RECOMMENDATION BOX 
    ========================================================================== */
 
 .custom-recommendation-box {
   position: absolute;
-  top: 55px; /* Sits exactly below the search bar */
+  top: 55px; 
   right: 0;
   width: 340px;
   background: rgba(255, 255, 255, 0.9);
@@ -468,7 +463,6 @@
   100% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
 }
 
-/* Ensure text turns white on item hover */
 .rec-item:hover .rec-label,
 .rec-item:hover .rec-cat {
   color: #ffffff !important;
@@ -486,13 +480,13 @@
    ========================================================================== */
 
 .rec-scroll-container {
-  max-height: 450px; /* Limits dropdown height to roughly 5-6 items */
+  max-height: 450px; 
   overflow-y: auto;
   overflow-x: hidden;
-  padding-right: 5px; /* Space for the scrollbar */
+  padding-right: 5px; 
 }
 
-/* Custom Scrollbar for the Recommendation Box */
+/* Scrollbar for the Recommendation Box */
 .rec-scroll-container::-webkit-scrollbar {
   width: 5px;
 }
@@ -503,7 +497,7 @@
 }
 
 .rec-scroll-container::-webkit-scrollbar-thumb {
-  background: #ffb300; /* PDY Gold */
+  background: #ffb300; 
   border-radius: 10px;
 }
 
@@ -511,7 +505,6 @@
   background: #e6a100;
 }
 
-/* Firefox Support */
 .rec-scroll-container {
   scrollbar-width: thin;
   scrollbar-color: #ffb300 rgba(0, 0, 0, 0.05);
@@ -521,12 +514,11 @@
    JUMP-TO-SECTION HIGHLIGHT EFFECT
    ========================================================================== */
 
-/* This class is added via React when a user jumps to a section */
 .highlight-section {
   position: relative;
   z-index: 100;
   animation: section-arrival-pulse 2.5s cubic-bezier(0.4, 0, 0.2, 1);
-  border-radius: 15px; /* Ensures glow follows section shape */
+  border-radius: 15px; 
 }
 
 @keyframes section-arrival-pulse {
@@ -537,7 +529,7 @@
   20% { 
     box-shadow: 0 0 50px 20px rgba(255, 179, 0, 0.4);
     outline: 2px solid rgba(255, 179, 0, 0.8);
-    background-color: rgba(255, 179, 0, 0.05); /* Very subtle tint */
+    background-color: rgba(255, 179, 0, 0.05); 
   }
   100% { 
     box-shadow: 0 0 0 0 rgba(255, 179, 0, 0);
@@ -578,7 +570,7 @@
   position: absolute;
   top: 55px;
   right: 0;
-  width: 380px; /* Slightly wider for the Go button */
+  width: 380px; 
   background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(15px);
   -webkit-backdrop-filter: blur(15px);
@@ -598,7 +590,7 @@
 .rec-item {
   display: flex;
   align-items: center;
-  justify-content: space-between; /* Space for content on left, button on right */
+  justify-content: space-between;
   padding: 12px 15px;
   border-radius: 14px;
   cursor: pointer;
@@ -613,7 +605,6 @@
   transform: translateX(5px);
 }
 
-/* Text Stack (Line 1: Title, Line 2: Type) */
 .rec-text-wrapper {
   display: flex;
   flex-direction: column;
@@ -637,7 +628,7 @@
   gap: 5px;
 }
 
-/* Color coding Page vs Section */
+
 .rec-type-tag.page { color: #0d6efd; }
 .rec-type-tag.section { color: #ffb300; }
 
@@ -652,7 +643,7 @@
   justify-content: center;
   color: #ffb300;
   transition: all 0.3s ease;
-  opacity: 0; /* Hidden until hover */
+  opacity: 0; 
   transform: translateX(-10px);
 }
 
@@ -667,17 +658,15 @@
     CLOAKING & SMOOTH ARRIVAL
    ========================================================================== */
 
-/* Prevents the 'dragging' visual bug when navigating across pages */
 .App {
   transition: opacity 0.3s ease-in-out;
   opacity: 1;
 }
 
 .App.is-jumping {
-  opacity: 1; /* Hiding content while browser teleports to section */
+  opacity: 1; 
 }
 
-/* Landing Highlight Effect */
 .highlight-section {
   position: relative;
   z-index: 100;
@@ -701,7 +690,7 @@
 }
 
 /* ==========================================================================
-   3. SEARCH INPUT REFINEMENTS
+   SEARCH INPUT REFINEMENTS
    ========================================================================== */
 
 .search-input {
@@ -731,9 +720,96 @@
   visibility: visible;
 }
 
-/* Existing dropdown menu hover tweaks */
 .dropdown-item:hover {
   background: linear-gradient(135deg, #4292c7 0%, #061ebdd0 100%) !important;
   color: #ffffff !important;
   transform: translateX(8px);
+}
+
+.language-nav-dropdown .dropdown-menu {
+  z-index: 9999 !important; 
+  background-color: #ffffff !important;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3) !important; 
+  border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  margin-top: 5px !important; 
+}
+
+.language-nav-dropdown .dropdown-menu {
+  max-height: 200px; 
+  overflow-y: auto;
+  min-width: 180px;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2) !important;
+}
+
+.language-nav-dropdown .dropdown-menu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.language-nav-dropdown .dropdown-menu::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.language-nav-dropdown .dropdown-menu::-webkit-scrollbar-thumb {
+  background: #ffb300; 
+  border-radius: 10px;
+}
+
+.language-nav-dropdown .dropdown-menu::-webkit-scrollbar-thumb:hover {
+  background: #e6a100;
+}
+
+[data-theme='dark'] .language-nav-dropdown .dropdown-menu {
+  background-color: #1a1a1a !important; 
+  border-color: #333 !important;
+}
+
+.language-nav-dropdown .dropdown-toggle::after {
+  display: none; 
+}
+
+.language-nav-dropdown .dropdown-menu {
+  background-color: white;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+  margin-top: 10px;
+}
+
+.language-nav-dropdown .dropdown-item {
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 8px 16px;
+  color: #1a237e; 
+}
+
+.language-nav-dropdown .dropdown-item:hover {
+  background-color: #f8f9fa;
+  color: #ffb300; 
+}
+
+/* ==========================================================================
+   HIDING GOOGLE TRANSLATE BAR
+   ========================================================================== */
+
+#goog-gt-tt, 
+.goog-te-banner-frame, 
+.goog-te-menu-frame, 
+iframe.skiptranslate {
+    display: none !important;
+    visibility: hidden !important;
+}
+
+html { 
+    margin-top: 0px !important; 
+}
+
+body { 
+    top: 0px !important; 
+    position: static !important; 
+}
+
+.goog-tooltip, 
+.goog-tooltip:hover {
+    display: none !important;
 }

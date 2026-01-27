@@ -80,21 +80,21 @@
   display: flex;
   flex-direction: column;
   z-index: 1;
-  background-blend-mode: multiply; /* Blends color with photo */
+  background-blend-mode: multiply; 
   background-size: cover;
   background-position: center;
 }
 
 .fun-card:hover {
   transform: translateY(-10px) rotate(1deg);
-  background-blend-mode: normal; /* Reveals original photo colors */
+  background-blend-mode: normal;
 }
 
 /* SHARP GLASS */
 .fun-card-glass {
   position: absolute;
   top: 0; left: 0; width: 100%; height: 100%;
-  background: rgba(0, 0, 0, 0.15); /* Tint for text contrast */
+  background: rgba(0, 0, 0, 0.15);
   backdrop-filter: blur(0px) !important; 
   z-index: -1;
 }

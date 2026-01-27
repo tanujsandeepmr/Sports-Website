@@ -2,7 +2,6 @@ import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { useNavigate } from 'react-router-dom';
 
-// 1. REMOVED IMPORTS: We are now using the public folder paths directly
 import '../Styles/AboutUs.css';
 
 const AboutUs = () => {

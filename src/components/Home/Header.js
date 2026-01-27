@@ -1,4 +1,4 @@
-import React, { useState } from 'react'; 
+import React, { useState, useEffect } from 'react'; 
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 
@@ -18,26 +18,67 @@ const Header = ({ onSearch }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
+  // GOOGLE TRANSLATE LOGIC
+  const changeLanguage = (langCode) => {
+  const selectElement = document.querySelector('.goog-te-combo');
+  
+  if (langCode === 'en') {
+    const showOriginal = document.querySelector('.goog-te-banner-frame iframe');
+    if (showOriginal) {
+      const btn = showOriginal.contentDocument.querySelector(".goog-te-button button");
+      if (btn) btn.click();
+    }
+    
+    if (selectElement) {
+      selectElement.value = 'en';
+      selectElement.dispatchEvent(new Event('change'));
+    }
+    document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
+    document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/; domain=" + document.domain;
+    
+    window.location.reload();
+  } else {
+    if (selectElement) {
+      selectElement.value = langCode;
+      selectElement.dispatchEvent(new Event('change'));
+    } else {
+      setTimeout(() => changeLanguage(langCode), 500);
+    }
+  }
+  };
+
   const handleClose = () => {
     setShowSlider(false);
     setActiveSlideKey(null);
   };
   const handleShow = () => setShowSlider(true);
+  useEffect(() => {
+  const fixLayout = () => {
+      document.documentElement.style.setProperty('margin-top', '0px', 'important');
+      document.body.style.setProperty('top', '0px', 'important');
+    };
+
+    const observer = new MutationObserver(() => {
+      fixLayout();
+      const frame = document.querySelector('.goog-te-banner-frame');
+      if (frame) frame.style.display = 'none';
+    });
+
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['style'] });
+    fixLayout();
+
+    return () => observer.disconnect();
+  }, []);
+
 
   // SMART SKIP LOGIC
   const handleSkipToMain = (e) => {
     e.preventDefault();
-
-    // 1. Target key containers used across your app
     const sections = document.querySelectorAll('section, main, .ncc-page, .about-page-wrapper');
-    
-    // 2. OFFSET
     const headerOffset = -5; 
     const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
 
     let targetElement = null;
-
-    // 3. Finding the next section that is currently below the viewport
     for (let section of sections) {
       const sectionTop = section.offsetTop;
       if (sectionTop > currentScroll + headerOffset + 50) {
@@ -51,11 +92,9 @@ const Header = ({ onSearch }) => {
         top: targetElement.offsetTop - headerOffset,
         behavior: 'smooth'
       });
-      
       targetElement.setAttribute('tabindex', '-1');
       targetElement.focus({ preventScroll: true });
     } else {
-      // Fallback: If at bottom, return to the first main content area
       const firstMain = document.querySelector('main');
       window.scrollTo({
         top: firstMain ? firstMain.offsetTop - headerOffset : 0,
@@ -232,11 +271,8 @@ const Header = ({ onSearch }) => {
           </div>
 
           <div className="d-none d-md-flex align-items-center gap-3">
-            <button 
-              className="top-bar-btn border-0 bg-transparent text-white small fw-bold"
-              onClick={handleSkipToMain}
-            >
-              Skip to Main Con tent
+            <button className="top-bar-btn border-0 bg-transparent text-white small fw-bold" onClick={handleSkipToMain}>
+              Skip to Main Content
             </button>
 
             <div className="d-flex align-items-center gap-2 border-start ps-3">
@@ -253,22 +289,86 @@ const Header = ({ onSearch }) => {
               <button className="top-bar-btn border-0 bg-transparent text-white fw-bold" onClick={() => adjustFontSize(1)}>A+</button>
             </div>
             
-            <div className="border-start border-white px-3 h-100 d-flex align-items-center">
-              <button onClick={toggleTheme} className="top-bar-btn border-0 bg-transparent text-white d-flex align-items-center">
+            <div className="d-flex align-items-center px-3 border-start border-white h-100">
+              <button onClick={toggleTheme} className="top-bar-btn border-0 bg-transparent text-white d-flex align-items-center justify-content-center p-0">
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={isDarkMode ? "moon" : "sun"}
-                    initial={{ y: -20, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    exit={{ y: 20, opacity: 0 }}
-                    transition={{ duration: 0.3 }}
+                    initial={{ scale: 0.5, opacity: 0 }}
+                    animate={{ scale: 1, opacity: 1 }}
+                    exit={{ scale: 0.5, opacity: 0 }}
+                    transition={{ duration: 0.2 }}
+                    className="d-flex align-items-center"
                   >
                     {isDarkMode ? <i className="bi bi-moon-stars-fill fs-6"></i> : <i className="bi bi-sun-fill fs-5"></i>}
                   </motion.div>
                 </AnimatePresence>
               </button>
             </div>
-            <span className="small fw-bold text-white">English ▾</span>
+
+            {/* LANGUAGE DROPDOWN */}
+            <div className="d-flex align-items-center ps-3 border-start border-white h-100">
+              <NavDropdown 
+                title={<span className="small fw-bold text-white d-flex align-items-center"> <i className="bi bi-globe2 me-2 globe-spinning" style={{fontSize: '14px'}}></i> Language <i className="bi bi-caret-down-fill ms-1" style={{fontSize: '10px'}}></i></span>} 
+                id="language-selector"
+                className="language-nav-dropdown h-100 d-flex align-items-center"
+              >
+                <NavDropdown.Item onClick={() => changeLanguage('en')}>
+                  <span translate="no">English</span> (Default)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('ta')}>
+                  <span className="notranslate">தமிழ்</span> (Tamil)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('hi')}>
+                  <span className="notranslate">हिन्दी</span> (Hindi)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('ml')}>
+                  <span className="notranslate">മലയാളം</span> (Malayalam)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('te')}>
+                  <span className="notranslate">తెలుగు</span> (Telugu)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('kn')}>
+                  <span className="notranslate">ಕನ್ನಡ</span> (Kannada)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('mr')}>
+                  <span className="notranslate">मराठी</span> (Marathi)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('gu')}>
+                  <span className="notranslate">ગુજરાતી</span> (Gujarati)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('bn')}>
+                  <span className="notranslate">বাংলা</span> (Bengali)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('pa')}>
+                  <span className="notranslate">ਪੰਜਾਬੀ</span> (Punjabi)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('fr')}>
+                  <span className="notranslate">Français</span> (French)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('es')}>
+                  <span className="notranslate">Español</span> (Spanish)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('ko')}>
+                  <span className="notranslate">한국어</span> (Korean)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('ja')}>
+                  <span className="notranslate">日本語</span> (Japanese)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('de')}>
+                  <span className="notranslate">Deutsch</span> (German)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('zh-CN')}>
+                  <span className="notranslate">中文</span> (Chinese)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('ar')}>
+                  <span className="notranslate">العربية</span> (Arabic)
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => changeLanguage('it')}>
+                  <span className="notranslate">Italiano</span> (Italian)
+                </NavDropdown.Item>
+                </NavDropdown>
+            </div>
           </div>
         </Container>
       </div>

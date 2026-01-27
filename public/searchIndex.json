@@ -200,7 +200,7 @@
     "snippet": "../Styles/Events.css"
   },
   {
-    "uid": "idx-Events.js-319",
+    "uid": "idx-Events.js-292",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -210,7 +210,7 @@
     "snippet": "swiper/css"
   },
   {
-    "uid": "idx-Events.js-341",
+    "uid": "idx-Events.js-314",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -220,7 +220,7 @@
     "snippet": "swiper/css/navigation"
   },
   {
-    "uid": "idx-Events.js-374",
+    "uid": "idx-Events.js-347",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -230,7 +230,7 @@
     "snippet": "swiper/css/pagination"
   },
   {
-    "uid": "idx-Events.js-1026",
+    "uid": "idx-Events.js-999",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -240,7 +240,7 @@
     "snippet": ", title:"
   },
   {
-    "uid": "idx-Events.js-1055",
+    "uid": "idx-Events.js-1028",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -250,7 +250,7 @@
     "snippet": ", desc:"
   },
   {
-    "uid": "idx-Events.js-1144",
+    "uid": "idx-Events.js-1117",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -260,7 +260,7 @@
     "snippet": ", day:"
   },
   {
-    "uid": "idx-Events.js-3773",
+    "uid": "idx-Events.js-3746",
     "id": "events",
     "path": "/",
     "type": "HOME SECTION",
@@ -490,7 +490,7 @@
     "snippet": "news-timestamp-label"
   },
   {
-    "uid": "idx-Homepage.js-118",
+    "uid": "idx-Homepage.js-45",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -500,7 +500,7 @@
     "snippet": "./Hero"
   },
   {
-    "uid": "idx-Homepage.js-149",
+    "uid": "idx-Homepage.js-76",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -510,7 +510,7 @@
     "snippet": "./AboutUs"
   },
   {
-    "uid": "idx-Homepage.js-187",
+    "uid": "idx-Homepage.js-114",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -520,7 +520,7 @@
     "snippet": "./OurMinistry"
   },
   {
-    "uid": "idx-Homepage.js-225",
+    "uid": "idx-Homepage.js-152",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -530,7 +530,7 @@
     "snippet": "./Events"
   },
   {
-    "uid": "idx-Homepage.js-259",
+    "uid": "idx-Homepage.js-186",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -540,7 +540,7 @@
     "snippet": "./services"
   },
   {
-    "uid": "idx-Homepage.js-302",
+    "uid": "idx-Homepage.js-229",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -550,7 +550,7 @@
     "snippet": "./Infrastructure"
   },
   {
-    "uid": "idx-Homepage.js-348",
+    "uid": "idx-Homepage.js-275",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
@@ -560,14 +560,34 @@
     "snippet": "./PhotoGallery"
   },
   {
-    "uid": "idx-Homepage.js-581",
+    "uid": "idx-Homepage.js-352",
     "id": "top",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "HOME",
-    "content": ", minheight:",
-    "snippet": ", minHeight:"
+    "content": "content-wrapper",
+    "snippet": "content-wrapper"
+  },
+  {
+    "uid": "idx-Homepage.js-388",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "block",
+    "snippet": "block"
+  },
+  {
+    "uid": "idx-Homepage.js-408",
+    "id": "top",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "HOME",
+    "content": "100vh",
+    "snippet": "100vh"
   },
   {
     "uid": "idx-Infrastructure.js-139",
@@ -730,7 +750,7 @@
     "snippet": "infrastructure"
   },
   {
-    "uid": "idx-Infrastructure.js-2549",
+    "uid": "idx-Infrastructure.js-2414",
     "id": "infrastructure",
     "path": "/",
     "type": "HOME SECTION",
@@ -740,7 +760,7 @@
     "snippet": ">\r\n              <img src="
   },
   {
-    "uid": "idx-Infrastructure.js-3068",
+    "uid": "idx-Infrastructure.js-2933",
     "id": "infrastructure",
     "path": "/",
     "type": "HOME SECTION",
@@ -1500,7 +1520,7 @@
     "snippet": "framer-motion"
   },
   {
-    "uid": "idx-BackToTop.js-609",
+    "uid": "idx-BackToTop.js-547",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1510,7 +1530,7 @@
     "snippet": "smooth"
   },
   {
-    "uid": "idx-BackToTop.js-695",
+    "uid": "idx-BackToTop.js-633",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1520,7 +1540,7 @@
     "snippet": "fixed"
   },
   {
-    "uid": "idx-BackToTop.js-910",
+    "uid": "idx-BackToTop.js-768",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1530,7 +1550,7 @@
     "snippet": "pointer"
   },
   {
-    "uid": "idx-BackToTop.js-1056",
+    "uid": "idx-BackToTop.js-914",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1540,7 +1560,7 @@
     "snippet": "height="
   },
   {
-    "uid": "idx-BackToTop.js-1068",
+    "uid": "idx-BackToTop.js-926",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1550,7 +1570,7 @@
     "snippet": "viewBox="
   },
   {
-    "uid": "idx-BackToTop.js-1177",
+    "uid": "idx-BackToTop.js-1035",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1560,7 +1580,7 @@
     "snippet": "stroke="
   },
   {
-    "uid": "idx-BackToTop.js-1222",
+    "uid": "idx-BackToTop.js-1080",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1570,7 +1590,7 @@
     "snippet": "strokeWidth="
   },
   {
-    "uid": "idx-BackToTop.js-1249",
+    "uid": "idx-BackToTop.js-1107",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1580,17 +1600,7 @@
     "snippet": "fill="
   },
   {
-    "uid": "idx-BackToTop.js-1454",
-    "id": "top",
-    "path": "/utilities",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "UTILITIES",
-    "content": "/* pdy gold */\r\n          strokewidth=",
-    "snippet": "/* PDY Gold */\r\n          strokeWidth="
-  },
-  {
-    "uid": "idx-BackToTop.js-1519",
+    "uid": "idx-BackToTop.js-1330",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1600,7 +1610,7 @@
     "snippet": "strokeDasharray="
   },
   {
-    "uid": "idx-BackToTop.js-1799",
+    "uid": "idx-BackToTop.js-1610",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1610,7 +1620,7 @@
     "snippet": "strokeLinecap="
   },
   {
-    "uid": "idx-BackToTop.js-1832",
+    "uid": "idx-BackToTop.js-1643",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
