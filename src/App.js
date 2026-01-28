@@ -17,6 +17,9 @@ import SearchBot from './components/Utilities/ChatBot';
 import Home from './components/Home/Homepage';
 import AboutPage from './components/About_Us/About_Us_Page';
 import Tender from './components/Tender/Tender';
+import AccessibilityStatement from './components/Utilities/AccessibilityStatement';
+import CopyrightPolicy from './components/Utilities/CopyrightPolicy'; 
+import FAQ from './components/Utilities/FAQ';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -34,16 +37,13 @@ function AnimatedRoutes() {
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
         <Route path="/" element={<Home />} />
-        
-        
         <Route path="/about-us" element={<AboutPage />} /> 
-        
-        <Route path="/tender" element={<Tender />} /> 
+        <Route path="/tender" element={<Tender />} />         
+        <Route path="/accessibility-statement" element={<AccessibilityStatement />} /> 
+        <Route path="/copyright" element={<CopyrightPolicy />} /> 
+        <Route path="/faq" element={<FAQ />} />
         <Route path="/about" element={<Navigate to="/about-us" replace />} />
-
         <Route path="/all-events" element={<Home />} />
-        
-        
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </AnimatePresence>

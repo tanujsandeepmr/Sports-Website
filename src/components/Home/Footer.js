@@ -1,11 +1,11 @@
-import React, { useState, useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom'; 
 import PartnersCarousel from "../PartnersCarousel/PartnersCarousel";
 import '../Styles/Footer.css';
 
 const Footer = () => {
-  // Initializing from localStorage. Default to 0 if nothing is found. 
   const [visitorCount, setVisitorCount] = useState(() => {
     const cached = localStorage.getItem('cached_visitor_count');
     return cached ? parseInt(cached) : 0; 
@@ -14,7 +14,6 @@ const Footer = () => {
   useEffect(() => {
     const fetchGlobalCount = async () => {
       const hasCounted = sessionStorage.getItem('global_session_counted');
-
       try {
         const proxy = "https://api.allorigins.win/get?url=";
         const targetUrl = !hasCounted 
@@ -23,18 +22,12 @@ const Footer = () => {
 
         const response = await fetch(`${proxy}${encodeURIComponent(targetUrl)}`);
         const data = await response.json();
-        
-        // Parse the nested contents from the proxy
         const result = JSON.parse(data.contents);
 
         if (result && typeof result.count === 'number') {
-          // Updating state with the fresh count from the server
           const newCount = result.count;
-          
           setVisitorCount(newCount);
-          // Saving this value so it shows up immediately on reload
           localStorage.setItem('cached_visitor_count', newCount.toString());
-
           if (!hasCounted) {
             sessionStorage.setItem('global_session_counted', 'true');
           }
@@ -43,7 +36,6 @@ const Footer = () => {
         console.error("Counter Error:", error);
       }
     };
-
     fetchGlobalCount();
   }, []);
 
@@ -94,7 +86,6 @@ const Footer = () => {
                 <p className="mb-4"><i className="bi bi-envelope-fill me-2"></i> Email: dse-edn@py.gov.in</p>
               </div>
 
-              {/* VISITOR BADGE */}
               <div className="visitor-badge py-2 px-4 rounded-pill d-inline-flex align-items-center shadow-sm" 
                    style={{ background: '#ffb300', color: '#1a237e', border: '1px solid #ffa000' }}>
                 <span className="live-pulse-dot me-2"></span>
@@ -103,11 +94,16 @@ const Footer = () => {
               </div>
             </Col>
 
-            {/* Links Columns */}
             <Col lg={3} md={6}>
               <ul className="footer-links list-unstyled ps-lg-5">
+                <li className="mb-3">
+                  <Link to="/accessibility-statement">Accessibility Statement</Link>
+                </li>
+                <li className="mb-3">
+                  <Link to="/copyright">Copyright Policy</Link>
+                </li>
                 <li className="mb-3"><a href="#sitemap">SiteMap</a></li>
-                <li className="mb-3"><a href="#faq">FAQ</a></li>
+                <Link to="/faq">FAQ</Link>
                 <li className="mb-3"><a href="#contact">Contact Us</a></li>
                 <li className="mb-3"><a href="#feedback">Feedback</a></li>
                 <li className="mb-3"><a href="#policy">Website Policy</a></li>
@@ -115,10 +111,13 @@ const Footer = () => {
             </Col>
 
             <Col lg={4} md={6}>
-              <ul className="footer-links list-unstyled">
+              <ul className="footer-links list-unstyled">                
                 <li className="mb-3"><a href="#program">School Immunization Programme</a></li>
                 <li className="mb-3"><a href="#achievements">Monthly Achievements</a></li>
                 <li className="mb-3"><a href="#reader">Screen Reader Access</a></li>
+                <li className="mb-3"><a href="#hyperlink">Hyperlink Policy</a></li>
+                <li className="mb-3"><a href="#privacy">Privacy Policy</a></li>
+                <li className="mb-3"><a href="#terms">Terms Of Use</a></li>
                 <li className="mb-3"><a href="#disclaimer">Disclaimer</a></li>
               </ul>
             </Col>

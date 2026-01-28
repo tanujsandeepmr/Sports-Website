@@ -442,7 +442,6 @@
   position: fixed;
   bottom: 75px; 
   right: 30px;  
-  /* Lower than loader, higher than standard content */
   z-index: 10000; 
   font-family: 'DM Sans', sans-serif;
   display: block;

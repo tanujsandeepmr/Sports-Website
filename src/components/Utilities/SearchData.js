@@ -47,7 +47,6 @@ export const loadSearchIndex = async () => {
 };
 
 /**
- * Aggressive Fuzzy Search:
  * Handles exact matches AND fuzzy matches (typos).
  */
 export const searchAllPages = async (query) => {

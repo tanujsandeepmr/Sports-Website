@@ -7,8 +7,6 @@
 
 .reveal-left { transform: translateX(-100px); }
 .reveal-right { transform: translateX(100px); }
-
-/* The .active class added by JavaScript */
 .reveal-left.active,
 .reveal-right.active {
   opacity: 1 !important;
@@ -22,7 +20,7 @@
   background-color: var(--site-bg) !important;
   min-height: 100vh; 
   padding: 100px 0; 
-  overflow-x: hidden; /* Prevents scrollbars during animation */
+  overflow-x: hidden; 
 }
 
 .title-line-blue {
