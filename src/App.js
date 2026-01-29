@@ -20,6 +20,9 @@ import Tender from './components/Tender/Tender';
 import AccessibilityStatement from './components/Utilities/AccessibilityStatement';
 import CopyrightPolicy from './components/Utilities/CopyrightPolicy'; 
 import FAQ from './components/Utilities/FAQ';
+import HyperlinkPolicy from './components/Utilities/HyperlinkPolicy';
+import PrivacyPolicy from './components/Utilities/PrivacyPolicy';
+
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -42,6 +45,8 @@ function AnimatedRoutes() {
         <Route path="/accessibility-statement" element={<AccessibilityStatement />} /> 
         <Route path="/copyright" element={<CopyrightPolicy />} /> 
         <Route path="/faq" element={<FAQ />} />
+        <Route path="/hyperlink-policy" element={<HyperlinkPolicy />} />
+        <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/about" element={<Navigate to="/about-us" replace />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />

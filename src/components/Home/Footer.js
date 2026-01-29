@@ -103,7 +103,9 @@ const Footer = () => {
                   <Link to="/copyright">Copyright Policy</Link>
                 </li>
                 <li className="mb-3"><a href="#sitemap">SiteMap</a></li>
-                <Link to="/faq">FAQ</Link>
+                <li className="mb-3">
+                  <Link to="/faq">FAQ</Link>
+                </li>
                 <li className="mb-3"><a href="#contact">Contact Us</a></li>
                 <li className="mb-3"><a href="#feedback">Feedback</a></li>
                 <li className="mb-3"><a href="#policy">Website Policy</a></li>
@@ -115,8 +117,12 @@ const Footer = () => {
                 <li className="mb-3"><a href="#program">School Immunization Programme</a></li>
                 <li className="mb-3"><a href="#achievements">Monthly Achievements</a></li>
                 <li className="mb-3"><a href="#reader">Screen Reader Access</a></li>
-                <li className="mb-3"><a href="#hyperlink">Hyperlink Policy</a></li>
-                <li className="mb-3"><a href="#privacy">Privacy Policy</a></li>
+                <li className="mb-3">
+                  <Link to="/hyperlink-policy">Hyperlink Policy</Link>
+                </li>
+                <li className="mb-3">
+                  <Link to="/privacy-policy">Privacy Policy</Link>
+                </li>
                 <li className="mb-3"><a href="#terms">Terms Of Use</a></li>
                 <li className="mb-3"><a href="#disclaimer">Disclaimer</a></li>
               </ul>

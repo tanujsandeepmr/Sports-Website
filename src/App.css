@@ -212,3 +212,31 @@ main.content-wrapper {
   background-color: transparent !important;
   border: none;
 }
+
+/* CScrollbar for the FAQ Glass Box */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05); 
+  border-radius: 10px;
+  margin: 10px 0; 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #7986cb, #1a237e); 
+  border-radius: 10px;
+  border: 1px solid rgba(255, 179, 0, 0.3); 
+  box-shadow: 0 0 8px rgba(121, 134, 203, 0.5); 
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #ffb300;
+  box-shadow: 0 0 12px rgba(255, 179, 0, 0.8); 
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: #f3db05 rgba(255, 255, 255, 0.05);
+}

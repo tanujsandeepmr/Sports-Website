@@ -770,7 +770,7 @@
     "snippet": ">\r\n                  <img src="
   },
   {
-    "uid": "idx-OurMinistry.js-198",
+    "uid": "idx-OurMinistry.js-124",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -780,7 +780,7 @@
     "snippet": "../Styles/OurMinistry.css"
   },
   {
-    "uid": "idx-OurMinistry.js-757",
+    "uid": "idx-OurMinistry.js-608",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -790,7 +790,7 @@
     "snippet": "Shri. K. Kailashanathan"
   },
   {
-    "uid": "idx-OurMinistry.js-790",
+    "uid": "idx-OurMinistry.js-641",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -800,7 +800,7 @@
     "snippet": "Lieutenant Governor"
   },
   {
-    "uid": "idx-OurMinistry.js-818",
+    "uid": "idx-OurMinistry.js-669",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -810,7 +810,7 @@
     "snippet": "/Assets/Images/Lieu_Gov.jpeg"
   },
   {
-    "uid": "idx-OurMinistry.js-865",
+    "uid": "idx-OurMinistry.js-716",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -820,17 +820,17 @@
     "snippet": "Shri. N. Rangasamy"
   },
   {
-    "uid": "idx-OurMinistry.js-893",
+    "uid": "idx-OurMinistry.js-744",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "MINISTRY",
-    "content": "honorable chief minister",
-    "snippet": "Honorable Chief Minister"
+    "content": "honourable chief minister",
+    "snippet": "Honourable Chief Minister"
   },
   {
-    "uid": "idx-OurMinistry.js-926",
+    "uid": "idx-OurMinistry.js-778",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -840,7 +840,7 @@
     "snippet": "/Assets/Images/CM.avif"
   },
   {
-    "uid": "idx-OurMinistry.js-967",
+    "uid": "idx-OurMinistry.js-819",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -850,17 +850,17 @@
     "snippet": "Shri. A. Namassivayam"
   },
   {
-    "uid": "idx-OurMinistry.js-998",
+    "uid": "idx-OurMinistry.js-850",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "MINISTRY",
-    "content": "honorable minister for sports & youth affairs",
-    "snippet": "Honorable Minister for Sports & Youth Affairs"
+    "content": "honourable minister for sports & youth affairs",
+    "snippet": "Honourable Minister for Sports & Youth Affairs"
   },
   {
-    "uid": "idx-OurMinistry.js-1052",
+    "uid": "idx-OurMinistry.js-905",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -870,7 +870,7 @@
     "snippet": "/Assets/Images/Sport_Min.jpeg"
   },
   {
-    "uid": "idx-OurMinistry.js-1100",
+    "uid": "idx-OurMinistry.js-953",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -880,7 +880,7 @@
     "snippet": "Shri. T. Sudhakar"
   },
   {
-    "uid": "idx-OurMinistry.js-1127",
+    "uid": "idx-OurMinistry.js-980",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -890,7 +890,7 @@
     "snippet": "Directorate of Sports & Youth Affairs"
   },
   {
-    "uid": "idx-OurMinistry.js-1173",
+    "uid": "idx-OurMinistry.js-1026",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -900,7 +900,7 @@
     "snippet": "/Assets/Images/Director.png"
   },
   {
-    "uid": "idx-OurMinistry.js-1243",
+    "uid": "idx-OurMinistry.js-1096",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -910,7 +910,7 @@
     "snippet": "ministry"
   },
   {
-    "uid": "idx-OurMinistry.js-1264",
+    "uid": "idx-OurMinistry.js-1117",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -1500,7 +1500,7 @@
     "snippet": "Next &raquo;"
   },
   {
-    "uid": "idx-BackToTop.js-18",
+    "uid": "idx-AccessibilityStatement.js-18",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1510,7 +1510,17 @@
     "snippet": "react"
   },
   {
-    "uid": "idx-BackToTop.js-87",
+    "uid": "idx-AccessibilityStatement.js-64",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "react-bootstrap",
+    "snippet": "react-bootstrap"
+  },
+  {
+    "uid": "idx-AccessibilityStatement.js-107",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -1518,6 +1528,56 @@
     "title": "UTILITIES",
     "content": "framer-motion",
     "snippet": "framer-motion"
+  },
+  {
+    "uid": "idx-AccessibilityStatement.js-929",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", \r\n                backdropfilter:",
+    "snippet": ", \r\n                backdropFilter:"
+  },
+  {
+    "uid": "idx-AccessibilityStatement.js-977",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ",\r\n                border:",
+    "snippet": ",\r\n                border:"
+  },
+  {
+    "uid": "idx-AccessibilityStatement.js-1327",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", letterspacing:",
+    "snippet": ", letterSpacing:"
+  },
+  {
+    "uid": "idx-AccessibilityStatement.js-3490",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", border:",
+    "snippet": ", border:"
+  },
+  {
+    "uid": "idx-AccessibilityStatement.js-3882",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "if you face any problem or have suggestions regarding the accessibility of this website, \r\n                    please do let us know the nature of the problem along with your contact information to \r\n                    get back to you at the earliest.",
+    "snippet": "If you face any problem or have suggestions regarding the accessibilit..."
   },
   {
     "uid": "idx-BackToTop.js-547",
@@ -2378,6 +2438,106 @@
     "title": "UTILITIES",
     "content": "/>            \r\n            <button type=",
     "snippet": "/>            \r\n            <button type="
+  },
+  {
+    "uid": "idx-CopyrightPolicy.js-380",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "hidden",
+    "snippet": "hidden"
+  },
+  {
+    "uid": "idx-CopyrightPolicy.js-1900",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", lineheight:",
+    "snippet": ", lineHeight:"
+  },
+  {
+    "uid": "idx-FAQ.js-1732",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", overflowy:",
+    "snippet": ", overflowY:"
+  },
+  {
+    "uid": "idx-FAQ.js-1873",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ">\r\n                  \r\n                  <accordion.item eventkey=",
+    "snippet": ">\r\n                  \r\n                  <Accordion.Item eventKey="
+  },
+  {
+    "uid": "idx-FAQ.js-1977",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", borderbottom:",
+    "snippet": ", borderBottom:"
+  },
+  {
+    "uid": "idx-FAQ.js-2101",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ", fontweight:",
+    "snippet": ", fontWeight:"
+  },
+  {
+    "uid": "idx-FAQ.js-3870",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "in the contacts section.\r\n                    </accordion.body>\r\n                  </accordion.item>\r\n\r\n                  <accordion.item eventkey=",
+    "snippet": "in the Contacts section.\r\n                    </Accordion.Body>\r\n     ..."
+  },
+  {
+    "uid": "idx-FAQ.js-5011",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "content is managed by the directorate of information technology, puducherry. the",
+    "snippet": "Content is managed by the Directorate of Information Technology, Puduc..."
+  },
+  {
+    "uid": "idx-FAQ.js-5124",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "puducherry e-governance society (pegs)",
+    "snippet": "Puducherry e-Governance Society (PeGS)"
+  },
+  {
+    "uid": "idx-FAQ.js-5171",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "serves as the nodal agency for the project.",
+    "snippet": "serves as the Nodal Agency for the project."
   },
   {
     "uid": "idx-Page_Transition.js-289",
