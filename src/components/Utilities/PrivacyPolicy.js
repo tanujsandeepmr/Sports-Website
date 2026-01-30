@@ -36,7 +36,7 @@ const PrivacyPolicy = () => {
                 <h1 className="fw-bold mb-1" style={{ color: '#ffb300', letterSpacing: '-0.5px' }}>
                   Privacy Policy
                 </h1>
-                <p className="mb-0 small text-uppercase fw-bold" style={{ letterSpacing: '2px', color: '#1a237e' }}>
+                <p className="mb-0 small text-uppercase fw-bold" style={{ letterSpacing: '2px', color: '#ffb300' }}>
                   Directorate of Sports and Youth Affairs
                 </p>
               </div>
@@ -46,13 +46,13 @@ const PrivacyPolicy = () => {
                 className="policy-content custom-scrollbar" 
                 style={{ fontSize: '0.95rem', lineHeight: '1.6', maxHeight: '50vh', overflowY: 'auto', paddingRight: '10px' }}
               >
-                <p className="mb-4">
+                <p className="text-white">
                   As a general rule, this website does not collect Personal Information about you when you visit the site. You can generally visit the site without revealing Personal Information, unless you choose to provide such information.
                 </p>
 
-                <h6 className="fw-bold" style={{ color: '#1a237e' }}>Site Visit Data:</h6>
-                <p className="mb-2">This website records your visit and logs the following information for statistical purposes:</p>
-                <ul className="mb-4 ps-3" style={{ borderLeft: '2px solid #ffb300' }}>
+                <h6 className="fw-bold" style={{ color: '#ffb300' }}>Site Visit Data:</h6>
+                <p className="text-white">This website records your visit and logs the following information for statistical purposes:</p>
+                <ul className="text-white" style={{ borderLeft: '2px solid #ffb300' }}>
                   <li>Server address and top-level domain (e.g. .gov, .com, .in, etc.)</li>
                   <li>Type of browser used and date/time of access</li>
                   <li>Pages accessed and documents downloaded</li>
@@ -61,19 +61,19 @@ const PrivacyPolicy = () => {
 
                 <Row className="mb-4">
                   <Col md={6}>
-                    <h6 className="fw-bold" style={{ color: '#1a237e' }}>Cookies:</h6>
-                    <p className="small mb-0">This site does not use cookies for tracking or storing software code on your browser.</p>
+                    <h6 className="fw-bold" style={{ color: '#ffb300' }}>Cookies:</h6>
+                    <p className="text-white">A cookie is a piece of software code that an internet web site sends to your browser when you access information at that site. This site does not use cookies.</p>
                   </Col>
                   <Col md={6}>
-                    <h6 className="fw-bold" style={{ color: '#1a237e' }}>Email Management:</h6>
-                    <p className="small mb-0">Your email is only recorded if you send a message. It will not be added to mailing lists or disclosed without consent.</p>
+                    <h6 className="fw-bold" style={{ color: '#ffb300' }}>Email Management:</h6>
+                    <p className="text-white">Your email address will only be recorded if you choose to send a message. It will only be used for the purpose for which you have provided it and will not be added to a mailing list. Your email address will not be used for any other purpose, and will not be disclosed, without your consent.</p>
                   </Col>
                 </Row>
 
-                <div className="p-3 rounded-3" style={{ background: 'rgba(26, 35, 126, 0.05)', borderLeft: '4px solid #1a237e' }}>
-                  <h6 className="fw-bold mb-1" style={{ color: '#1a237e' }}>Note on Personal Information:</h6>
-                  <p className="small mb-0 italic">
-                    "Personal Information" refers to any information from which your identity is apparent or can be reasonably ascertained.
+                <div className="p-3 rounded-3" style={{ background: 'rgb(18, 59, 172)', borderLeft: '4px solid #ffb300' }}>
+                  <h6 className="fw-bold mb-1" style={{ color: '#ffb300' }}>Note:</h6>
+                  <p className="text-white italic">
+                    The use of the term "Personal Information" in this privacy statement refers to any information from which your identity is apparent or can be reasonably ascertained.
                   </p>
                 </div>
               </div>
