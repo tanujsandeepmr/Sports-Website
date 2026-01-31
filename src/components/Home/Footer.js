@@ -126,7 +126,9 @@ const Footer = () => {
                 <li className="mb-3">
                   <Link to="/terms">Terms Of Use</Link>
                 </li>
-                <li className="mb-3"><a href="#disclaimer">Disclaimer</a></li>
+                <li className="mb-3">
+                  <Link to="/disclaimer">Disclaimer</Link>
+                </li>
               </ul>
             </Col>
           </Row>

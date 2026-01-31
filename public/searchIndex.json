@@ -2460,6 +2460,26 @@
     "snippet": ", lineHeight:"
   },
   {
+    "uid": "idx-Disclaimer.js-1075",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": ",\r\n                webkitbackdropfilter:",
+    "snippet": ",\r\n                WebkitBackdropFilter:"
+  },
+  {
+    "uid": "idx-Disclaimer.js-3270",
+    "id": "top",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "UTILITIES",
+    "content": "we welcome your suggestions to improve this website and request that any errors be brought to our notice.",
+    "snippet": "We welcome your suggestions to improve this website and request that a..."
+  },
+  {
     "uid": "idx-FAQ.js-1362",
     "id": "top",
     "path": "/utilities",
@@ -2580,7 +2600,7 @@
     "snippet": ", maxHeight:"
   },
   {
-    "uid": "idx-PrivacyPolicy.js-3768",
+    "uid": "idx-PrivacyPolicy.js-4019",
     "id": "top",
     "path": "/utilities",
     "type": "PAGE CONTENT",
@@ -2638,5 +2658,155 @@
     "title": "UTILITIES",
     "content": "❌ search load error:",
     "snippet": "❌ Search Load Error:"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-241",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "disclaimer",
+    "snippet": "disclaimer"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-383",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "privacy",
+    "snippet": "privacy"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-401",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "privacy policy",
+    "snippet": "Privacy Policy"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-432",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "linking",
+    "snippet": "linking"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-450",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "linking policy",
+    "snippet": "Linking Policy"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-481",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "copyright",
+    "snippet": "copyright"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-501",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "copyright policy",
+    "snippet": "Copyright Policy"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-534",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "legal",
+    "snippet": "legal"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-550",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "legal notice",
+    "snippet": "Legal Notice"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-973",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": "= offsettop && scrollposition",
+    "snippet": "= offsetTop && scrollPosition"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-2241",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": ",\r\n                height:",
+    "snippet": ",\r\n                height:"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-3286",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": ",\r\n                        \r\n                        fontweight: activesection === sec.id ?",
+    "snippet": ",\r\n                        \r\n                        fontWeight: activ..."
+  },
+  {
+    "uid": "idx-TermsOfUse.js-4120",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": ", position:",
+    "snippet": ", position:"
+  },
+  {
+    "uid": "idx-TermsOfUse.js-4441",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": ">this portal is designed, developed and hosted by official website of government of puducherry. though all efforts have been made to ensure the accuracy and currency of the content on this portal, the same should not be construed as a statement of law or used for any legal purposes. users are advised to verify/check any information with the relevant government department(s) and/or other source(s), and to obtain any appropriate professional advice before acting on the information provided in the portal.</p>\r\n                </div>\r\n\r\n                <div id=",
+    "snippet": ">This Portal is designed, developed and hosted by official website of ..."
+  },
+  {
+    "uid": "idx-TermsOfUse.js-6635",
+    "id": "disclaimer",
+    "path": "/utilities",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "DISCLAIMER",
+    "content": ">links to official website of government of puducherry website by other websites we do not object to you linking directly to the information that is hosted on this portal and no prior permission is required for the same. however, we would like you to inform us about any links provided to this portal so that you can be informed of any changes or updations therein. also, we do not permit our pages to be loaded into frames on your site. the pages belonging to this portal must load into a newly opened browser window of the user. links to external websites/portals at many places in this portal, you shall find links to other websites/portals. this links have been placed for your convenience. official website of government of puducherry is not responsible for the contents and reliability of the linked websites and does not necessarily endorse the views expressed in them. mere presence of the link or its listing on this portal should not be assumed as endorsement of any kind. we cannot guarantee that these links will work all the time and we have no control over availability of linked pages.</p>\r\n                </div>\r\n\r\n                <div id=",
+    "snippet": ">Links to official website of Government of Puducherry website by othe..."
   }
 ]
