@@ -78,7 +78,7 @@ const TermsOfUse = () => {
                         
                         // Gradient highlight remains dynamic
                         background: activeSection === sec.id 
-                          ? 'linear-gradient(90deg, #1a237e, #7986cb)' 
+                          ? 'linear-gradient(90deg, #0730f8, #0bb5f879)' 
                           : 'transparent',
                         
                         fontWeight: activeSection === sec.id ? '700' : '400',
