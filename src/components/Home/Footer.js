@@ -134,7 +134,7 @@ const Footer = () => {
           </Row>
 
           <hr className="mt-5 mb-4 opacity-25" />
-          <div className="text-center small opacity-75 pb-4 mb-0">© Designed by SV (Prototype)</div>
+          <div className="text-center small opacity-75 pb-4 mb-0">© Designed & Developed by Puducherry e-Governance Society, Directorate of Information Technology, Government of Puducherry</div>
         </Container>
       </div>
     </footer>
