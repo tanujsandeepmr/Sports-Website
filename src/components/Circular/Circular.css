@@ -1,0 +1,480 @@
+/* --- Overall Page Styling --- */
+.circular-page {
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Ensure full-width alignment */
+.tenders-filter-wrapper {
+    width: 90%;
+    margin-left: 90px;
+    margin-bottom: 20px;
+}
+
+.full-width-ribbon {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.tenders-filter-container-pro {
+    background: #eef2f7;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-right: 20px;
+    min-height: 90px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    overflow: visible;
+}
+
+/* Enhanced Spacing for the Ribbon */
+.filter-ribbon {
+    background: #1e4f94;
+    color: white;
+    padding: 15px 40px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 8px 0 0 8px;
+    margin-right: 50px;
+    min-width: 320px;
+    white-space: nowrap;
+}
+
+.filter-ribbon::after {
+    content: "";
+    position: absolute;
+    right: -30px;
+    top: 0;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 30px solid #1e4f94;
+}
+
+/* --- Input & Action Area --- */
+.filter-content-area {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filter-input-wrapper {
+    display: flex;
+    gap: 20px;
+}
+
+.filter-field-pro {
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-field-pro label {
+    font-size: 0.7rem;
+    color: #555;
+    margin-bottom: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* --- Date Input Container & Icon --- */
+.date-input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background: white;
+    border: 1px solid #c8ced3;
+    border-radius: 4px;
+    padding-right: 8px;
+    margin-top: 5px;
+    transition: border-color 0.2s;
+}
+
+.date-input-container:focus-within {
+    border-color: #1e4f94;
+}
+
+.date-input-container input[type="text"] {
+    border: none !important;
+    padding: 8px 12px;
+    background: transparent;
+    color: #333;
+    font-weight: 600;
+    width: 130px;
+    outline: none;
+}
+
+.calendar-trigger {
+    background: transparent;
+    border: none;
+    color: #1e4f94;
+    cursor: pointer;
+    font-size: 1.1rem;
+    padding: 2px 5px;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.calendar-trigger:hover {
+    color: #ffb300;
+}
+
+/* Hidden Native Picker */
+.hidden-picker {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    width: 0;
+    height: 0;
+}
+
+/* --- Stats & Apply Button Group --- */
+.filter-stats-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.items-count-indicator {
+    font-size: 0.8rem;
+    color: #1e4f94;
+    background: rgba(30, 79, 148, 0.1);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: 600;
+    border: 1px solid rgba(30, 79, 148, 0.2);
+}
+
+.pro-apply-btn-yellow {
+    background: #ffb300;
+    color: #1a237e;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    font-weight: 800;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.pro-apply-btn-yellow:hover {
+    background: #ffa000;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.pro-reset-link {
+    background: none;
+    border: none;
+    color: #d32f2f;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.pro-reset-link:hover {
+    color: #b71c1c;
+    text-decoration: underline;
+}
+
+/* --- Table Container --- */
+.tenders-table-container {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.tenders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tenders-table th {
+    background: #1a237e !important;
+    color: #fff !important;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    padding: 18px 15px !important;
+    text-align: left;
+}
+
+.tenders-table td {
+    padding: 15px;
+    color: #333 !important;
+    vertical-align: middle;
+    border-bottom: 1px solid #eee;
+}
+
+/* --- S.No Column --- */
+.serial-col {
+    color: #1a237e !important;
+    font-weight: 900 !important;
+    background: rgba(0, 0, 0, 0.04) !important;
+    text-align: center !important;
+    width: 70px;
+    font-size: 1rem;
+}
+
+.pro-row {
+    transition: background-color 0.2s;
+}
+
+.pro-row:hover {
+    background-color: rgba(26, 35, 126, 0.04) !important;
+}
+
+.title-col {
+    color: #1e4f94;
+    font-weight: 700 !important;
+}
+
+.desc-col {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.4;
+}
+
+/* --- Category Badges --- */
+.category-box {
+    padding: 6px 12px;
+    border-radius: 4px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-align: center;
+    display: inline-block;
+    min-width: 95px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.badge-event {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.badge-tender {
+    background: #cce5ff;
+    color: #004085;
+    border: 1px solid #b8daff;
+}
+
+.badge-notice {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.badge-training {
+    background: #e2d9f3;
+    color: #512da8;
+    border: 1px solid #d1c4e9;
+}
+
+.badge-default {
+    background: #e2e3e5;
+    color: #383d41;
+    border: 1px solid #d6d8db;
+}
+
+/* --- View Button --- */
+.pro-view-btn {
+    background: #ffb300;
+    color: #1a237e;
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    font-size: 1.1rem;
+}
+
+.pro-view-btn:hover {
+    background: #1a237e;
+    color: #fff;
+    transform: scale(1.1);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* --- Pagination --- */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 25px;
+}
+
+.pagination-btn {
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    background: white;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.2s;
+    font-weight: 600;
+}
+
+.pagination-btn.active {
+    background: #1e4f94;
+    color: white;
+    border-color: #1e4f94;
+}
+
+.pagination-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+  /* --- 1. THEME VARIABLES (LIGHT MODE DEFAULT) --- */
+:root {
+    --page-gradient: linear-gradient(360deg, #cdf096 0%, #bbd3fc 100%);
+    
+    --bg-container: rgba(238, 242, 247, 0.85); 
+    --bg-table-card: rgba(255, 255, 255, 0.95);
+    --bg-pagination: white;
+    --bg-input: white;
+    --bg-serial: rgba(0, 0, 0, 0.04);
+
+    --text-main: #333333;
+    --text-title: #1e4f94;
+    --text-muted: #666666;
+    --text-label: #555555;
+    --text-serial: #1a237e;
+
+    --border-color: #c8ced3;
+    --shadow: rgba(0, 0, 0, 0.1);
+}
+
+/* --- 2. THEME VARIABLES (DARK MODE TOGGLE) --- */
+[data-theme='dark'], .dark-theme, .night-mode {
+    --page-gradient: linear-gradient(360deg, #012d96d5 0%, #1e293b 100%);
+
+    --bg-container: rgba(28, 34, 48, 0.9);
+    --bg-table-card: #161b2a;
+    --bg-pagination: #121212;
+    --bg-input: #1c2230;
+    --bg-serial: #1c2230;
+
+    --text-main: #ffffff; 
+    --text-title: #ffb300; 
+    --text-muted: #abb2bf;
+    --text-label: #abb2bf;
+    --text-serial: #ffb300; 
+
+    --border-color: #2d3446;
+    --shadow: rgba(0, 0, 0, 0.5);
+}
+
+/* --- 3. CORE STYLES --- */
+.circular-page {
+    padding: 40px 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    background: var(--page-gradient);
+    background-attachment: fixed; 
+    
+    color: var(--text-main);
+    transition: all 0.4s ease;
+    min-height: 90vh;
+}
+
+.tenders-filter-container-pro {
+    background: var(--bg-container);
+    backdrop-filter: blur(10px); 
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-right: 20px;
+    min-height: 90px;
+    box-shadow: 0 8px 32px var(--shadow);
+    overflow: visible;
+}
+
+.filter-ribbon {
+    background: #1e4f94; 
+    color: white;
+    padding: 15px 40px;
+    font-weight: 700;
+    font-size: 1.2rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 8px 0 0 8px;
+    margin-right: 50px;
+    min-width: 320px;
+}
+
+.filter-ribbon::after {
+    content: "";
+    position: absolute;
+    right: -30px; top: 0;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 30px solid #1e4f94;
+}
+
+/* --- TABLE SECTION --- */
+.tenders-table-container {
+    background: var(--bg-table-card);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px var(--shadow);
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+.tenders-table td {
+    padding: 18px 15px;
+    color: var(--text-main) !important;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.serial-col {
+    color: var(--text-serial) !important;
+    font-weight: 900 !important;
+    background: var(--bg-serial) !important;
+    text-align: center !important;
+    width: 70px;
+}
+
+/* --- PAGINATION SECTION --- */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 25px;
+    background-color: var(--bg-pagination);
+    border-top: 1px solid var(--border-color);
+}
+
+.pagination-btn {
+    padding: 8px 16px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-input);
+    color: var(--text-main);
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 700;
+}
+
+.pagination-btn.active {
+    background: #ffb300 !important;
+    color: #1a237e !important;
+    border-color: #ffb300 !important;
+}

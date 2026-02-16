@@ -205,7 +205,7 @@ main.content-wrapper {
 }
 
 .custom-faq-accordion .accordion-button::after {
-  filter: invert(1) sepia(100%) saturate(1000%) hue-rotate(10deg); /* Makes arrow gold */
+  filter: invert(1) sepia(100%) saturate(1000%) hue-rotate(10deg); 
 }
 
 .custom-faq-accordion .accordion-item {
@@ -213,7 +213,7 @@ main.content-wrapper {
   border: none;
 }
 
-/* CScrollbar for the FAQ Glass Box */
+/* Scrollbar for the FAQ Glass Box */
 .custom-scrollbar::-webkit-scrollbar {
   width: 6px;
 }

@@ -5,6 +5,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import './App.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 
+
 import { loadSearchIndex } from './components/Utilities/SearchData';
 
 // Layout Components
@@ -24,6 +25,11 @@ import HyperlinkPolicy from './components/Utilities/HyperlinkPolicy';
 import PrivacyPolicy from './components/Utilities/PrivacyPolicy';
 import TermsOfUse from './components/Utilities/TermsOfUse';
 import Disclaimer from './components/Utilities/Disclaimer';
+import Circular from './components/Circular/Circular';
+import KaraikalInfra from './components/Infrastructure/KaraikalInfra';
+import PuducherryInfra from './components/Infrastructure/PuducherryInfra';
+import PuducherryInfra1 from './components/Infrastructure/PuducherryInfra1';
+import KaraikalStadium from './components/Infrastructure/Karaikal_Stadium_pg';
 
 
 function ScrollToTop() {
@@ -52,6 +58,11 @@ function AnimatedRoutes() {
         <Route path="/terms" element={<TermsOfUse />} />
         <Route path="/disclaimer" element={<Disclaimer />} />
         <Route path="/about" element={<Navigate to="/about-us" replace />} />
+        <Route path="/circulars" element={<Circular />} />
+        <Route path="/puducherry" element={<PuducherryInfra />} />
+        <Route path="/infrastructure/puducherry/:stadiumId" element={<PuducherryInfra1 />} />
+        <Route path="/karaikal" element={<KaraikalInfra />} />
+        <Route path="/infrastructure/karaikal-stadium" element={<KaraikalStadium />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

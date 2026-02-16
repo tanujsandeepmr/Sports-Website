@@ -4,6 +4,7 @@ import AboutUs from './AboutUs';
 import OurMinistry from './OurMinistry'; 
 import Events from './Events';
 import Services from './services'; 
+import StatsCounter from "./StatsCounter";
 import Infrastructure from './Infrastructure';
 import PhotoGallery from './PhotoGallery';
 
@@ -16,6 +17,7 @@ const Home = () => {
       <OurMinistry />
       <Events />
       <Services />
+      <StatsCounter />
       <Infrastructure />
       <PhotoGallery />
     </main>

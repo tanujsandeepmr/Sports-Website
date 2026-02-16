@@ -1,0 +1,137 @@
+/* STADIUM DETAILS PAGE STYLES */
+.stadium-details-page {
+    background-color: var(--infra-bg);
+    min-height: 100vh;
+    padding-top: 50px;
+    color: var(--infra-text-main);
+}
+
+.stadium-hero {
+    padding: 60px 0;
+    position: relative;
+}
+
+/* Professional Hero Image Styling */
+.hero-image-wrapper {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+.hero-image-wrapper img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.image-accent-glow {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(45deg, var(--infra-accent), transparent);
+    opacity: 0.2;
+}
+
+/* Info Side Styling */
+.location-tag {
+    color: var(--infra-accent);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.9rem;
+}
+
+.stadium-info-card h1 span {
+    color: var(--infra-accent);
+}
+
+.description-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--infra-text-muted);
+    margin: 20px 0;
+}
+
+/* Unique Spec Design */
+.stadium-specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(var(--infra-accent-rgb), 0.05);
+    border-left: 5px solid var(--infra-accent);
+    border-radius: 10px;
+}
+
+.spec-item .label {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--infra-text-muted);
+}
+
+.spec-item .value {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--infra-text-main);
+}
+
+.map-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--infra-accent);
+    color: white !important;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.map-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(var(--infra-accent-rgb), 0.3);
+}
+
+/* Gallery Section */
+.gallery-preview-section {
+    padding: 80px 0;
+    background: var(--infra-card-bg);
+}
+
+.section-title {
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+
+.accent-line {
+    width: 60px;
+    height: 5px;
+    background: var(--infra-accent);
+}
+
+.preview-img-card {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 250px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.preview-img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.view-more-btn {
+    border: 2px solid var(--infra-accent);
+    color: var(--infra-accent);
+    font-weight: 800;
+    border-radius: 50px;
+    padding: 10px 25px;
+}
+
+.view-more-btn:hover {
+    background: var(--infra-accent);
+    color: white;
+}

@@ -13,29 +13,40 @@ const Footer = () => {
 
   useEffect(() => {
     const fetchGlobalCount = async () => {
-      const hasCounted = sessionStorage.getItem('global_session_counted');
-      try {
-        const proxy = "https://api.allorigins.win/get?url=";
-        const targetUrl = !hasCounted 
-          ? `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count/up`
-          : `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count`;
+  const hasCounted = sessionStorage.getItem('global_session_counted');
+  
+  try {
+    // 1. We call the API directly (No proxy needed for counterapi.dev)
+    const targetUrl = !hasCounted 
+      ? `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count/up`
+      : `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count`;
 
-        const response = await fetch(`${proxy}${encodeURIComponent(targetUrl)}`);
-        const data = await response.json();
-        const result = JSON.parse(data.contents);
+    const response = await fetch(targetUrl);
+    
+    if (!response.ok) throw new Error('API Response not OK');
 
-        if (result && typeof result.count === 'number') {
-          const newCount = result.count;
-          setVisitorCount(newCount);
-          localStorage.setItem('cached_visitor_count', newCount.toString());
-          if (!hasCounted) {
-            sessionStorage.setItem('global_session_counted', 'true');
-          }
-        }
-      } catch (error) {
-        console.error("Counter Error:", error);
+    const data = await response.json();
+
+    // 2. Check if the count exists in the returned JSON
+    if (data && typeof data.count === 'number') {
+      const newCount = data.count;
+      setVisitorCount(newCount);
+      
+      // Cache the count
+      localStorage.setItem('cached_visitor_count', newCount.toString());
+      
+      if (!hasCounted) {
+        sessionStorage.setItem('global_session_counted', 'true');
       }
-    };
+    }
+  } catch (error) {
+    console.error("Counter Error:", error);
+    
+    // 3. Fallback: Show cached count or 0 if API is down so UI doesn't break
+    const cached = localStorage.getItem('cached_visitor_count');
+    setVisitorCount(cached ? parseInt(cached) : '---');
+  }
+};
     fetchGlobalCount();
   }, []);
 

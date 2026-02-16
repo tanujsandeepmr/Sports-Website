@@ -21,7 +21,6 @@ const CopyrightPolicy = () => {
       <Container>
         <Row className="justify-content-center">
           <Col lg={9} xl={8}>
-            {/* Minimal Glass Container */}
             <div 
               className="p-4 p-md-5 rounded-4 shadow-lg" 
               style={{ 
@@ -31,7 +30,6 @@ const CopyrightPolicy = () => {
                 color: '#fff' 
               }}
             >
-              {/* Header */}
               <div className="mb-5 border-bottom pb-4" style={{ borderColor: 'rgba(255, 179, 0, 0.3)' }}>
                 <div className="mb-2">
                    <h1 className="fw-bold mb-0" style={{ color: '#ffb300', letterSpacing: '-0.5px' }}>
@@ -42,8 +40,6 @@ const CopyrightPolicy = () => {
                   Directorate of Sports and Youth Affairs
                 </p>
               </div>
-
-              {/* Policy Content */}
               <div className="policy-content" style={{ fontSize: '1.05rem', lineHeight: '1.8' }}>
                 <p className="mb-0">
                   The contents of this website may not be reproduced partially or fully, without due permission from Government of Puducherry. If referred to as a part of another publication, the source must be appropriately acknowledged. The contents of this website cannot be used in any misleading or objectionable context.
