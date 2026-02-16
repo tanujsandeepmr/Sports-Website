@@ -30,6 +30,8 @@ import KaraikalInfra from './components/Infrastructure/KaraikalInfra';
 import PuducherryInfra from './components/Infrastructure/PuducherryInfra';
 import PuducherryInfra1 from './components/Infrastructure/PuducherryInfra1';
 import KaraikalStadium from './components/Infrastructure/Karaikal_Stadium_pg';
+import MaheInfra from './components/Infrastructure/MaheInfra';
+import Mahe_Stadium from './components/Infrastructure/Mahe_Stadium';
 
 
 function ScrollToTop() {
@@ -63,6 +65,8 @@ function AnimatedRoutes() {
         <Route path="/infrastructure/puducherry/:stadiumId" element={<PuducherryInfra1 />} />
         <Route path="/karaikal" element={<KaraikalInfra />} />
         <Route path="/infrastructure/karaikal-stadium" element={<KaraikalStadium />} />
+        <Route path="/infrastructure/mahe" element={<MaheInfra />} />
+        <Route path="/infrastructure/mahe/:stadiumId" element={<Mahe_Stadium />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

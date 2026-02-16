@@ -347,7 +347,7 @@ const Header = ({ onSearch }) => {
                 <div className="position-relative" onMouseEnter={() => setShowPuducherry(true)} onMouseLeave={() => setShowPuducherry(false)}>
                 <NavDropdown.Item as={Link} to="/puducherry" onClick={handleClose}>Puducherry</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/karaikal" onClick={handleClose}>Karaikal</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('mahe')}>Mahe</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/infrastructure/mahe" onClick={handleClose}>Mahe</NavDropdown.Item>
                 <NavDropdown.Item onClick={() => handleSectionClick('yanam')}>Yanam</NavDropdown.Item>
                 </div>
               </NavDropdown>

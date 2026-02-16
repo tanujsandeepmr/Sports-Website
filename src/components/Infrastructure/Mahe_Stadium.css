@@ -1,0 +1,172 @@
+/* 1. THEME VARIABLES (Must be at the top) */
+:root {
+    --infra-bg: #ffffff;
+    --infra-card-bg: #f8fafc;
+    --infra-text-main: #1e293b;
+    --infra-text-muted: #64748b;
+    --infra-accent: #1e4f94; 
+    --tag-bg: rgba(30, 79, 148, 0.1);
+    --tag-border: rgba(30, 79, 148, 0.2);
+}
+
+[data-theme='dark'] {
+    --infra-bg: #0f172a;
+    --infra-card-bg: #1e293b;
+    --infra-text-main: #ffffff;
+    --infra-text-muted: #cbd5e1;
+    --infra-accent: #ffb300; 
+    --tag-bg: rgba(255, 179, 0, 0.1);
+    --tag-border: rgba(255, 179, 0, 0.3);
+}
+
+/* 2. GLOBAL PAGE STYLES */
+.stadium-details-page {
+    background-color: var(--infra-bg);
+    min-height: 100vh;
+    padding-top: 50px;
+    color: var(--infra-text-main);
+    transition: background-color 0.3s ease;
+}
+
+.stadium-hero {
+    padding: 60px 0;
+}
+
+/* 3. THE LOCATION TAG (Cleaned & Forced) */
+.location-tag {
+    display: inline-flex !important;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-weight: 700 !important;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 0.85rem;
+    margin-bottom: 15px;
+    
+    /* Variable-driven colors */
+    background: var(--tag-bg) !important;
+    color: var(--infra-accent) !important; 
+    border: 1px solid var(--tag-border) !important;
+    transition: all 0.3s ease;
+}
+
+/* Force the icon and any nested text to inherit the color */
+.location-tag i, 
+.location-tag span {
+    color: inherit !important;
+    opacity: 1 !important;
+}
+
+/* 4. CONTENT STYLING */
+.hero-image-wrapper {
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+}
+
+.hero-image-wrapper img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+.stadium-info-card h1 span {
+    color: var(--infra-accent);
+}
+
+.description-text {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--infra-text-muted);
+    margin: 20px 0;
+}
+
+/* 5. SPECS & BUTTONS */
+.stadium-specs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 30px;
+    padding: 20px;
+    background: var(--tag-bg);
+    border-left: 5px solid var(--infra-accent);
+    border-radius: 10px;
+}
+
+.spec-item .label {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--infra-text-muted);
+}
+
+.spec-item .value {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--infra-text-main);
+}
+
+.map-btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--infra-accent);
+    color: white !important;
+    border-radius: 50px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.map-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* 6. GALLERY PREVIEW */
+.gallery-preview-section {
+    padding: 80px 0;
+    background: var(--infra-bg);
+    border-top: 1px solid var(--tag-border);
+}
+
+.section-title {
+    font-weight: 900;
+    font-size: 2.5rem;
+}
+
+.accent-line {
+    width: 60px;
+    height: 5px;
+    background: var(--infra-accent);
+    margin-top: 5px;
+}
+
+.preview-img-card {
+    border-radius: 20px;
+    overflow: hidden;
+    height: 250px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.preview-img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.view-more-btn {
+    border: 2px solid var(--infra-accent);
+    color: var(--infra-accent);
+    font-weight: 800;
+    border-radius: 50px;
+    padding: 10px 25px;
+    transition: 0.3s;
+}
+
+.view-more-btn:hover {
+    background: var(--infra-accent);
+    color: white !important;
+}
