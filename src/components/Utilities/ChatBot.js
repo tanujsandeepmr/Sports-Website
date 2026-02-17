@@ -24,7 +24,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
   const navigate = useNavigate();
   const location = useLocation();
 
-  // --- POP CLOUD LOGIC (30s interval, 5s visibility) ---
+  // --- POP CLOUD LOGIC ---
   useEffect(() => {
     if (isOpen) {
       setShowTooltip(false);
@@ -107,15 +107,11 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     chatEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
-  // --- BOT LOGIC (Intent-Based Priority) ---
   const generateBotResponse = useCallback(async (query) => {
     const cleanInput = query.toLowerCase().trim();
-
-    // 1. Check Personality FIRST (Social triggers like Hi/Bye)
     const personalityReply = getPersonalityResponse(cleanInput);
     if (personalityReply) return { role: 'bot', text: personalityReply };
 
-    // 2. Process search if not a social trigger
     const fillers = [
       'need help finding about', 'help me to find', 'help me find', 'looking for', 
       'tell me about', 'show me', 'where is', 'i want to see', 'find', 'search', 
@@ -147,41 +143,18 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
             `Hole-in-one! ⛳ Found ${uniqueMatches.length} result(s):`
           ];
 
-          const fuzzyPhrases = [
-            `Close call! 🚩 No exact match for "${searchTerms}", but check these replays:`,
-            `Reviewing the replay... 📺 I found these similar results for "${searchTerms}":`,
-            `Photo finish! 📸 No direct hit, but these are close in the standings:`,
-            `Outside edge! 🏏 No direct hit for "${searchTerms}", but try these:`
-          ];
-
           const responseText = isFuzzy 
-            ? fuzzyPhrases[Math.floor(Math.random() * fuzzyPhrases.length)]
+            ? `Close call! 🚩 No exact match for "${searchTerms}", but check these replays:`
             : successPhrases[Math.floor(Math.random() * successPhrases.length)];
 
-          return { 
-            role: 'bot', 
-            text: responseText,
-            actions: uniqueMatches 
-          };
+          return { role: 'bot', text: responseText, actions: uniqueMatches };
         }
-      } catch (error) {
-        console.error("Search error", error);
-      }
+      } catch (error) { console.error("Search error", error); }
     }
-
-    // 3. FAIL PHRASES
-    const failPhrases = [
-      `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}".`,
-      `Clean Bowled! 🏏 I couldn't find anything matching that query.`,
-      `Double Fault! 🎾 No sections found for "${searchTerms || cleanInput}".`,
-      `Shot clock violation! 🏀 No matches found this time.`,
-      `Red Card! 🟥 I couldn't find any data for that keyword.`,
-      `Offside! 🏁 No sections match "${searchTerms || cleanInput}" in my playbook.`
-    ];
 
     return { 
       role: 'bot', 
-      text: `${failPhrases[Math.floor(Math.random() * failPhrases.length)]} Please type a simple keyword like 'Events' or 'Stadium'.` 
+      text: `Swing and a miss! ⚾ No results for "${searchTerms || cleanInput}". Please try a simple keyword like 'Stadium'.` 
     };
   }, []);
 
@@ -222,9 +195,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
     processExternalSearch();
   }, [externalQuery, resetExternalQuery, generateBotResponse]);
 
-  useEffect(() => {
-    scrollToBottom();
-  }, [messages, isTyping]);
+  useEffect(() => { scrollToBottom(); }, [messages, isTyping]);
 
   const handleSendMessage = async (e) => {
     e.preventDefault();
@@ -248,16 +219,12 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
 
   return (
     <div className="search-bot-container">
-  <div className={`bot-tooltip ${showTooltip && !isOpen ? 'visible' : ''}`}>
-    <span className="wave-emoji">👋</span> Need help finding something?
-    <div className="tooltip-arrow"></div>
-  </div>
+      <div className={`bot-tooltip ${showTooltip && !isOpen ? 'visible' : ''}`}>
+        <span className="wave-emoji">👋</span> Need help finding something?
+        <div className="tooltip-arrow"></div>
+      </div>
 
-  <button className="bot-launcher" onClick={() => {
-    setIsOpen(!isOpen);
-    setShowTooltip(false);
-  }}>
-    
+      <button className="bot-launcher" onClick={() => { setIsOpen(!isOpen); setShowTooltip(false); }}>
         <i className={`bi ${isOpen ? 'bi-x-lg' : 'bi-robot'}`}></i>
       </button>
 
@@ -276,7 +243,6 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
             </div>
             <button className="clear-chat-btn" onClick={clearChat} title="Reset Conversation">
                 <i className="bi bi-trash-fill"></i>
-                <span className="btn-glow"></span>
             </button>
           </div>
           
@@ -288,13 +254,16 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
                   <div className="bot-actions-list mt-2">
                     {msg.actions.map((action, idx) => (
                       <button key={idx} className="btn-go w-100" onClick={() => handleActionClick(action)}>
-                        <div className="d-flex flex-column text-start">
-                          <span className="fw-bold">{action.title}</span>
-                          <span className="location-tag">
-                              Location: {getPageName(action.path)}
-                          </span>
+                        <div className="action-content-wrapper">
+                          <span className="action-title-text">{action.title}</span>
+                          <div className="location-pill-badge">
+                            <i className="bi bi-geo-alt-fill me-1"></i>
+                            {getPageName(action.path)}
+                          </div>
                         </div>
-                        <i className="bi bi-chevron-right"></i>
+                        <div className="action-arrow-icon">
+                          <i className="bi bi-chevron-right"></i>
+                        </div>
                       </button>
                     ))}
                   </div>
@@ -304,14 +273,11 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
             
             {isTyping && (
               <div className="message-bubble bot typing">
-                <div className="typing-dots">
-                    <span></span><span></span><span></span>
-                </div>
+                <div className="typing-dots"><span></span><span></span><span></span></div>
               </div>
             )}
             
             <div ref={chatEndRef} />
-
             {showScrollBtn && (
                 <button className="scroll-to-bottom-btn" onClick={scrollToBottom}>
                     <i className="bi bi-arrow-down"></i>
@@ -323,7 +289,7 @@ const SearchBot = ({ externalQuery, resetExternalQuery }) => {
             <input 
               value={input} 
               onChange={(e) => setInput(e.target.value)} 
-              placeholder="Keyword only (e.g. Stadium, Events)..." 
+              placeholder="Keyword (e.g. Stadium)..." 
             />            
             <button type="submit" className="send-btn" disabled={!input.trim() || isTyping}>
               <i className="bi bi-send-fill"></i>

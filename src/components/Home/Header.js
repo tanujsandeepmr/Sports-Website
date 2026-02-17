@@ -357,8 +357,13 @@ const Header = ({ onSearch }) => {
                 <NavDropdown.Item onClick={() => handleSectionClick('gallery')}>Gallery</NavDropdown.Item>
               </NavDropdown>
 
-              <Nav.Link onClick={() => handleSectionClick('calendar')} className="nav-link px-2 d-flex align-items-center gap-1">
-                Events <span className="events-badge">NEW</span>
+              <Nav.Link 
+                as={Link} 
+                to="/events" 
+                className="nav-link px-2 d-flex align-items-center gap-1 nav-link-events-featured"
+                >Events 
+                <span className="events-badge">NEW</span>
+                <span className="pulse-dot"></span>
               </Nav.Link>
             </div>
 
@@ -377,7 +382,7 @@ const Header = ({ onSearch }) => {
                 <i className="bi bi-grid-fill fs-5"></i>
               </div>
 
-              {/* COMPACT FLOATING DROPDOWN WITH PREMIUM DESIGN */}
+              {/* FLOATING DROPDOWN */}
               <AnimatePresence>
                 {isSearchOpen && (
                   <motion.div 

@@ -1,4 +1,4 @@
-/* 1. THEME VARIABLES (Must be at the top) */
+/* 1. THEME VARIABLES */
 :root {
     --infra-bg: #ffffff;
     --infra-card-bg: #f8fafc;
@@ -23,7 +23,7 @@
 .stadium-details-page {
     background-color: var(--infra-bg);
     min-height: 100vh;
-    padding-top: 50px;
+    padding-top: 0px;
     color: var(--infra-text-main);
     transition: background-color 0.3s ease;
 }
@@ -32,7 +32,7 @@
     padding: 60px 0;
 }
 
-/* 3. THE LOCATION TAG (Cleaned & Forced) */
+/* 3. THE LOCATION TAG */
 .location-tag {
     display: inline-flex !important;
     align-items: center;
@@ -45,14 +45,12 @@
     font-size: 0.85rem;
     margin-bottom: 15px;
     
-    /* Variable-driven colors */
     background: var(--tag-bg) !important;
     color: var(--infra-accent) !important; 
     border: 1px solid var(--tag-border) !important;
     transition: all 0.3s ease;
 }
 
-/* Force the icon and any nested text to inherit the color */
 .location-tag i, 
 .location-tag span {
     color: inherit !important;
@@ -145,10 +143,12 @@
 }
 
 .preview-img-card {
+    position: relative;
     border-radius: 20px;
     overflow: hidden;
     height: 250px;
     box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
 }
 
 .preview-img-card img {
@@ -157,6 +157,154 @@
     object-fit: cover;
 }
 
+
+/* 7. SPORTS DNA RIBBON DESIGN */
+.sports-dna-ribbon {
+    padding: 30px 0;
+    margin-top: -40px; 
+    position: relative;
+    z-index: 5;
+}
+
+.ribbon-wrapper {
+    background: var(--infra-card-bg);
+    border-radius: 40px;
+    padding: 35px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid var(--tag-border);
+    transition: all 0.4s ease;
+}
+
+.ribbon-text h4 { font-weight: 900; font-size: 1.6rem; margin: 0; }
+.ribbon-text h4 span { color: var(--infra-accent); }
+.ribbon-text p { margin: 0; opacity: 0.7; font-size: 0.9rem; color: var(--infra-text-muted); }
+
+.sports-icons-row { 
+    display: flex; 
+    gap: 30px; 
+    flex-wrap: wrap;
+}
+
+/* 8. SQUIRCLE ICON LOGIC */
+.sport-squircle-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.squircle-icon-container {
+    width: 75px;
+    height: 75px;
+    background: var(--infra-bg);
+    border-radius: 22px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.2rem;
+    color: var(--sport-accent);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    border: 2px solid transparent;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.sport-squircle-card:hover .squircle-icon-container {
+    background: var(--sport-accent);
+    color: #ffffff !important;
+    transform: rotate(-5deg) translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.sport-name {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--infra-text-main);
+}
+
+/* 9. GALLERY INTERACTIVE OVERLAY */
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 79, 148, 0.5); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.3s;
+    color: white;
+    font-size: 2rem;
+}
+
+[data-theme='dark'] .gallery-overlay {
+    background: rgba(255, 179, 0, 0.4); 
+}
+
+.preview-img-card:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* 10. LIGHTBOX CUSTOMS */
+.lightbox-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 15, 30, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    cursor: zoom-out; 
+}
+
+/* Close Button Positioning and Styling */
+.close-lightbox {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    border: none;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    color: white !important; 
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 10001; 
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.close-lightbox i {
+    color: white !important;
+    -webkit-text-stroke: 1px white;
+}
+
+/* Styling for the Hint text */
+.lightbox-back-hint {
+    position: absolute;
+    bottom: 30px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.lightbox-img {
+    z-index: 10000;
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 20px;
+    cursor: default; 
+}
+
+/* 11. BUTTON REFINEMENTS */
 .view-more-btn {
     border: 2px solid var(--infra-accent);
     color: var(--infra-accent);

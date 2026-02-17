@@ -6,6 +6,7 @@ import './App.css';
 import 'bootstrap-icons/font/bootstrap-icons.css';
 
 
+
 import { loadSearchIndex } from './components/Utilities/SearchData';
 
 // Layout Components
@@ -32,6 +33,7 @@ import PuducherryInfra1 from './components/Infrastructure/PuducherryInfra1';
 import KaraikalStadium from './components/Infrastructure/Karaikal_Stadium_pg';
 import MaheInfra from './components/Infrastructure/MaheInfra';
 import Mahe_Stadium from './components/Infrastructure/Mahe_Stadium';
+import EventsPage from './components/Events/EventsPage';
 
 
 function ScrollToTop() {
@@ -67,6 +69,7 @@ function AnimatedRoutes() {
         <Route path="/infrastructure/karaikal-stadium" element={<KaraikalStadium />} />
         <Route path="/infrastructure/mahe" element={<MaheInfra />} />
         <Route path="/infrastructure/mahe/:stadiumId" element={<Mahe_Stadium />} />
+        <Route path="/events" element={<EventsPage />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

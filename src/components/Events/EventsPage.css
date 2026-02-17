@@ -1,0 +1,356 @@
+/* ==========================================================================
+   1. CORE PAGE STYLES & DYNAMIC BACKGROUND
+   ========================================================================== */
+.events-page-landscape {
+    background: #f8faff;
+    min-height: 100vh;
+    padding-bottom: 50px;
+    padding-top: 0 !important; 
+    overflow-x: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    transition: background-color 1.2s ease;
+}
+
+/* ==========================================================================
+   2. COMPACT HERO SECTION
+   ========================================================================== */
+.events-hero-landscape {
+    height: 300px; 
+    background: url('https://images.unsplash.com/photo-1517649763962-0c623066013b?q=80&w=2070') center/cover;
+    display: flex;
+    align-items: center;
+    position: relative;
+    color: white;
+    margin-top: 0 !important;
+}
+
+.hero-overlay-landscape {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(26, 35, 126, 0.9), rgba(30, 79, 148, 0.7));
+}
+
+.gov-label-landscape {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #ffb300;
+}
+
+.main-event-title-landscape {
+    font-size: 3.5rem;
+    font-weight: 900;
+    margin: 10px 0;
+}
+
+.main-event-title-landscape span {
+    color: transparent;
+    -webkit-text-stroke: 1.5px #ffb300;
+}
+
+/* ==========================================================================
+   3. HORIZONTAL ICON BAR 
+   ========================================================================== */
+.horizontal-nav-bar {
+    background: white;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf2f7;
+    position: sticky;
+    top: 0px; 
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.horizontal-scroll-track {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+}
+
+.nav-item-box {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    min-width: 60px;
+    transition: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    opacity: 0.5;
+}
+
+.nav-item-box.active {
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.nav-icon-wrapper {
+    width: 48px; 
+    height: 48px;
+    border-radius: 12px;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    color: #1a237e;
+    margin-bottom: 5px;
+    border: 2px solid transparent;
+}
+
+.nav-item-box.active .nav-icon-wrapper {
+    border-color: var(--accent);
+    color: white;
+    background-color: var(--accent);
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+.nav-date-label {
+    font-size: 0.65rem;
+    font-weight: 800;
+    color: #64748b;
+    text-align: center;
+    white-space: nowrap;
+}
+
+/* ==========================================================================
+   4. STACKED REPORT CARD 
+   ========================================================================== */
+.landscape-content-section {
+    flex-grow: 1;
+    padding: 20px 0;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.landscape-report-card {
+    position: relative; 
+    z-index: 100;
+    max-width: 1150px;
+    min-height: 750px; 
+    margin: 0 auto;
+    background: white;
+    border-radius: 40px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column; 
+    border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.stacked-layout {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.top-image-strip {
+    display: flex;
+    height: 380px; 
+    width: 100%;
+    background: #000;
+}
+
+.strip-img-box {
+    flex: 1;
+    height: 100%;
+    overflow: hidden;
+    border-right: 2px solid #000;
+}
+
+.strip-img-box:last-child { border-right: none; }
+
+.strip-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s ease;
+}
+
+.strip-img-box img:hover { transform: scale(1.05); }
+
+.bottom-content-strip {
+    background: white;
+    padding: 40px 60px;
+    position: relative;
+    overflow: hidden;
+    flex-grow: 1;
+}
+
+.landscape-badge {
+    color: white;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.85rem;
+}
+
+.landscape-title {
+    font-size: 2.6rem;
+    font-weight: 900;
+    color: #1a237e;
+    margin: 15px 0 5px;
+}
+
+.landscape-subtitle {
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.landscape-divider {
+    width: 70px;
+    height: 5px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.landscape-cat-label {
+    font-size: 1rem;
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.landscape-description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: #475569;
+    max-width: 95%;
+}
+
+.meta-loc-text {
+    font-weight: 800;
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   5. CUSTOM ORBITAL CURSOR & HIT ZONES
+   ========================================================================== */
+.page-hit-zone {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 12%; 
+    z-index: 50; 
+    cursor: none; /* Hides standard cursor */
+}
+
+.left-edge { left: 0; }
+.right-edge { right: 0; }
+
+.custom-nav-cursor {
+    position: fixed;
+    width: 65px;
+    height: 65px;
+    pointer-events: none;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(-50%, -50%);
+}
+
+.cursor-ring {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 2px solid;
+    border-radius: 50%;
+    animation: cursorPulse 1.5s infinite ease-out;
+}
+
+@keyframes cursorPulse {
+    0% { transform: scale(1); opacity: 1; }
+    100% { transform: scale(1.6); opacity: 0; }
+}
+
+.cursor-arrow {
+    font-size: 2.2rem;
+    filter: drop-shadow(0 2px 5px rgba(0,0,0,0.2));
+}
+
+/* ==========================================================================
+   6. DECORATIONS (SILHOUETTES & WATERMARKS)
+   ========================================================================== */
+.bg-silhouette {
+    position: absolute;
+    font-size: 18rem;
+    opacity: 0.04;
+    color: var(--infra-accent);
+    z-index: -1;
+    pointer-events: none;
+}
+
+.bg-silhouette.left { top: 10%; left: 5%; color: #ff5722; }
+.bg-silhouette.right { bottom: 10%; right: 5%; color: #4caf50; }
+
+.landscape-watermark {
+    position: absolute;
+    bottom: -50px;
+    right: -50px;
+    font-size: 20rem;
+    opacity: 0.05;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}
+
+/* ==========================================================================
+   7. BOTTOM NAVIGATION
+   ========================================================================== */
+.bottom-points-nav {
+    padding: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.points-track {
+    display: flex;
+    gap: 12px;
+}
+
+.point-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.point-dot.active { transform: scale(1.5); }
+
+/* ==========================================================================
+   8. DARK MODE
+   ========================================================================== */
+[data-theme='dark'] .events-page-landscape { background: #0f172a; }
+[data-theme='dark'] .horizontal-nav-bar { background: #1e293b; border-color: #334155; }
+[data-theme='dark'] .bottom-content-strip { background: #1e293b; color: white; }
+[data-theme='dark'] .landscape-report-card { background: #1e293b; border-color: #334155; }
+[data-theme='dark'] .landscape-title { color: #ffb300; }
+[data-theme='dark'] .landscape-description { color: #cbd5e1; }
+[data-theme='dark'] .nav-icon-wrapper { background: #334155; color: #f1f5f9; }
+
+/* ==========================================================================
+   9. RESPONSIVE
+   ========================================================================== */
+@media (max-width: 1024px) {
+    .horizontal-scroll-track {
+        justify-content: flex-start;
+        overflow-x: auto;
+        gap: 15px;
+    }
+    .nav-item-box { flex: 0 0 auto; }
+}
+
+@media (max-width: 991px) {
+    .landscape-report-card { min-height: auto; width: 94%; }
+    .top-image-strip { height: 300px; }
+    .bottom-content-strip { padding: 30px; }
+    .main-event-title-landscape { font-size: 2.2rem; }
+    .page-hit-zone { display: none; }
+}

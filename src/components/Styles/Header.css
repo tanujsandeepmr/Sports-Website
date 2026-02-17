@@ -1144,3 +1144,91 @@ body {
     opacity: 1;
     transform: translateX(0);
 }
+
+/* ==========================================================================
+   DARK MODE REFINEMENTS: INPUTS & SCROLLBARS
+   ========================================================================== */
+
+[data-theme='dark'] {
+    /* 1. Global scrollbar for the entire page (optional but recommended) */
+    scrollbar-color: #444 #1a1a1a;
+}
+
+/* --- DARK MODE TEXT INPUTS (Search & Chat) --- */
+[data-theme='dark'] .search-input,
+[data-theme='dark'] .chat-input-area input,
+[data-theme='dark'] .search-minimal-input-wrapper,
+[data-theme='dark'] .search-minimal-input-wrapper input {
+    background-color: #2a2a2a !important;
+    color: #ffffff !important;
+    border-color: #444 !important;
+}
+
+[data-theme='dark'] .chat-input-area {
+    background: #1a1a1a !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme='dark'] .search-minimal-input-wrapper {
+    border-bottom: 2px solid #333 !important;
+}
+
+/* --- CHAT WINDOW SCROLLBAR (Chrome, Safari, Edge) --- */
+[data-theme='dark'] .chat-window::-webkit-scrollbar,
+[data-theme='dark'] .rec-scroll-container::-webkit-scrollbar,
+[data-theme='dark'] .compact-suggestion-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+[data-theme='dark'] .chat-window::-webkit-scrollbar-track,
+[data-theme='dark'] .rec-scroll-container::-webkit-scrollbar-track,
+[data-theme='dark'] .compact-suggestion-scroll::-webkit-scrollbar-track {
+    background: #1a1a1a !important;
+}
+
+[data-theme='dark'] .chat-window::-webkit-scrollbar-thumb,
+[data-theme='dark'] .rec-scroll-container::-webkit-scrollbar-thumb,
+[data-theme='dark'] .compact-suggestion-scroll::-webkit-scrollbar-thumb {
+    background: #444 !important;
+    border-radius: 10px;
+    border: 1px solid #1a1a1a;
+}
+
+[data-theme='dark'] .chat-window::-webkit-scrollbar-thumb:hover,
+[data-theme='dark'] .rec-scroll-container::-webkit-scrollbar-thumb:hover,
+[data-theme='dark'] .compact-suggestion-scroll::-webkit-scrollbar-thumb:hover {
+    background: #ffb300 !important; /* Gold hover for the dark scrollbar */
+}
+
+/* --- COMPACT SEARCH CARDS IN DARK MODE --- */
+[data-theme='dark'] .compact-search-dropdown {
+    background: #1a1a1a !important;
+    border-color: #333 !important;
+}
+
+[data-theme='dark'] .fun-search-card {
+    background: #252525 !important;
+    border-color: #333 !important;
+}
+
+[data-theme='dark'] .fun-res-title {
+    color: #e0e0e0 !important;
+}
+
+[data-theme='dark'] .fun-res-tag {
+    background: #333 !important;
+    color: #ffb300 !important;
+}
+
+[data-theme='dark'] .fun-icon-wrapper {
+    background: #333 !important;
+    color: #ffb300 !important;
+}
+
+/* --- FIREFOX SPECIFIC SCROLLBAR --- */
+[data-theme='dark'] .chat-window,
+[data-theme='dark'] .rec-scroll-container,
+[data-theme='dark'] .compact-suggestion-scroll {
+    scrollbar-width: thin;
+    scrollbar-color: #444 #1a1a1a;
+}

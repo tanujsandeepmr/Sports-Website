@@ -3,14 +3,14 @@ import { motion, AnimatePresence } from "framer-motion";
 import "./Circular.css";
 
 const circularData = [
-    { id: 1, title: "State Level Sports Meet 2026", description: "Official notification regarding the schedule and venues for the upcoming State Level Sports Meet.", date: "2026-02-10", category: "Event", file: "Assets/Tenderspdffile/tender1.pdf" },
-    { id: 2, title: "Yoga Training Workshop for Youth", description: "Circular regarding the mandatory registration for the upcoming regional Yoga workshop.", date: "2026-02-01", category: "Training", file: "#" },
-    { id: 3, title: "Revision of Sports Scholarship Criteria", description: "Important notice regarding the updated eligibility criteria for merit-based scholarships.", date: "2026-01-15", category: "Notice", file: "#" },
-    { id: 4, title: "E-Bidding Canteen & Catering Services", description: "E-Bidding Canteen & Catering Services Sports Authority Of India.", startDate: "2025-11-10", category: "Tender", file: "#" },
-    { id: 5, title: "Consultants For Engineering Wing", description: "Tender Document For Hiring Of Consultants For Engineering Wing Sports Authority Of India.", startDate: "2025-11-12", category: "Tender", file: "#" },
+    { id: 1, title: "AICS SELECTION TRIALS CIRCULAR", description: "Official notification regarding the upcoming All India Civil Service Tournament 2025-26.", date: "2026-01-19", category: "Circular", file: "Assets/Circularpdffile/AICS SELECTION TRIALS CIRCULAR.pdf" },
+    { id: 2, title: "KIBG 2026 BEACH VB ST CIRCULAR", description: "Circular regarding the Qualification Of Puducherry Women Beach Volleyball for Khelo India Beach Games 2026.", date: "2025-12-17", category: "Circular", file: "Assets/Circularpdffile/KIBG 2026 BEACH VB ST CIRCULARS.pdf" },
+    { id: 3, title: "Engagement of PCA as Coach", description: "Important notice regarding the Engagement of Past Champion Athelete as a Coach Temporarily for 11 Months.", date: "2025-12-31", category: "Notification", file: "Assets/Circularpdffile/Engagement of PCA as Coach (1).pdf" },
+    { id: 4, title: "DYSA - Notification", description: "Notification for the Job Vacancies in the DYSA Under Khelo India State Centre of Excellance under SAI Scheme.", startDate: "2025-11-25", category: "Notification", file: "Assets/Circularpdffile/notification-dsya.pdf" },
+    { id: 5, title: "Consultants For Engineering Wing", description: "Tender Document For Hiring Of Consultants For Engineering Wing Sports Authority Of India.", startDate: "2025-11-12", category: "Event", file: "#" },
     { id: 6, title: "Consultants For Sports Projects", description: "Tender Document For Hiring Of Consultants Sports Authority Of India.", startDate: "2025-11-05", category: "Tender", file: "#" },
     { id: 7, title: "Maintenance Contract For Swimming Pool", description: "Annual Maintenance Contract For Swimming Pool And Filtration Plant Sports Authority Of India.", startDate: "2025-11-08", category: "Tender", file: "#" },
-    { id: 8, title: "Renovation Works at Sakshi Malik Hall", description: "Tender Document For Repairing/Renovation Works At Sakshi Malik Hall, NCOE Sonepat Sports Authority Of India.", startDate: "2025-11-07", category: "Tender", file: "#" },
+    { id: 8, title: "Renovation Works at Sakshi Malik Hall", description: "Tender Document For Repairing/Renovation Works At Sakshi Malik Hall, NCOE Sonepat Sports Authority Of India.", startDate: "2025-11-07", category: "Notice", file: "#" },
     { id: 9, title: "Procurement of Non Consumable Sports Equipment", description: "Tender Document for Procurement of non consumable sports equipment of para fencing and para athletics Sports Authority Of India.", startDate: "2025-11-06", category: "Tender", file: "#" },
     { id: 10, title: "Procurement of 3D Motion Capture System", description: "Tender Document for Procurement of 3D Motion Capture System Sports Authority Of India.", startDate: "2025-11-13", category: "Tender", file: "#" },
     { id: 11, title: "Sports Equipment Supply Tender", description: "Tender Document For Supply Of Sports Equipment For National Centers.", startDate: "2025-11-15", category: "Tender", file: "#" },
@@ -29,7 +29,6 @@ const Circular = () => {
 
     useEffect(() => { window.scrollTo(0, 0); }, []);
 
-    // Fixed parsing to handle browser year interpretation errors
     const parseDate = (dateStr) => {
         if (!dateStr || dateStr.length !== 10) return null;
         const [day, month, year] = dateStr.split("-").map(Number);
