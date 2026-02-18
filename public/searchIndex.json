@@ -3030,7 +3030,7 @@
     "snippet": "pro-header text-center"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-231",
+    "uid": "idx-Karaikal_Stadium_pg.js-244",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3040,7 +3040,7 @@
     "snippet": "./Karaikal_Stadium_pg.css"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-364",
+    "uid": "idx-Karaikal_Stadium_pg.js-377",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3050,7 +3050,17 @@
     "snippet": "react-icons/gi"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-760",
+    "uid": "idx-Karaikal_Stadium_pg.js-460",
+    "id": "top",
+    "path": "/infrastructure",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "react-icons/fi",
+    "snippet": "react-icons/fi"
+  },
+  {
+    "uid": "idx-Karaikal_Stadium_pg.js-893",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3060,7 +3070,7 @@
     "snippet": "data-theme"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-1456",
+    "uid": "idx-Karaikal_Stadium_pg.js-1498",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3070,7 +3080,7 @@
     "snippet": "Cricket"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-1522",
+    "uid": "idx-Karaikal_Stadium_pg.js-1566",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3080,7 +3090,7 @@
     "snippet": "Football"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-1592",
+    "uid": "idx-Karaikal_Stadium_pg.js-1638",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3090,7 +3100,7 @@
     "snippet": "Archery"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-1656",
+    "uid": "idx-Karaikal_Stadium_pg.js-1704",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3100,67 +3110,77 @@
     "snippet": "Swimming"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-1791",
+    "uid": "idx-Karaikal_Stadium_pg.js-1774",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "stadium-details-page",
-    "snippet": "stadium-details-page"
+    "content": "boxing",
+    "snippet": "Boxing"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-1872",
+    "uid": "idx-Karaikal_Stadium_pg.js-2641",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "stadium-hero",
-    "snippet": "stadium-hero"
+    "content": "arrowright",
+    "snippet": "ArrowRight"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2002",
+    "uid": "idx-Karaikal_Stadium_pg.js-2691",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "mb-4 mb-lg-0",
-    "snippet": "mb-4 mb-lg-0"
+    "content": "arrowleft",
+    "snippet": "ArrowLeft"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2171",
+    "uid": "idx-Karaikal_Stadium_pg.js-2740",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "hero-image-wrapper",
-    "snippet": "hero-image-wrapper"
+    "content": "escape",
+    "snippet": "Escape"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2278",
+    "uid": "idx-Karaikal_Stadium_pg.js-2812",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "stadium main",
-    "snippet": "Stadium Main"
+    "content": "keydown",
+    "snippet": "keydown"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2328",
+    "uid": "idx-Karaikal_Stadium_pg.js-2996",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "image-accent-glow",
-    "snippet": "image-accent-glow"
+    "content": "stadium-details-page pt-0",
+    "snippet": "stadium-details-page pt-0"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2582",
+    "uid": "idx-Karaikal_Stadium_pg.js-3082",
+    "id": "top",
+    "path": "/infrastructure",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "stadium-hero mt-0",
+    "snippet": "stadium-hero mt-0"
+  },
+  {
+    "uid": "idx-Karaikal_Stadium_pg.js-3375",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3170,7 +3190,7 @@
     "snippet": "stadium-info-card"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2715",
+    "uid": "idx-Karaikal_Stadium_pg.js-3429",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3180,7 +3200,7 @@
     "snippet": "location-tag"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2818",
+    "uid": "idx-Karaikal_Stadium_pg.js-3532",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3190,7 +3210,7 @@
     "snippet": "Karaikal, Puducherry"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-2932",
+    "uid": "idx-Karaikal_Stadium_pg.js-3644",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3200,7 +3220,7 @@
     "snippet": "Karaikal Indoor"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3101",
+    "uid": "idx-Karaikal_Stadium_pg.js-3811",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3210,17 +3230,17 @@
     "snippet": "description-text"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3119",
+    "uid": "idx-Karaikal_Stadium_pg.js-3829",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "a premier multi-purpose sports facility designed to host state and national level indoor games. \r\n                  equipped with professional-grade flooring and lighting systems to support badminton, volleyball, and more.",
+    "content": "a premier multi-purpose sports facility designed to host state and national level indoor games. \r\n                  equipped with professional-grade flooring for badminton, volleyball, and more.",
     "snippet": "A premier multi-purpose sports facility designed to host state and nat..."
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3435",
+    "uid": "idx-Karaikal_Stadium_pg.js-4099",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3230,7 +3250,7 @@
     "snippet": "stadium-specs"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3486",
+    "uid": "idx-Karaikal_Stadium_pg.js-4150",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3240,7 +3260,7 @@
     "snippet": "spec-item"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3587",
+    "uid": "idx-Karaikal_Stadium_pg.js-4200",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3250,7 +3270,7 @@
     "snippet": "label"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3594",
+    "uid": "idx-Karaikal_Stadium_pg.js-4207",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3260,7 +3280,7 @@
     "snippet": "Area Coverage"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3653",
+    "uid": "idx-Karaikal_Stadium_pg.js-4266",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3270,7 +3290,7 @@
     "snippet": "value"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3660",
+    "uid": "idx-Karaikal_Stadium_pg.js-4273",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3280,7 +3300,7 @@
     "snippet": "12,500 Sq. Ft."
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-3851",
+    "uid": "idx-Karaikal_Stadium_pg.js-4413",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3290,7 +3310,7 @@
     "snippet": "Seating Capacity"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4017",
+    "uid": "idx-Karaikal_Stadium_pg.js-4577",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3300,7 +3320,7 @@
     "snippet": "action-row mt-4"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4085",
+    "uid": "idx-Karaikal_Stadium_pg.js-4623",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3310,7 +3330,7 @@
     "snippet": "https://maps.google.com"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4140",
+    "uid": "idx-Karaikal_Stadium_pg.js-4656",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3320,7 +3340,7 @@
     "snippet": "_blank"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4175",
+    "uid": "idx-Karaikal_Stadium_pg.js-4669",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3330,204 +3350,54 @@
     "snippet": "noreferrer"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4373",
+    "uid": "idx-Karaikal_Stadium_pg.js-4742",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "view on google maps",
-    "snippet": "View on Google Maps"
+    "content": "get directions",
+    "snippet": "GET DIRECTIONS"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4621",
+    "uid": "idx-Karaikal_Stadium_pg.js-4972",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "sports-dna-ribbon",
-    "snippet": "sports-dna-ribbon"
+    "content": "hero-slideshow-container",
+    "snippet": "hero-slideshow-container"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4689",
+    "uid": "idx-Karaikal_Stadium_pg.js-5431",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "ribbon-wrapper shadow-lg",
-    "snippet": "ribbon-wrapper shadow-lg"
+    "content": "hero-main-slide",
+    "snippet": "hero-main-slide"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4745",
+    "uid": "idx-Karaikal_Stadium_pg.js-5539",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "ribbon-text",
-    "snippet": "ribbon-text"
+    "content": "slide-progress-dots",
+    "snippet": "slide-progress-dots"
   },
   {
-    "uid": "idx-Karaikal_Stadium_pg.js-4778",
+    "uid": "idx-Karaikal_Stadium_pg.js-7079",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "sports",
-    "snippet": "Sports"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-4791",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "disciplines",
-    "snippet": "Disciplines"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-4833",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "professional training hubs for:",
-    "snippet": "Professional training hubs for:"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-4932",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "sports-icons-row",
-    "snippet": "sports-icons-row"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-5100",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "sport-squircle-card",
-    "snippet": "sport-squircle-card"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-5458",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "squircle-icon-container",
-    "snippet": "squircle-icon-container"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-5515",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "--sport-accent",
-    "snippet": "--sport-accent"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-5704",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "sport-name",
-    "snippet": "sport-name"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-5935",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "gallery-preview-section",
-    "snippet": "gallery-preview-section"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-6112",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "section-title",
-    "snippet": "section-title"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-6127",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "facility highlights",
-    "snippet": "Facility Highlights"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-6183",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "accent-line",
-    "snippet": "accent-line"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-6310",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "outline-primary",
-    "snippet": "outline-primary"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-6504",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "/gallery",
-    "snippet": "/gallery"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-6530",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "view full gallery",
-    "snippet": "VIEW FULL GALLERY"
-  },
-  {
-    "uid": "idx-Karaikal_Stadium_pg.js-8498",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "click anywhere to go back",
-    "snippet": "Click anywhere to go back"
+    "content": ">facility highlights</h2>\r\n            <button variant=",
+    "snippet": ">Facility Highlights</h2>\r\n            <Button variant="
   },
   {
     "uid": "idx-MaheInfra.js-171",
@@ -3590,7 +3460,7 @@
     "snippet": "Mahe Football Ground"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-231",
+    "uid": "idx-Mahe_Stadium.js-244",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3600,7 +3470,7 @@
     "snippet": "./Mahe_Stadium.css"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-1625",
+    "uid": "idx-Mahe_Stadium.js-1753",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3610,7 +3480,7 @@
     "snippet": "Basketball"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-1695",
+    "uid": "idx-Mahe_Stadium.js-1825",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3620,7 +3490,7 @@
     "snippet": "Badminton"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-1767",
+    "uid": "idx-Mahe_Stadium.js-1899",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3630,7 +3500,7 @@
     "snippet": "Volleyball"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-1835",
+    "uid": "idx-Mahe_Stadium.js-1969",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3640,17 +3510,7 @@
     "snippet": "Kabaddi"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-2999",
-    "id": "top",
-    "path": "/infrastructure",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "inherit",
-    "snippet": "inherit"
-  },
-  {
-    "uid": "idx-Mahe_Stadium.js-3015",
+    "uid": "idx-Mahe_Stadium.js-3785",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3660,7 +3520,7 @@
     "snippet": "Mahe, Puducherry"
   },
   {
-    "uid": "idx-Mahe_Stadium.js-3125",
+    "uid": "idx-Mahe_Stadium.js-3893",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3730,7 +3590,7 @@
     "snippet": "Thavalakuppam Indoor Stadium"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-242",
+    "uid": "idx-PuducherryInfra1.js-255",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3740,7 +3600,7 @@
     "snippet": "./PuducherryInfra1.css"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1287",
+    "uid": "idx-PuducherryInfra1.js-1509",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3750,7 +3610,7 @@
     "snippet": "atal-bihari-stadium"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1367",
+    "uid": "idx-PuducherryInfra1.js-1589",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3760,7 +3620,7 @@
     "snippet": "Multipurpose Indoor Stadium"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1471",
+    "uid": "idx-PuducherryInfra1.js-1693",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3770,7 +3630,7 @@
     "snippet": "Uppalam, Puducherry"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1507",
+    "uid": "idx-PuducherryInfra1.js-1729",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3780,7 +3640,7 @@
     "snippet": "18,500 Sq. Ft."
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1542",
+    "uid": "idx-PuducherryInfra1.js-1764",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3790,7 +3650,7 @@
     "snippet": "1200+ Viewers"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1572",
+    "uid": "idx-PuducherryInfra1.js-1794",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3800,7 +3660,7 @@
     "snippet": "A state-of-the-art indoor facility equipped with professional wooden f..."
   },
   {
-    "uid": "idx-PuducherryInfra1.js-1735",
+    "uid": "idx-PuducherryInfra1.js-1957",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3810,7 +3670,7 @@
     "snippet": "https://maps.app.goo.gl/uXv7YV5P5vXz1Z9"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2156",
+    "uid": "idx-PuducherryInfra1.js-2378",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3820,7 +3680,7 @@
     "snippet": "skating-arena"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2189",
+    "uid": "idx-PuducherryInfra1.js-2411",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3830,7 +3690,7 @@
     "snippet": "Puducherry"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2220",
+    "uid": "idx-PuducherryInfra1.js-2442",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3840,7 +3700,7 @@
     "snippet": "Skating Arena"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2310",
+    "uid": "idx-PuducherryInfra1.js-2532",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3850,7 +3710,7 @@
     "snippet": "Lawspet, Puducherry"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2346",
+    "uid": "idx-PuducherryInfra1.js-2568",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3860,7 +3720,7 @@
     "snippet": "10,000 Sq. Ft."
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2381",
+    "uid": "idx-PuducherryInfra1.js-2603",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3870,7 +3730,7 @@
     "snippet": "Open Arena"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2408",
+    "uid": "idx-PuducherryInfra1.js-2630",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3880,7 +3740,7 @@
     "snippet": "Puducherry’s premier skating rink designed for speed skating and artis..."
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2724",
+    "uid": "idx-PuducherryInfra1.js-2946",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3890,7 +3750,7 @@
     "snippet": "Speed Skating"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2803",
+    "uid": "idx-PuducherryInfra1.js-3025",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3900,7 +3760,7 @@
     "snippet": "Artistic"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2879",
+    "uid": "idx-PuducherryInfra1.js-3101",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3910,7 +3770,7 @@
     "snippet": "Hockey"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2930",
+    "uid": "idx-PuducherryInfra1.js-3152",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3920,7 +3780,7 @@
     "snippet": "thavalakuppam-stadium"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-2971",
+    "uid": "idx-PuducherryInfra1.js-3193",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3930,7 +3790,7 @@
     "snippet": "Thavalakuppam"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-3005",
+    "uid": "idx-PuducherryInfra1.js-3227",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3940,7 +3800,7 @@
     "snippet": "Indoor Stadium"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-3096",
+    "uid": "idx-PuducherryInfra1.js-3318",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3950,7 +3810,7 @@
     "snippet": "Thavalakuppam, Puducherry"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-3138",
+    "uid": "idx-PuducherryInfra1.js-3360",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3960,7 +3820,7 @@
     "snippet": "12,000 Sq. Ft."
   },
   {
-    "uid": "idx-PuducherryInfra1.js-3173",
+    "uid": "idx-PuducherryInfra1.js-3395",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3970,7 +3830,7 @@
     "snippet": "500+ Viewers"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-3202",
+    "uid": "idx-PuducherryInfra1.js-3424",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3980,7 +3840,7 @@
     "snippet": "A regional hub for indoor sports, facilitating training for rural athl..."
   },
   {
-    "uid": "idx-PuducherryInfra1.js-3622",
+    "uid": "idx-PuducherryInfra1.js-3844",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -3990,7 +3850,27 @@
     "snippet": "Wrestling"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-5349",
+    "uid": "idx-PuducherryInfra1.js-3919",
+    "id": "top",
+    "path": "/infrastructure",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "table tennis",
+    "snippet": "Table Tennis"
+  },
+  {
+    "uid": "idx-PuducherryInfra1.js-5295",
+    "id": "top",
+    "path": "/infrastructure",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "INFRASTRUCTURE",
+    "content": "stadium-hero",
+    "snippet": "stadium-hero"
+  },
+  {
+    "uid": "idx-PuducherryInfra1.js-6447",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
@@ -4000,44 +3880,774 @@
     "snippet": "Capacity"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-5733",
+    "uid": "idx-PuducherryInfra1.js-7122",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "get directions",
-    "snippet": "GET DIRECTIONS"
+    "content": "hero-image-wrapper hero-slideshow-container",
+    "snippet": "hero-image-wrapper hero-slideshow-container"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-6123",
+    "uid": "idx-PuducherryInfra1.js-7698",
     "id": "top",
     "path": "/infrastructure",
     "type": "PAGE CONTENT",
     "priority": 1,
     "title": "INFRASTRUCTURE",
-    "content": "major",
-    "snippet": "Major"
+    "content": "slideshow-indicators",
+    "snippet": "slideshow-indicators"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-6177",
+    "uid": "idx-NCC_Page.js-43",
     "id": "top",
-    "path": "/infrastructure",
+    "path": "/ncc",
     "type": "PAGE CONTENT",
     "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "professional facilities for:",
-    "snippet": "Professional facilities for:"
+    "title": "NCC",
+    "content": "react",
+    "snippet": "react"
   },
   {
-    "uid": "idx-PuducherryInfra1.js-6697",
+    "uid": "idx-NCC_Page.js-93",
     "id": "top",
-    "path": "/infrastructure",
+    "path": "/ncc",
     "type": "PAGE CONTENT",
     "priority": 1,
-    "title": "INFRASTRUCTURE",
-    "content": "2.5rem",
-    "snippet": "2.5rem"
+    "title": "NCC",
+    "content": "framer-motion",
+    "snippet": "framer-motion"
+  },
+  {
+    "uid": "idx-NCC_Page.js-154",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "react-bootstrap",
+    "snippet": "react-bootstrap"
+  },
+  {
+    "uid": "idx-NCC_Page.js-249",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "react-icons/gi",
+    "snippet": "react-icons/gi"
+  },
+  {
+    "uid": "idx-NCC_Page.js-296",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "react-icons/fi",
+    "snippet": "react-icons/fi"
+  },
+  {
+    "uid": "idx-NCC_Page.js-322",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "./ncc_page.css",
+    "snippet": "./NCC_Page.css"
+  },
+  {
+    "uid": "idx-NCC_Page.js-622",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "data-theme",
+    "snippet": "data-theme"
+  },
+  {
+    "uid": "idx-NCC_Page.js-950",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "1 (p) indep coy ncc",
+    "snippet": "1 (P) Indep Coy NCC"
+  },
+  {
+    "uid": "idx-NCC_Page.js-978",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "puducherry",
+    "snippet": "Puducherry"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1021",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "2 (p) indep coy ncc",
+    "snippet": "2 (P) Indep Coy NCC"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1049",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "karaikal",
+    "snippet": "Karaikal"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1090",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "1 (p) naval unit ncc",
+    "snippet": "1 (P) Naval Unit NCC"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1139",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "naval",
+    "snippet": "Naval"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1163",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "1 (p) air sqn ncc",
+    "snippet": "1 (P) Air Sqn NCC"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1257",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": ", loc:",
+    "snippet": ", loc:"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1276",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": ", type:",
+    "snippet": ", type:"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1657",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": ", title:",
+    "snippet": ", title:"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1877",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc-page-wrapper",
+    "snippet": "ncc-page-wrapper"
+  },
+  {
+    "uid": "idx-NCC_Page.js-1991",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc-hero",
+    "snippet": "ncc-hero"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2027",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "hero-overlay",
+    "snippet": "hero-overlay"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2079",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "position-relative",
+    "snippet": "position-relative"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2183",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "text-center mb-4 mb-lg-0",
+    "snippet": "text-center mb-4 mb-lg-0"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2452",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "hero-left-image-container",
+    "snippet": "hero-left-image-container"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2619",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc badge",
+    "snippet": "NCC Badge"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2661",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "hero-left-image",
+    "snippet": "hero-left-image"
+  },
+  {
+    "uid": "idx-NCC_Page.js-2731",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "image-glow",
+    "snippet": "image-glow"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3108",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "hero-right-content",
+    "snippet": "hero-right-content"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3179",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "unit-badge",
+    "snippet": "unit-badge"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3247",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "group headquarters",
+    "snippet": "Group Headquarters"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3345",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc-main-title text-white",
+    "snippet": "ncc-main-title text-white"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3372",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc group",
+    "snippet": "NCC GROUP"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3515",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "title-divider",
+    "snippet": "title-divider"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3609",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "hero-tagline text-white",
+    "snippet": "hero-tagline text-white"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3634",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "unity & discipline | raised 24 jan 1964",
+    "snippet": "Unity & Discipline | Raised 24 Jan 1964"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3840",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc-stats-bar",
+    "snippet": "ncc-stats-bar"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3904",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "text-center g-4",
+    "snippet": "text-center g-4"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3961",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "13,000+",
+    "snippet": "13,000+"
+  },
+  {
+    "uid": "idx-NCC_Page.js-3979",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "enrolled cadets",
+    "snippet": "Enrolled Cadets"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4037",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "institutions",
+    "snippet": "Institutions"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4077",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "4 wings",
+    "snippet": "4 Wings"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4095",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "army, naval, air, girls",
+    "snippet": "Army, Naval, Air, Girls"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4259",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "stat-card shadow-lg",
+    "snippet": "stat-card shadow-lg"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4588",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "py-5 mt-4",
+    "snippet": "py-5 mt-4"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4703",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "history-box",
+    "snippet": "history-box"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4747",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "section-heading",
+    "snippet": "section-heading"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4764",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "brief",
+    "snippet": "Brief"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4807",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "history",
+    "snippet": "History"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4856",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "lead-text",
+    "snippet": "lead-text"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4867",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "the ncc group puducherry was raised on",
+    "snippet": "The NCC Group Puducherry was raised on"
+  },
+  {
+    "uid": "idx-NCC_Page.js-4927",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "24 january 1964",
+    "snippet": "24 January 1964"
+  },
+  {
+    "uid": "idx-NCC_Page.js-5301",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "over the decades, the group has undergone significant organizational expansion and restructuring. today, it encompasses all wings of ncc — army, naval, air, and girls wing — ensuring holistic development opportunities for cadets across multiple domains of training.\r\nwith an enrolled cadet strength of over 13,000+ cadets and more than 180 institutions, the group plays a pivotal role in youth development in the region and works in close co-ordination with the govt of puducherry.",
+    "snippet": "Over the decades, the Group has undergone significant organizational e..."
+  },
+  {
+    "uid": "idx-NCC_Page.js-5854",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "jurisdiction-card",
+    "snippet": "jurisdiction-card"
+  },
+  {
+    "uid": "idx-NCC_Page.js-5947",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "fw-bold",
+    "snippet": "fw-bold"
+  },
+  {
+    "uid": "idx-NCC_Page.js-5956",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "territorial jurisdiction",
+    "snippet": "Territorial Jurisdiction"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6023",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "extends across the union territory of puducherry, including the regions of karaikal, mahe and yanam, along with parts of six districts of tamil nadu.",
+    "snippet": "Extends across the Union Territory of Puducherry, including the region..."
+  },
+  {
+    "uid": "idx-NCC_Page.js-6290",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "wing-grid",
+    "snippet": "wing-grid"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6334",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "wing-item",
+    "snippet": "wing-item"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6363",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "army wing",
+    "snippet": "Army Wing"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6450",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "naval wing",
+    "snippet": "Naval Wing"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6539",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "air wing",
+    "snippet": "Air Wing"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6630",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "girls wing",
+    "snippet": "Girls Wing"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6770",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "unit-directory mt-5 pt-4",
+    "snippet": "unit-directory mt-5 pt-4"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6823",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "unit-table-title fw-bold mb-4",
+    "snippet": "unit-table-title fw-bold mb-4"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6927",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "deployment directory",
+    "snippet": "Deployment Directory"
+  },
+  {
+    "uid": "idx-NCC_Page.js-6993",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "table-responsive custom-table-wrapper shadow-sm",
+    "snippet": "table-responsive custom-table-wrapper shadow-sm"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7184",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "unit designation",
+    "snippet": "Unit Designation"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7229",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "wing type",
+    "snippet": "Wing Type"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7267",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "location",
+    "snippet": "Location"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7459",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "unit-name-cell",
+    "snippet": "unit-name-cell"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7640",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "loc-cell",
+    "snippet": "loc-cell"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7859",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "ncc-highlights-section mt-5 pt-5",
+    "snippet": "ncc-highlights-section mt-5 pt-5"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7960",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "section-heading mb-0",
+    "snippet": "section-heading mb-0"
+  },
+  {
+    "uid": "idx-NCC_Page.js-7992",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "highlights",
+    "snippet": "Highlights"
+  },
+  {
+    "uid": "idx-NCC_Page.js-8046",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "accent-line",
+    "snippet": "accent-line"
+  },
+  {
+    "uid": "idx-NCC_Page.js-9897",
+    "id": "top",
+    "path": "/ncc",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "NCC",
+    "content": "click anywhere to close",
+    "snippet": "Click anywhere to close"
   },
   {
     "uid": "idx-PartnersCarousel.jsx-18",
@@ -4138,6 +4748,216 @@
     "title": "PARTNERSCAROUSEL",
     "content": ", alt:",
     "snippet": ", alt:"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-43",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "react",
+    "snippet": "react"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-76",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "framer-motion",
+    "snippet": "framer-motion"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-137",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "react-bootstrap",
+    "snippet": "react-bootstrap"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-238",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "react-icons/gi",
+    "snippet": "react-icons/gi"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-264",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "./sdap_page.css",
+    "snippet": "./SDAP_Page.css"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-509",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "data-theme",
+    "snippet": "data-theme"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1131",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "sdap-page-wrapper",
+    "snippet": "sdap-page-wrapper"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1228",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "sdap-hero-section",
+    "snippet": "sdap-hero-section"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1381",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "warning",
+    "snippet": "warning"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1447",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "government of puducherry",
+    "snippet": "GOVERNMENT OF PUDUCHERRY"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1508",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "sdap-title fw-900",
+    "snippet": "sdap-title fw-900"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1527",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "sports development",
+    "snippet": "Sports Development"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1588",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "authority",
+    "snippet": "Authority"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1639",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "sdap-title-divider",
+    "snippet": "sdap-title-divider"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1734",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "sdap-subtitle",
+    "snippet": "sdap-subtitle"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1749",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "directorate of sports and youth affairs | p.k.c. educational complex, anna nagar, puducherry",
+    "snippet": "Directorate of Sports and Youth Affairs | P.K.C. Educational Complex, ..."
+  },
+  {
+    "uid": "idx-SDAP_Page.js-1938",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "pb-5 bento-grid-container",
+    "snippet": "pb-5 bento-grid-container"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-2025",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "hidden",
+    "snippet": "hidden"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-2042",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "visible",
+    "snippet": "visible"
+  },
+  {
+    "uid": "idx-SDAP_Page.js-7710",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": ">\r\n                   <badge bg=",
+    "snippet": ">\r\n                   <Badge bg="
+  },
+  {
+    "uid": "idx-SDAP_Page.js-8621",
+    "id": "top",
+    "path": "/sdap",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "SDAP",
+    "content": "ncc cadet’s enrolment expansion has commenced so as to cover all the govt. school children and to train the newly recruited teachers. ncc camp site infrastructure plan is initiated for which the pwd is to prepare the sketch, dpar etc.",
+    "snippet": "NCC cadet’s enrolment expansion has commenced so as to cover all the G..."
   },
   {
     "uid": "idx-Tender.jsx-52",

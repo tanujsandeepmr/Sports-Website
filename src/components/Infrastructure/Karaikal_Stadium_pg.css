@@ -1,4 +1,6 @@
-/* 1. THEME VARIABLES */
+/* ==========================================================================
+   1. THEME VARIABLES
+   ========================================================================== */
 :root {
     --infra-bg: #ffffff;
     --infra-card-bg: #f8fafc;
@@ -19,7 +21,9 @@
     --tag-border: rgba(255, 179, 0, 0.3);
 }
 
-/* 2. GLOBAL PAGE STYLES */
+/* ==========================================================================
+   2. GLOBAL PAGE STYLES
+   ========================================================================== */
 .stadium-details-page {
     background-color: var(--infra-bg);
     min-height: 100vh;
@@ -32,7 +36,9 @@
     padding: 60px 0;
 }
 
-/* 3. THE LOCATION TAG */
+/* ==========================================================================
+   3. THE LOCATION TAG
+   ========================================================================== */
 .location-tag {
     display: inline-flex !important;
     align-items: center;
@@ -44,33 +50,59 @@
     letter-spacing: 1.5px;
     font-size: 0.85rem;
     margin-bottom: 15px;
-    
     background: var(--tag-bg) !important;
     color: var(--infra-accent) !important; 
     border: 1px solid var(--tag-border) !important;
     transition: all 0.3s ease;
 }
 
-.location-tag i, 
-.location-tag span {
-    color: inherit !important;
-    opacity: 1 !important;
-}
-
-/* 4. CONTENT STYLING */
-.hero-image-wrapper {
+/* ==========================================================================
+   4. HERO SLIDESHOW SYSTEM (RIGHT SIDE)
+   ========================================================================== */
+.hero-slideshow-container {
     position: relative;
+    height: 500px;
+    width: 100%;
     border-radius: 30px;
     overflow: hidden;
     box-shadow: 0 25px 50px rgba(0,0,0,0.2);
 }
 
-.hero-image-wrapper img {
+.hero-slideshow-container img {
+    position: absolute;
     width: 100%;
-    height: 500px;
+    height: 100%;
     object-fit: cover;
 }
 
+.slide-progress-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.slide-progress-dots .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.slide-progress-dots .dot.active {
+    width: 30px;
+    border-radius: 10px;
+    background: var(--infra-accent) !important;
+}
+
+/* ==========================================================================
+   5. CONTENT STYLING
+   ========================================================================== */
 .stadium-info-card h1 span {
     color: var(--infra-accent);
 }
@@ -82,7 +114,6 @@
     margin: 20px 0;
 }
 
-/* 5. SPECS & BUTTONS */
 .stadium-specs {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -92,13 +123,6 @@
     background: var(--tag-bg);
     border-left: 5px solid var(--infra-accent);
     border-radius: 10px;
-}
-
-.spec-item .label {
-    display: block;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    color: var(--infra-text-muted);
 }
 
 .spec-item .value {
@@ -118,47 +142,9 @@
     transition: 0.3s;
 }
 
-.map-btn:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
-}
-
-/* 6. GALLERY PREVIEW */
-.gallery-preview-section {
-    padding: 80px 0;
-    background: var(--infra-bg);
-    border-top: 1px solid var(--tag-border);
-}
-
-.section-title {
-    font-weight: 900;
-    font-size: 2.5rem;
-}
-
-.accent-line {
-    width: 60px;
-    height: 5px;
-    background: var(--infra-accent);
-    margin-top: 5px;
-}
-
-.preview-img-card {
-    position: relative;
-    border-radius: 20px;
-    overflow: hidden;
-    height: 250px;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
-    cursor: pointer;
-}
-
-.preview-img-card img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-
-/* 7. SPORTS DNA RIBBON DESIGN */
+/* ==========================================================================
+   6. SPORTS DNA RIBBON
+   ========================================================================== */
 .sports-dna-ribbon {
     padding: 30px 0;
     margin-top: -40px; 
@@ -174,25 +160,6 @@
     align-items: center;
     justify-content: space-between;
     border: 1px solid var(--tag-border);
-    transition: all 0.4s ease;
-}
-
-.ribbon-text h4 { font-weight: 900; font-size: 1.6rem; margin: 0; }
-.ribbon-text h4 span { color: var(--infra-accent); }
-.ribbon-text p { margin: 0; opacity: 0.7; font-size: 0.9rem; color: var(--infra-text-muted); }
-
-.sports-icons-row { 
-    display: flex; 
-    gap: 30px; 
-    flex-wrap: wrap;
-}
-
-/* 8. SQUIRCLE ICON LOGIC */
-.sport-squircle-card {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 12px;
 }
 
 .squircle-icon-container {
@@ -203,10 +170,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-size: 2.2rem;
-    color: var(--sport-accent);
     box-shadow: 0 10px 20px rgba(0,0,0,0.05);
-    border: 2px solid transparent;
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
 }
 
@@ -214,55 +178,76 @@
     background: var(--sport-accent);
     color: #ffffff !important;
     transform: rotate(-5deg) translateY(-8px);
-    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
 }
 
-.sport-name {
-    font-size: 0.75rem;
-    font-weight: 800;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    color: var(--infra-text-main);
-}
-
-/* 9. GALLERY INTERACTIVE OVERLAY */
-.gallery-overlay {
-    position: absolute;
-    inset: 0;
-    background: rgba(30, 79, 148, 0.5); 
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-    transition: 0.3s;
-    color: white;
-    font-size: 2rem;
-}
-
-[data-theme='dark'] .gallery-overlay {
-    background: rgba(255, 179, 0, 0.4); 
-}
-
-.preview-img-card:hover .gallery-overlay {
-    opacity: 1;
-}
-
-/* 10. LIGHTBOX CUSTOMS */
-.lightbox-overlay {
-    position: fixed;
+/* ==========================================================================
+   7. FULLSCREEN LIGHTBOX SYSTEM (FIXES OVERLAP)
+   ========================================================================== */
+.global-lightbox {
+    position: fixed !important; 
     inset: 0;
     background: rgba(10, 15, 30, 0.95);
     backdrop-filter: blur(10px);
-    z-index: 9999;
+    z-index: 999999 !important; /* Covers header/footer */
     display: flex;
-    align-items: center;
     justify-content: center;
-    padding: 40px;
+    align-items: center;
+    padding: 60px;
     cursor: zoom-out; 
 }
 
-/* Close Button Positioning and Styling */
-.close-lightbox {
+.lightbox-backdrop {
+    position: absolute;
+    inset: 0;
+}
+
+.lb-content {
+    position: relative;
+    z-index: 10;
+    max-width: 80% !important;   
+    max-height: 70vh !important; /* Safety height */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.lb-main-img {
+    max-width: 70% !important;   
+    height: auto !important; 
+    max-height: 60vh !important;
+    object-fit: contain;
+    border-radius: 20px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    cursor: default; 
+}
+
+/* Navigation Arrows */
+.lb-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10002;
+    transition: 0.3s;
+    backdrop-filter: blur(5px);
+}
+
+.lb-nav:hover { background: white; color: black; }
+.lb-nav.left { left: 40px; }
+.lb-nav.right { right: 40px; }
+
+/* Close Button */
+.lb-close {
     position: absolute;
     top: 30px;
     right: 30px;
@@ -280,40 +265,51 @@
     box-shadow: 0 10px 25px rgba(0,0,0,0.3);
 }
 
-.close-lightbox i {
-    color: white !important;
-    -webkit-text-stroke: 1px white;
-}
-
-.lightbox-back-hint {
-    position: absolute;
-    bottom: 30px;
-    color: rgba(255, 255, 255, 0.5);
-    font-size: 0.9rem;
-    letter-spacing: 1px;
-    text-transform: uppercase;
+.lb-counter {
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.6);
     font-weight: 600;
 }
 
-.lightbox-img {
-    z-index: 10000;
-    max-width: 90%;
-    max-height: 80vh;
+/* ==========================================================================
+   8. GALLERY GRID
+   ========================================================================== */
+.gallery-preview-section {
+    padding: 80px 0;
+    background: var(--infra-bg);
+}
+
+.preview-img-card {
+    position: relative;
     border-radius: 20px;
-    cursor: default; 
+    overflow: hidden;
+    height: 280px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    cursor: pointer;
 }
 
-/* 11. BUTTON REFINEMENTS */
-.view-more-btn {
-    border: 2px solid var(--infra-accent);
-    color: var(--infra-accent);
-    font-weight: 800;
-    border-radius: 50px;
-    padding: 10px 25px;
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 79, 148, 0.5); 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
     transition: 0.3s;
+    color: white;
 }
 
-.view-more-btn:hover {
-    background: var(--infra-accent);
-    color: white !important;
+.preview-img-card:hover .gallery-overlay {
+    opacity: 1;
+}
+
+/* ==========================================================================
+   9. RESPONSIVE
+   ========================================================================== */
+@media (max-width: 991px) {
+    .lb-nav { width: 45px; height: 45px; font-size: 1.2rem; }
+    .lb-nav.left { left: 15px; }
+    .lb-nav.right { right: 15px; }
+    .hero-slideshow-container { height: 350px; }
 }

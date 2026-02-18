@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Container, Row, Col, Button } from 'react-bootstrap';
@@ -14,13 +14,16 @@ import {
   GiRollerSkate,
   GiPingPongBat
 } from "react-icons/gi";
-
+import { FiChevronLeft, FiChevronRight, FiX } from "react-icons/fi"; // For Navigation Arrows and Close
 
 const PuducherryStadiumDetails = () => {
   const { stadiumId } = useParams();
   const navigate = useNavigate();
-  const [selectedImg, setSelectedImg] = useState(null);
+  
+  // Track index for navigation arrows
+  const [selectedImgIdx, setSelectedImgIdx] = useState(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
+  const [heroSlideIdx, setHeroSlideIdx] = useState(0);
 
   // 1. Theme Observer Logic
   useEffect(() => {
@@ -91,20 +94,46 @@ const PuducherryStadiumDetails = () => {
 
   const data = stadiumData[stadiumId] || stadiumData['atal-bihari-stadium'];
 
+  // 3. Hero Slideshow logic
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setHeroSlideIdx((prev) => (prev + 1) % data.highlights.length);
+    }, 4500);
+    return () => clearInterval(timer);
+  }, [data.highlights.length]);
+
+  // 4. Lightbox Navigation logic
+  const handleNext = useCallback((e) => {
+    e?.stopPropagation();
+    setSelectedImgIdx((prev) => (prev + 1) % data.highlights.length);
+  }, [data.highlights.length]);
+
+  const handlePrev = useCallback((e) => {
+    e?.stopPropagation();
+    setSelectedImgIdx((prev) => (prev - 1 + data.highlights.length) % data.highlights.length);
+  }, [data.highlights.length]);
+
+  // Keyboard support
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (selectedImgIdx === null) return;
+      if (e.key === 'ArrowRight') handleNext();
+      if (e.key === 'ArrowLeft') handlePrev();
+      if (e.key === 'Escape') setSelectedImgIdx(null);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [selectedImgIdx, handleNext, handlePrev]);
+
   return (
     <div className="stadium-details-page">
       {/* HERO SECTION */}
       <section className="stadium-hero">
         <Container>
-          <Row className="align-items-center min-vh-75">
+          <Row className="align-items-center min-vh-75 flex-column-reverse flex-lg-row">
+            {/* CONTENT LEFT */}
             <Col lg={6}>
-              <motion.div initial={{ opacity: 0, x: -50 }} animate={{ opacity: 1, x: 0 }} className="hero-image-wrapper">
-                <img src={data.mainImg} alt={data.title} />
-                <div className="image-accent-glow"></div>
-              </motion.div>
-            </Col>
-            <Col lg={6}>
-              <motion.div initial={{ opacity: 0, x: 50 }} animate={{ opacity: 1, x: 0 }} className="stadium-info-card">
+              <motion.div initial={{ opacity: 0, x: -50 }} animate={{ opacity: 1, x: 0 }} className="stadium-info-card">
                 <span className="location-tag" style={{ color: accentColor }}>
                     <i className="bi bi-geo-alt-fill"></i> {data.location}
                 </span>
@@ -127,6 +156,33 @@ const PuducherryStadiumDetails = () => {
                     <i className="bi bi-map-fill me-2"></i> GET DIRECTIONS
                   </a>
                 </div>
+              </motion.div>
+            </Col>
+            
+            {/* SLIDESHOW RIGHT */}
+            <Col lg={6}>
+              <motion.div initial={{ opacity: 0, x: 50 }} animate={{ opacity: 1, x: 0 }} className="hero-image-wrapper hero-slideshow-container">
+                <AnimatePresence mode="wait">
+                  <motion.img 
+                    key={heroSlideIdx}
+                    src={data.highlights[heroSlideIdx]} 
+                    initial={{ opacity: 0, scale: 1.05 }}
+                    animate={{ opacity: 1, scale: 1 }}
+                    exit={{ opacity: 0, scale: 0.95 }}
+                    transition={{ duration: 0.8 }}
+                    alt={data.title} 
+                  />
+                </AnimatePresence>
+                <div className="slideshow-indicators">
+                   {data.highlights.map((_, idx) => (
+                     <div 
+                       key={idx} 
+                       className={`indicator-dot ${heroSlideIdx === idx ? 'active' : ''}`}
+                       style={{ background: heroSlideIdx === idx ? accentColor : 'rgba(255,255,255,0.3)' }}
+                     />
+                   ))}
+                </div>
+                <div className="image-accent-glow"></div>
               </motion.div>
             </Col>
           </Row>
@@ -186,7 +242,7 @@ const PuducherryStadiumDetails = () => {
                 <motion.div 
                   whileHover={{ scale: 1.05, rotate: 1 }}
                   className="preview-img-card clickable-gallery"
-                  onClick={() => setSelectedImg(img)}
+                  onClick={() => setSelectedImgIdx(idx)}
                 >
                   <img src={img} alt={`View ${idx}`} />
                   <div className="gallery-overlay"><i className="bi bi-zoom-in"></i></div>
@@ -199,25 +255,43 @@ const PuducherryStadiumDetails = () => {
 
       {/* LIGHTBOX OVERLAY */}
       <AnimatePresence>
-        {selectedImg && (
-          <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="lightbox-overlay" onClick={() => setSelectedImg(null)}>
+        {selectedImgIdx !== null && (
+          <motion.div 
+            initial={{ opacity: 0 }} 
+            animate={{ opacity: 1 }} 
+            exit={{ opacity: 0 }} 
+            className="lightbox-overlay" 
+            onClick={() => setSelectedImgIdx(null)}
+          >
+            {/* Close Button */}
             <motion.button 
                 className="close-lightbox" 
                 style={{ backgroundColor: accentColor }}
-                onClick={(e) => { e.stopPropagation(); setSelectedImg(null); }}
+                onClick={(e) => { e.stopPropagation(); setSelectedImgIdx(null); }}
             >
-                <i className="bi bi-x-lg"></i>
+                <FiX />
             </motion.button>
+
+            {/* Navigation Arrows */}
+            {data.highlights.length > 1 && (
+              <>
+                <button className="lb-nav left" onClick={handlePrev}><FiChevronLeft /></button>
+                <button className="lb-nav right" onClick={handleNext}><FiChevronRight /></button>
+              </>
+            )}
+
             <motion.img 
-                src={selectedImg} 
-                initial={{ scale: 0.5, rotate: -2 }} 
-                animate={{ scale: 1, rotate: 0 }} 
-                exit={{ scale: 0.5 }} 
+                key={selectedImgIdx}
+                src={data.highlights[selectedImgIdx]} 
+                initial={{ scale: 0.8, opacity: 0 }} 
+                animate={{ scale: 1, opacity: 1 }} 
+                exit={{ scale: 0.8, opacity: 0 }} 
                 className="lightbox-img shadow-2xl" 
                 onClick={(e) => e.stopPropagation()}
             />
+
             <div className="lightbox-back-hint">
-               <i className="bi bi-arrow-left"></i> Click anywhere to go back
+               {selectedImgIdx + 1} / {data.highlights.length} | Click anywhere to go back
             </div>
           </motion.div>
         )}

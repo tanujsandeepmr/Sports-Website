@@ -328,7 +328,7 @@ const Header = ({ onSearch }) => {
                   {showNss && (
                     <div className="nss-submenu">
                       <div onClick={() => handleSectionClick("nss-overview")}>NSS</div>
-                      <div onClick={() => handleSectionClick("nss-activities")}>NCC</div>
+                      <div onClick={() => navigate("/ncc-puducherry")}>NCC</div>
                       <div onClick={() => handleSectionClick("nss-volunteers")}>Bharat Scouts & Guides</div>
                     </div>
                   )}
@@ -340,7 +340,7 @@ const Header = ({ onSearch }) => {
                 <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>Medals Scheme</NavDropdown.Item>
               </NavDropdown>
 
-              <Nav.Link onClick={() => handleSectionClick('sdap')} className="nav-link px-2">SDAP</Nav.Link>
+              <Nav.Link onClick={() => navigate('/sdap')} className="nav-link px-2 custom-nav-item">SDAP</Nav.Link>
               <Nav.Link onClick={() => handleSectionClick('yoga')} className="nav-link px-2">Yoga Cell</Nav.Link>
               
               <NavDropdown title="Infrastructure" show={activeKey === 'infra'} onMouseEnter={() => setActiveKey('infra')} onMouseLeave={() => { setActiveKey(null); setShowPuducherry(false); }} id="infrastructure-dropdown" className="hover-dropdown">

@@ -1,0 +1,474 @@
+/* ==========================================================================
+   1. THEME VARIABLES & CORE STYLES
+   ========================================================================== */
+:root {
+  --ncc-blue: #1e4f94;
+  --ncc-accent: #ffb300;
+  --ncc-bg: #ffffff;
+  --ncc-card-bg: #f8fafc;
+  --ncc-text: #1e293b;
+  --ncc-text-muted: #64748b;
+  --ncc-border: rgba(30, 79, 148, 0.1);
+  --tag-bg: rgba(30, 79, 148, 0.05);
+}
+
+[data-theme='dark'] {
+  --ncc-bg: #0f172a;
+  --ncc-card-bg: #1e293b;
+  --ncc-text: #f1f5f9;
+  --ncc-text-muted: #94a3b8;
+  --ncc-border: rgba(255, 179, 0, 0.2);
+  --tag-bg: rgba(255, 179, 0, 0.1);
+}
+
+.ncc-page-wrapper {
+  background-color: var(--ncc-bg);
+  color: var(--ncc-text);
+  min-height: 100vh;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  overflow-x: hidden;
+}
+
+/* ==========================================================================
+   2. HERO SECTION
+   ========================================================================== */
+.ncc-hero {
+  background: linear-gradient(135deg, #1e4f94 0%, #112a4d 100%) !important;
+  height: 550px; 
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme='dark'] .ncc-hero {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 20% 50%, rgba(255, 179, 0, 0.1), transparent 50%);
+  pointer-events: none;
+}
+
+/* Left Image Logic */
+.hero-left-image-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 5;
+}
+
+.hero-left-image {
+  width: 150%;
+  max-height: 540px;
+  margin-left: -250px;
+  filter: drop-shadow(0 20px 50px rgba(0,0,0,0.5));
+  position: relative;
+  z-index: 2;
+}
+
+.image-glow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 70%;
+  height: 70%;
+  filter: blur(80px);
+  opacity: 0.35;
+  z-index: 1;
+  border-radius: 50%;
+}
+
+.hero-right-content {
+  text-align: left;
+  z-index: 5;
+}
+
+.ncc-main-title {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  letter-spacing: -1px;
+  margin-top: 15px;
+}
+
+.title-divider {
+  width: 100px; 
+  height: 5px;
+  background-color: var(--ncc-accent);
+  margin: 15px 0; 
+  border-radius: 10px;
+}
+
+.unit-badge {
+  background: var(--ncc-accent);
+  color: #000;
+  padding: 6px 18px;
+  border-radius: 4px;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+}
+
+.hero-tagline {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. STATS BAR & CARDS
+   ========================================================================== */
+.ncc-stats-bar {
+  margin-top: -50px;
+  position: relative;
+  z-index: 10;
+}
+
+.stat-card {
+  background: var(--ncc-bg);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  border-bottom: 4px solid var(--ncc-blue);
+  transition: all 0.3s ease;
+}
+
+[data-theme='dark'] .stat-card {
+  background: var(--ncc-card-bg);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border-bottom-color: var(--ncc-accent);
+}
+
+.stat-card h3 {
+  font-weight: 900;
+  font-size: 2.5rem;
+  margin-bottom: 5px;
+}
+
+.stat-card p {
+  margin: 0;
+  font-weight: 700;
+  color: var(--ncc-text-muted);
+  text-transform: uppercase;
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   4. CONTENT & HISTORY SECTION
+   ========================================================================== */
+.history-box {
+  padding-right: 20px;
+}
+
+.section-heading {
+  font-weight: 900;
+  font-size: 2.5rem;
+  margin-bottom: 25px;
+}
+
+.text-accent {
+  color: var(--ncc-accent) !important;
+}
+
+.history-highlight-box {
+  background: var(--tag-bg);
+  padding: 25px;
+  border-radius: 15px;
+  margin: 25px 0;
+  border-left: 5px solid var(--ncc-blue);
+  transition: all 0.3s ease;
+}
+
+[data-theme='dark'] .history-highlight-box {
+  background: rgba(255, 179, 0, 0.05);
+  border-left-color: var(--ncc-accent);
+}
+
+.jurisdiction-card {
+  background: var(--tag-bg);
+  padding: 20px;
+  border-left: 5px solid var(--ncc-blue);
+  margin: 25px 0;
+  border-radius: 0 12px 12px 0;
+}
+
+[data-theme='dark'] .jurisdiction-card {
+  border-left-color: var(--ncc-accent);
+}
+
+.jurisdiction-card h5 {
+  font-weight: 800;
+  font-size: 1rem;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   5. WING GRID (INTERACTIVE)
+   ========================================================================== */
+.wing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.wing-item {
+  background: var(--ncc-blue);
+  color: white;
+  padding: 45px 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: default;
+}
+
+[data-theme='dark'] .wing-item {
+  background: var(--ncc-card-bg);
+  border: 1px solid var(--ncc-border);
+}
+
+.wing-item svg {
+  font-size: 3rem;
+}
+
+.wing-item span {
+  font-size: 0.95rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.wing-item:hover {
+  transform: translateY(-12px);
+  background: var(--ncc-accent) !important;
+  color: #000 !important;
+  box-shadow: 0 15px 30px rgba(255, 179, 0, 0.3);
+}
+
+/* ==========================================================================
+   6. DEPLOYMENT DIRECTORY (TABLE)
+   ========================================================================== */
+
+.unit-table-title {
+  font-weight: 900;
+  margin-bottom: 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.custom-table-wrapper {
+  background: #ffffff !important; 
+  padding: 10px;
+  border: 1px solid var(--ncc-border);
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+}
+
+/* DARK MODE WRAPPER FIX */
+[data-theme='dark'] .custom-table-wrapper {
+  background: #1e293b !important; 
+  border-color: #334155 !important;
+}
+
+.ncc-table {
+  margin-bottom: 0;
+  width: 100%;
+  background-color: transparent !important;
+}
+
+/* THEAD STYLING */
+.ncc-table thead th {
+  background-color: rgba(30, 79, 148, 0.05) !important;
+  color: #1e293b !important;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  padding: 22px;
+  font-weight: 800;
+  border: none;
+}
+
+[data-theme='dark'] .ncc-table thead th {
+  background-color: rgba(0, 0, 0, 0.3) !important;
+  color: #ffb300 !important; 
+}
+
+/* TBODY STYLING */
+.ncc-table tbody td {
+  padding: 20px;
+  vertical-align: middle;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05) !important;
+  color: #1e293b !important;
+  font-weight: 500;
+  background-color: transparent !important;
+}
+
+[data-theme='dark'] .ncc-table tbody td {
+  border-bottom: 1px solid #334155 !important;
+  color: #f1f5f9 !important;
+}
+
+.unit-name-cell {
+  font-weight: 700 !important;
+  color: #1e4f94 !important;
+}
+
+[data-theme='dark'] .unit-name-cell {
+  color: #ffffff !important;
+}
+
+/* Remove border from last row */
+.ncc-table tr:last-child td {
+  border-bottom: none !important;
+}
+
+
+/* --- WING BADGES --- */
+.badge-type {
+  padding: 5px 14px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.badge-type.army { background: rgba(5, 150, 105, 0.1); color: #10b981; }
+.badge-type.naval { background: rgba(37, 99, 235, 0.1); color: #3b82f6; }
+.badge-type.air { background: rgba(234, 88, 12, 0.1); color: #f97316; }
+.badge-type.girls { background: rgba(219, 39, 119, 0.1); color: #f472b6; }
+
+/* ==========================================================================
+   7. RESPONSIVE DESIGN
+   ========================================================================== */
+@media (max-width: 991px) {
+  .ncc-hero { height: auto; padding: 60px 0; }
+  .hero-right-content { text-align: center; margin-top: 30px; }
+  .title-divider { margin: 20px auto; }
+  .ncc-main-title { font-size: 2.5rem; }
+  .wing-grid { gap: 15px; }
+  .wing-item { padding: 30px 15px; }
+}
+
+@media (max-width: 768px) {
+  .ncc-stats-bar { margin-top: -30px; }
+  .stat-card { padding: 20px; }
+  .stat-card h3 { font-size: 1.8rem; }
+  .section-heading { font-size: 2rem; }
+}
+
+/* ==========================================================================
+   8. HIGHLIGHTS SECTION & LIGHTBOX
+   ========================================================================== */
+.ncc-highlights-section {
+  border-top: 1px solid var(--ncc-border);
+}
+
+.accent-line {
+  width: 60px;
+  height: 5px;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+
+.ncc-highlight-card {
+  background: var(--ncc-card-bg);
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  border: 1px solid var(--ncc-border);
+  transition: all 0.3s ease;
+}
+
+.highlight-img-wrapper {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+}
+
+.highlight-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.ncc-highlight-card:hover .highlight-img-wrapper img {
+  transform: scale(1.1);
+}
+
+.highlight-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(30, 79, 148, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  opacity: 0;
+  transition: 0.3s ease;
+  gap: 10px;
+}
+
+.ncc-highlight-card:hover .highlight-overlay {
+  opacity: 1;
+}
+
+.highlight-info {
+  padding: 15px 20px;
+}
+
+.highlight-info h6 {
+  margin: 0;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+}
+
+/* LIGHTBOX FIX */
+.ncc-lightbox {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 15, 30, 0.95);
+  z-index: 999999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  cursor: pointer;
+  backdrop-filter: blur(10px);
+}
+
+.ncc-lightbox img {
+  max-width: 90%;
+  max-height: 80vh;
+  border-radius: 15px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  cursor: default;
+}
+
+.close-hint {
+  margin-top: 20px;
+  color: white;
+  opacity: 0.6;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 0.8rem;
+}

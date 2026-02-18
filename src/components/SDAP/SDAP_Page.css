@@ -1,0 +1,250 @@
+/* ==========================================================================
+   1. THEME VARIABLES & CORE STYLES
+   ========================================================================== */
+.sdap-page-wrapper {
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  transition: background-color 0.3s ease;
+  /* Standard Website Font Inherited */
+  color: #1e293b;
+}
+
+[data-theme='dark'] .sdap-page-wrapper { 
+  background-color: #0f172a; 
+  color: #f1f5f9; 
+}
+
+/* ==========================================================================
+   2. HERO SECTION
+   ========================================================================== */
+.sdap-hero-section {
+  padding: 100px 0 80px;
+  background: linear-gradient(135deg, #1e4f94 0%, #1a237e 100%);
+  color: white;
+  text-align: center;
+  margin-bottom: 40px;
+  /* Cool curved edge effect */
+  clip-path: ellipse(150% 100% at 50% 0%);
+}
+
+.sdap-title { 
+  font-weight: 900; 
+  font-size: clamp(2.5rem, 5vw, 3.5rem); 
+  letter-spacing: -1px; 
+}
+
+.sdap-title span { 
+  color: #ffb300; 
+}
+
+.sdap-title-divider {
+  width: 80px;
+  height: 6px;
+  background-color: #ffb300;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.sdap-subtitle { 
+  opacity: 0.8; 
+  font-weight: 500; 
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ==========================================================================
+   3. BENTO CARDS SYSTEM
+   ========================================================================== */
+.bento-card {
+  background: white;
+  padding: 30px;
+  border-radius: 24px;
+  height: 100%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.05);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  position: relative;
+  overflow: hidden;
+}
+
+[data-theme='dark'] .bento-card {
+  background: #1e293b;
+  border-color: rgba(255,255,255,0.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.bento-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(30, 79, 148, 0.15);
+}
+
+.bento-card h3 { 
+  font-weight: 800; 
+  font-size: 1.4rem; 
+  margin-bottom: 15px; 
+  color: #1e4f94; 
+}
+
+[data-theme='dark'] .bento-card h3 { 
+  color: #ffb300; 
+}
+
+/* ==========================================================================
+   4. SPECIFIC CARD STYLES
+   ========================================================================== */
+.main-feature { 
+  border-top: 6px solid #1e4f94; 
+}
+
+.card-icon { 
+  font-size: 2.5rem; 
+  color: #ffb300; 
+  margin-bottom: 10px; 
+}
+
+.highlight-card { 
+  background: #1e4f94; 
+  color: white !important; 
+  border: none;
+}
+
+.highlight-card h3 { 
+  color: #ffb300 !important; 
+}
+
+.float-icon { 
+  position: absolute; 
+  right: -15px; 
+  top: -15px; 
+  font-size: 8rem; 
+  opacity: 0.1; 
+  pointer-events: none;
+}
+
+/* Stats Logic */
+.stats-card .stats-row { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 12px; 
+  margin: 15px 0; 
+}
+
+.stat-item { 
+  display: flex; 
+  justify-content: space-between; 
+  border-bottom: 1px solid rgba(0,0,0,0.05); 
+  padding-bottom: 8px; 
+}
+
+[data-theme='dark'] .stat-item {
+  border-bottom-color: rgba(255,255,255,0.05);
+}
+
+.stat-item strong { 
+  color: #1e4f94; 
+  font-weight: 800;
+}
+
+[data-theme='dark'] .stat-item strong { 
+  color: #ffb300; 
+}
+
+/* ==========================================================================
+   5. INFRASTRUCTURE & SASCI
+   ========================================================================== */
+.infra-item {
+  background: rgba(30, 79, 148, 0.05);
+  padding: 20px;
+  border-radius: 15px;
+  border-left: 5px solid #1e4f94;
+}
+
+.infra-item .amount { 
+  font-weight: 900; 
+  font-size: 1.6rem; 
+  color: #1e4f94; 
+}
+
+.infra-item.accent { 
+  border-left-color: #ffb300; 
+}
+
+[data-theme='dark'] .infra-item { 
+  background: rgba(255,255,255,0.05); 
+}
+
+[data-theme='dark'] .infra-item .amount { 
+  color: #ffb300; 
+}
+
+.infra-sub-item {
+  font-size: 0.85rem;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 10px;
+  text-align: center;
+  font-weight: 800;
+}
+
+[data-theme='dark'] .infra-sub-item { 
+  background: #334155; 
+}
+
+/* NCC Footer Card */
+.ncc-expansion-card {
+  background: linear-gradient(90deg, #1e4f94, #1a237e);
+  color: white;
+  border: none;
+}
+
+.ncc-icon-large { 
+  font-size: 4rem; 
+  color: #ffb300; 
+}
+
+/* ==========================================================================
+   6. TAGS & PILLS (Standardized)
+   ========================================================================== */
+.status-tag, 
+.msp-badge, 
+.total-stat, 
+.khelo-india-tag,
+.event-date-stamp {
+  display: inline-block;
+  margin-top: 15px;
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  padding: 6px 16px;
+  border-radius: 50px;
+  /* Your requested gold color */
+  background: rgba(255, 179, 0, 0.95);
+  color: #1e4f94;
+  letter-spacing: 0.5px;
+}
+
+[data-theme='dark'] .status-tag,
+[data-theme='dark'] .khelo-india-tag,
+[data-theme='dark'] .total-stat { 
+  background: rgba(255, 179, 0, 0.2); 
+  color: #ffb300; 
+}
+
+.event-date-stamp {
+  background: transparent;
+  padding-left: 0;
+  color: #ffb300;
+}
+
+/* ==========================================================================
+   7. RESPONSIVE REFINEMENTS
+   ========================================================================== */
+@media (max-width: 991px) {
+  .sdap-hero-section { 
+    padding: 60px 0; 
+    clip-path: none; 
+  }
+  .sdap-title { font-size: 2.5rem; }
+  .bento-card { padding: 25px; }
+}

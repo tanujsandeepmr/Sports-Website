@@ -33,7 +33,9 @@ import PuducherryInfra1 from './components/Infrastructure/PuducherryInfra1';
 import KaraikalStadium from './components/Infrastructure/Karaikal_Stadium_pg';
 import MaheInfra from './components/Infrastructure/MaheInfra';
 import Mahe_Stadium from './components/Infrastructure/Mahe_Stadium';
+import NCCPage from './components/NCC/NCC_Page';
 import EventsPage from './components/Events/EventsPage';
+import SDAPPage from './components/SDAP/SDAP_Page';
 
 
 function ScrollToTop() {
@@ -69,7 +71,9 @@ function AnimatedRoutes() {
         <Route path="/infrastructure/karaikal-stadium" element={<KaraikalStadium />} />
         <Route path="/infrastructure/mahe" element={<MaheInfra />} />
         <Route path="/infrastructure/mahe/:stadiumId" element={<Mahe_Stadium />} />
+        <Route path="/ncc-puducherry" element={<NCCPage />} />
         <Route path="/events" element={<EventsPage />} />
+        <Route path="/sdap" element={<SDAPPage />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
