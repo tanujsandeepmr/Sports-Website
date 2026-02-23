@@ -105,6 +105,8 @@ const Circular = () => {
     const getBadgeClass = (category) => {
         const cat = category?.toLowerCase() || "";
         if (cat.includes('event')) return 'badge-event';
+        if (cat.includes('notification')) return 'badge-notification';
+        if (cat.includes('circular')) return 'badge-circular';
         if (cat.includes('tender')) return 'badge-tender';
         if (cat.includes('notice')) return 'badge-notice';
         if (cat.includes('training')) return 'badge-training';

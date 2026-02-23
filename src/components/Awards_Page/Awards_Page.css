@@ -1,0 +1,226 @@
+/* ==========================================================================
+   AWARDS PAGE STYLES 
+   ========================================================================== */
+
+.awards-page-wrapper {
+  background-color: var(--site-bg); 
+  color: var(--text-main);
+  min-height: 100vh;
+  padding-top: 0; 
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.awards-hero {
+  padding: 100px 0 80px; 
+  background: linear-gradient(135deg, #1e4f94 0%, #0a192f 100%);
+  color: white;
+  border-bottom: 5px solid #ffb300;
+}
+
+.awards-main-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.awards-main-title span { color: #ffb300; }
+
+.awards-content-card {
+  background: var(--navbar-bg); 
+  padding: 50px;
+  border-radius: 0 50px 0 50px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  border: 1px solid var(--border-color);
+  transition: all 0.3s ease;
+}
+
+.fw-900 { font-weight: 900; }
+
+/* Text Color adjustment for Dark Mode */
+.text-navy { 
+    color: var(--pdy-blue); 
+}
+[data-theme='dark'] .text-navy {
+    color: #93c5fd;
+}
+
+.team-roster-box {
+  background: var(--glass-bg);
+  border-radius: 15px;
+  border: 1px dashed var(--pdy-blue);
+}
+
+.team-tag {
+  font-weight: 900;
+  color: var(--pdy-blue);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+[data-theme='dark'] .team-tag {
+    color: var(--pdy-gold);
+}
+
+.victory-highlight {
+  background: linear-gradient(90deg, #1e4f94, #1a237e);
+  color: white;
+  border-radius: 12px;
+  position: relative;
+}
+
+.silver-medal {
+  color: #cbd5e1; 
+  font-size: 2.5rem;
+  margin-right: 15px;
+}
+
+.italic-praise {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--text-main); 
+  opacity: 0.8;
+  border-left: 4px solid #ffb300;
+  padding-left: 20px;
+}
+
+/* PHOTO MASONRY */
+.masonry-item {
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  background: #000;
+  border: 4px solid var(--navbar-bg); 
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transition: border-color 0.3s ease;
+}
+
+.masonry-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.9;
+}
+
+.aw-large { height: 300px; }
+.aw-small { height: 150px; }
+.aw-wide { height: 200px; }
+
+.img-caption {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background: #ffb300;
+  color: #000;
+  padding: 2px 10px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  border-radius: 4px;
+}
+
+.floating-trophy {
+  position: sticky;
+  top: 140px; 
+  margin-top: 30px;
+  background: #ffb300;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: #1e4f94;
+  margin-left: auto;
+  z-index: 10;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.floating-trophy span {
+  font-size: 0.6rem;
+  font-weight: 900;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.lightbox-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(8px);
+}
+
+.lightbox-content {
+  position: relative;
+  max-width: 90%;
+  max-height: 85vh;
+  z-index: 10001;
+  text-align: center;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 8px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+}
+
+.lightbox-caption {
+  color: white;
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 3rem;
+  z-index: 10002;
+  transition: transform 0.2s;
+}
+
+.lightbox-close:hover { transform: scale(1.1); }
+
+.lightbox-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  font-size: 2.5rem;
+  padding: 15px;
+  border-radius: 50%;
+  z-index: 10002;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.lightbox-nav-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.lightbox-nav-btn.prev { left: 40px; }
+.lightbox-nav-btn.next { right: 40px; }

@@ -264,6 +264,18 @@
     border: 1px solid #c3e6cb;
 }
 
+.badge-circular {
+    background: #faef92;
+    color: #155724;
+    border: 1px solid #faef92;
+}
+
+.badge-notification {
+    background: #aff5f5;
+    color: #155724;
+    border: 1px solid #faef92;
+}
+
 .badge-tender {
     background: #cce5ff;
     color: #004085;

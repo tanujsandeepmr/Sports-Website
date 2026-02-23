@@ -1,10 +1,12 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col, Button } from 'react-bootstrap';
+import { useNavigate } from 'react-router-dom'; // Added for navigation
 import '../Styles/services.css';
 
 const Services = () => {
   const [isVisible, setIsVisible] = useState(false);
   const sectionRef = useRef(null);
+  const navigate = useNavigate(); // Hook for redirection
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -26,24 +28,27 @@ const Services = () => {
   const servicesList = [
     {
       title: "AWARDS",
-      desc: "Celebrated for excellence in driving sustainable growth and creating lasting impact",
+      desc: "Celebrating excellence: Our Beach Volleyball Team secured the Silver Medal at the Khelo India Beach Games 2026.",
       icon: "bi-trophy-fill",
       color: "#e1bee7",
-      iconBg: "linear-gradient(135deg, #f06292, #ba68c8)"
+      iconBg: "linear-gradient(135deg, #f06292, #ba68c8)",
+      path: "/awards" // Target route
     },
     {
       title: "COACHING CENTRE",
-      desc: "Coaching Centre nurtures athletes with expert guidance, structured training, and top-notch facilities to reach their full potential",
+      desc: "Coaching Centre nurtures athletes with expert guidance, structured training, and top-notch facilities to reach their full potential.",
       icon: "bi-person-badge-fill",
       color: "#fff9c4",
-      iconBg: "linear-gradient(135deg, #ffb74d, #fff176)"
+      iconBg: "linear-gradient(135deg, #ffb74d, #fff176)",
+      path: "/coaching" 
     },
     {
       title: "SCHOLARSHIP",
       desc: "Empowering future leaders through recognition of academic excellence and commitment to growth.",
       icon: "bi-mortarboard-fill",
       color: "#ffcdd2",
-      iconBg: "linear-gradient(135deg, #ef5350, #ff8a65)"
+      iconBg: "linear-gradient(135deg, #ef5350, #ff8a65)",
+      path: "/scholarship"
     }
   ];
 
@@ -93,7 +98,12 @@ const Services = () => {
                     <div className="service-text flex-grow-1">
                       <div className="d-flex justify-content-between align-items-start">
                         <h4 className="fw-bold service-title">{service.title}</h4>
-                        <Button className="btn-learn-more-small">Learn More</Button>
+                        <Button 
+                          className="btn-learn-more-small" 
+                          onClick={() => navigate(service.path)}
+                        >
+                          Learn More
+                        </Button>
                       </div>
                       <p className="service-desc mt-2 mb-0">{service.desc}</p>
                     </div>

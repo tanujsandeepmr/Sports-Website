@@ -36,6 +36,7 @@ import Mahe_Stadium from './components/Infrastructure/Mahe_Stadium';
 import NCCPage from './components/NCC/NCC_Page';
 import EventsPage from './components/Events/EventsPage';
 import SDAPPage from './components/SDAP/SDAP_Page';
+import AwardsPage from './components/Awards_Page/Awards_Page';
 
 
 function ScrollToTop() {
@@ -74,6 +75,7 @@ function AnimatedRoutes() {
         <Route path="/ncc-puducherry" element={<NCCPage />} />
         <Route path="/events" element={<EventsPage />} />
         <Route path="/sdap" element={<SDAPPage />} />
+        <Route path="/awards" element={<AwardsPage />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

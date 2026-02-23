@@ -1,14 +1,15 @@
 let searchIndexCache = null;
 
 /**
- * Helper: Calculates similarity between two strings (Levenshtein Distance)
- * Returns a score between 0 (completely different) and 1 (identical)
+ * Calculates similarity between two strings (Levenshtein Distance)
  */
 const getSimilarity = (str1, str2) => {
   const s1 = str1.toLowerCase();
   const s2 = str2.toLowerCase();
   const len1 = s1.length;
   const len2 = s2.length;
+
+  if (Math.abs(len1 - len2) > 3) return 0; // Optimization: skip if lengths are too different
 
   const matrix = Array.from({ length: len1 + 1 }, (_, i) => [i]);
   for (let j = 0; j <= len2; j++) matrix[0][j] = j;
@@ -17,28 +18,23 @@ const getSimilarity = (str1, str2) => {
     for (let j = 1; j <= len2; j++) {
       const cost = s1[i - 1] === s2[j - 1] ? 0 : 1;
       matrix[i][j] = Math.min(
-        matrix[i - 1][j] + 1,      // deletion
-        matrix[i][j - 1] + 1,      // insertion
-        matrix[i - 1][j - 1] + cost // substitution
+        matrix[i - 1][j] + 1,
+        matrix[i][j - 1] + 1,
+        matrix[i - 1][j - 1] + cost
       );
     }
   }
-  const distance = matrix[len1][len2];
-  return 1 - distance / Math.max(len1, len2);
+  return 1 - matrix[len1][len2] / Math.max(len1, len2);
 };
 
-/**
- * Loads the search index with a strict cache-buster.
- */
 export const loadSearchIndex = async () => {
   if (searchIndexCache) return searchIndexCache;
-
   try {
+    // nocache ensures that even if you just ran your node script, the browser sees the new JSON
     const response = await fetch(`/searchIndex.json?nocache=${Date.now()}`);
     if (!response.ok) throw new Error("Search index not found");
     
     searchIndexCache = await response.json();
-    console.log("🔥 Search Brain Loaded with", searchIndexCache.length, "sections");
     return searchIndexCache;
   } catch (error) {
     console.error("❌ Search Load Error:", error);
@@ -46,41 +42,52 @@ export const loadSearchIndex = async () => {
   }
 };
 
-/**
- * Handles exact matches AND fuzzy matches (typos).
- */
 export const searchAllPages = async (query) => {
   const index = await loadSearchIndex();
   const q = query.toLowerCase().trim();
 
-  if (!q) return [];
+  if (!q || q.length < 2) return [];
 
   const results = index.map(item => {
-    const title = item.title.toLowerCase();
-    const content = item.content.toLowerCase();
-    const keywords = (item.keywords || "").toLowerCase();
+    const title = (item.title || "").toLowerCase();
+    const content = (item.content || "").toLowerCase();
     
-    // 1. Exact Match Check (High Priority)
-    const isExact = title.includes(q) || content.includes(q) || keywords.includes(q);
-    
-    // 2. Fuzzy Similarity Check
-    // We check against the title and individual words in the content
-    const titleScore = getSimilarity(q, title);
-    const words = content.split(/\s+/);
-    const maxWordScore = Math.max(...words.map(word => getSimilarity(q, word)));
-    
-    const finalScore = Math.max(titleScore, maxWordScore);
+    // 1. SCORING SYSTEM
+    let score = 0;
+    let isExact = false;
 
-    return { ...item, isExact, fuzzyScore: finalScore };
+    if (title === q) { score += 100; isExact = true; } // Perfect Title Match
+    else if (title.includes(q)) { score += 50; isExact = true; } // Title contains query
+    else if (content.includes(q)) { score += 20; isExact = true; } // Content contains query
+
+    // 2. FUZZY CHECK (only if no exact match found to save CPU)
+    let fuzzyScore = 0;
+    if (!isExact) {
+      const titleSim = getSimilarity(q, title);
+      // Only split into words if the content is reasonably sized
+      const words = content.split(/\s+/).slice(0, 50); 
+      const maxWordScore = Math.max(0, ...words.map(w => getSimilarity(q, w)));
+      fuzzyScore = Math.max(titleSim, maxWordScore);
+    }
+
+    // 3. SNIPPET HIGHLIGHTING
+    // This finds where the word is in the content and centers the snippet around it
+    let displaySnippet = item.snippet;
+    const qIndex = content.indexOf(q);
+    if (qIndex !== -1 && content.length > 70) {
+        const start = Math.max(0, qIndex - 30);
+        const end = Math.min(content.length, qIndex + 40);
+        displaySnippet = (start > 0 ? "..." : "") + item.content.substring(start, end) + "...";
+    }
+
+    return { ...item, isExact, fuzzyScore, searchScore: score, displaySnippet };
   });
 
-  // Filter: Keep if exact match OR similarity > 65% (0.65)
   return results
-    .filter(item => item.isExact || item.fuzzyScore > 0.65)
+    .filter(item => item.isExact || item.fuzzyScore > 0.7) // Slightly stricter fuzzy threshold
     .sort((a, b) => {
-      // Sort priority: Exact matches first, then by priority, then by fuzzy score
-      if (a.isExact && !b.isExact) return -1;
-      if (!a.isExact && b.isExact) return 1;
+      // Sort by the calculated searchScore first, then manual priority, then fuzzy
+      if (b.searchScore !== a.searchScore) return b.searchScore - a.searchScore;
       if (b.priority !== a.priority) return b.priority - a.priority;
       return b.fuzzyScore - a.fuzzyScore;
     });

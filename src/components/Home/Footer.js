@@ -16,7 +16,7 @@ const Footer = () => {
   const hasCounted = sessionStorage.getItem('global_session_counted');
   
   try {
-    // 1. We call the API directly (No proxy needed for counterapi.dev)
+    // 1. We call the API directly 
     const targetUrl = !hasCounted 
       ? `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count/up`
       : `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count`;
@@ -92,16 +92,44 @@ const Footer = () => {
               </div>
 
               <div className="contact-info small opacity-90">
-                <p className="mb-3">For any query regarding this website, please contact the Web Information Manager: T. Sudhakar, Director of School Education.</p>
-                <p className="mb-1"><i className="bi bi-telephone-fill me-2"></i> Phone: 0413-2207202</p>
-                <p className="mb-4"><i className="bi bi-envelope-fill me-2"></i> Email: dse-edn@py.gov.in</p>
-              </div>
+                {/* Manager Title Section */}
+                <div className="manager-box mb-4 p-3 rounded" style={{ background: 'rgba(255,255,255,0.05)', borderLeft: '4px solid #ffb300' }}>
+                  <p className="mb-0">For any query regarding this website, please contact the Web Information Manager</p>
+                  <p className="mb-0 fw-bold text-white">T. Sudhakar, Director of School Education</p>
+                </div>
 
-              <div className="visitor-badge py-2 px-4 rounded-pill d-inline-flex align-items-center shadow-sm" 
-                   style={{ background: '#ffb300', color: '#1a237e', border: '1px solid #ffa000' }}>
-                <span className="live-pulse-dot me-2"></span>
-                <i className="bi bi-people-fill me-2"></i>
-                <span className="fw-bold">Visitors: {visitorCount.toLocaleString()}</span>
+                {/* Contact Details */}
+                <div className="details-grid">
+                  <p className="mb-2 d-flex align-items-start">
+                    <i className="bi bi-geo-alt-fill text-warning me-3 mt-1"></i>
+                    <span><strong>Address:</strong> Directorate Of Sports & Youth Affairs,
+
+                Perunthalaiver Karajar Centenary, Education Complex, Anna Nagar, Nellithope, Puducherry - 605 006. </span>
+                  </p>
+                  
+                  <p className="mb-2 d-flex align-items-center">
+                    <i className="bi bi-alarm-fill text-warning me-3"></i>
+                    <span><strong>Hours:</strong> 8:45 AM – 1:00 PM & 2:00 PM – 5:45 PM</span>
+                  </p>
+
+                  <p className="mb-2 d-flex align-items-center">
+                    <i className="bi bi-telephone-fill text-warning me-3"></i>
+                    <span><strong>Phone:</strong> 0413-2207210, 2207356</span>
+                  </p>
+
+                  <p className="mb-4 d-flex align-items-center">
+                    <i className="bi bi-envelope-fill text-warning me-3"></i>
+                    <span><strong>Email:</strong> <a href="mailto:director-sports@py.gov.in" className="text-white text-decoration-none">director-sports@py.gov.in</a></span>
+                  </p>
+                </div>
+
+                {/* Visitor Badge */}
+                <div className="visitor-badge py-2 px-4 rounded-pill d-inline-flex align-items-center shadow-sm" 
+                    style={{ background: '#ffb300', color: '#1a237e', border: '1px solid #ffa000' }}>
+                  <span className="live-pulse-dot me-2"></span>
+                  <i className="bi bi-people-fill me-2"></i>
+                  <span className="fw-bold">Visitors: {visitorCount.toLocaleString()}</span>
+                </div>
               </div>
             </Col>
 
