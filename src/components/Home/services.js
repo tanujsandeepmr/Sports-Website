@@ -32,7 +32,7 @@ const Services = () => {
       icon: "bi-trophy-fill",
       color: "#e1bee7",
       iconBg: "linear-gradient(135deg, #f06292, #ba68c8)",
-      path: "/awards" // Target route
+      path: "/awards" 
     },
     {
       title: "COACHING CENTRE",
@@ -82,7 +82,7 @@ const Services = () => {
         <Row className="g-5 align-items-center">
           <Col lg={6} className={`reveal-left ${isVisible ? 'active' : ''}`}>
             <div className="services-image-container">
-              <img src="/Assets/Images/Services.jpg" alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
+              <img src="/Assets/Images/FitIndiaCycle6.jpeg" alt="Athletic Development" className="img-fluid rounded-4 shadow-lg" />
             </div>
           </Col>
 

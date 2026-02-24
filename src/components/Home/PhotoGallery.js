@@ -9,10 +9,10 @@ const PhotoGallery = () => {
   const sectionRef = useRef(null);
 
   const previewPhotos = [
-    { src: "/Assets/Images/gallery1.avif", title: "Soccer Excellence", category: "FOOTBALL" },
-    { src: "/Assets/Images/gallery2.jpg", title: "Speed Sprinting", category: "ATHLETICS" },
-    { src: "/Assets/Images/gallery3.jpg", title: "Precision Javelin", category: "TRACK" },
-    { src: "/Assets/Images/gallery4.avif", title: "Hockey Championship", category: "HOCKEY" },
+    { src: "/Assets/Images/Badminton28.jpeg"},
+    { src: "/Assets/Images/Volleyball4.jpeg" },
+    { src: "/Assets/Images/DirectorateActivity8.jpeg" },
+    { src: "/Assets/Images/FitIndiaCycle7.jpeg" },
   ];
 
   useEffect(() => { 

@@ -57,9 +57,7 @@ const GalleryPage = () => {
       date: "Feb 2026",
       count: 20,
       photos: ["/Assets/Images/FitIndiaCycle1.jpeg", "/Assets/Images/FitIndiaCycle4.jpeg", "/Assets/Images/FitIndiaCycle3.jpeg", "/Assets/Images/FitIndiaCycle5.jpeg", "/Assets/Images/FitIndiaCycle2.jpeg",
-         "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/FitIndiaCycle9.jpeg","/Assets/Images/FitIndiaCycle10.jpeg", "/Assets/Images/FitIndiaCycle11.jpeg", "/Assets/Images/FitIndiaCycle12.jpeg",
-        "/Assets/Images/FitIndiaCycle13.jpeg", "/Assets/Images/FitIndiaCycle14.jpeg", "/Assets/Images/FitIndiaCycle15.jpeg","/Assets/Images/FitIndiaCycle16.jpeg", "/Assets/Images/FitIndiaCycle17.jpeg", "/Assets/Images/FitIndiaCycle18.jpeg",
-        "/Assets/Images/FitIndiaCycle19.jpeg", "/Assets/Images/FitIndiaCycle20.jpeg"]
+         "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/FitIndiaCycle9.jpeg"]
     },
     {
       id: 2,
@@ -105,6 +103,15 @@ const GalleryPage = () => {
       count: 3,
       photos: ["/Assets/Images/Sasci1.jpeg", "/Assets/Images/Sasci2.jpeg", "/Assets/Images/Sasci3.jpeg"]
     },
+    {
+      id: 7,
+      title: "Fit India Sundays on Cycles - Karaikal",
+      date: "Feb 2026",
+      count: 11,
+      photos: ["/Assets/Images/FitIndiaCycle10.jpeg", "/Assets/Images/FitIndiaCycle11.jpeg", "/Assets/Images/FitIndiaCycle12.jpeg",
+        "/Assets/Images/FitIndiaCycle13.jpeg", "/Assets/Images/FitIndiaCycle14.jpeg", "/Assets/Images/FitIndiaCycle15.jpeg","/Assets/Images/FitIndiaCycle16.jpeg", "/Assets/Images/FitIndiaCycle17.jpeg", "/Assets/Images/FitIndiaCycle18.jpeg",
+        "/Assets/Images/FitIndiaCycle19.jpeg", "/Assets/Images/FitIndiaCycle20.jpeg"]
+    }
   ];
 
   const handleNextPhoto = useCallback((e) => {

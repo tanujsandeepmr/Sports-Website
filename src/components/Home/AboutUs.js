@@ -66,27 +66,27 @@ const AboutUs = () => {
             </div>
           </Col>
 
-          {/* RIGHT IMAGE GRID - Using Public Paths */}
+          {/* RIGHT IMAGE GRID */}
           <Col lg={6} className={`reveal-right ${isVisible ? 'active' : ''}`}>
             <div className="image-grid">
               <Row className="g-4">
                 <Col xs={12}>
                   <img 
-                    src="/Assets/Images/About_Us_Pic1.webp" 
+                    src="/Assets/Images/Volleyball1.jpeg" 
                     alt="Sports Group" 
-                    className="img-fluid main-about-img shadow" 
+                    className="img-fluid main-about-img1 shadow" 
                   />
                 </Col>
                 <Col xs={6}>
                   <img 
-                    src="/Assets/Images/About_Us_Pic2.jpeg" 
+                    src="/Assets/Images/Badminton16.jpeg" 
                     alt="Volleyball" 
                     className="img-fluid sub-about-img shadow" 
                   />
                 </Col>
                 <Col xs={6}>
                   <img 
-                    src="/Assets/Images/About_Us_Pic3.jpeg" 
+                    src="/Assets/Images/NSDPic11.jpeg" 
                     alt="Badminton" 
                     className="img-fluid sub-about-img shadow" 
                   />
