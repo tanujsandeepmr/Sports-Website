@@ -32,11 +32,12 @@ import PuducherryInfra from './components/Infrastructure/PuducherryInfra';
 import PuducherryInfra1 from './components/Infrastructure/PuducherryInfra1';
 import KaraikalStadium from './components/Infrastructure/Karaikal_Stadium_pg';
 import MaheInfra from './components/Infrastructure/MaheInfra';
-import Mahe_Stadium from './components/Infrastructure/Mahe_Stadium';
+import MaheStadium from './components/Infrastructure/Mahe_Stadium';
 import NCCPage from './components/NCC/NCC_Page';
 import EventsPage from './components/Events/EventsPage';
 import SDAPPage from './components/SDAP/SDAP_Page';
 import AwardsPage from './components/Awards_Page/Awards_Page';
+import Gallery from './components/Gallery/Gallery';
 
 
 function ScrollToTop() {
@@ -71,11 +72,12 @@ function AnimatedRoutes() {
         <Route path="/karaikal" element={<KaraikalInfra />} />
         <Route path="/infrastructure/karaikal-stadium" element={<KaraikalStadium />} />
         <Route path="/infrastructure/mahe" element={<MaheInfra />} />
-        <Route path="/infrastructure/mahe/:stadiumId" element={<Mahe_Stadium />} />
+        <Route path="/infrastructure/mahe/:stadiumId" element={<MaheStadium />} />
         <Route path="/ncc-puducherry" element={<NCCPage />} />
         <Route path="/events" element={<EventsPage />} />
         <Route path="/sdap" element={<SDAPPage />} />
         <Route path="/awards" element={<AwardsPage />} />
+        <Route path="/gallery" element={<Gallery />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

@@ -1,0 +1,265 @@
+import React, { useState, useEffect, useCallback } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { Container, Row, Col, Badge } from 'react-bootstrap';
+import { 
+   IoImagesOutline, IoCalendarOutline, 
+  IoArrowBackOutline, IoArrowForwardOutline, IoChevronBackOutline,
+  IoExpandOutline 
+} from "react-icons/io5";
+import './Gallery.css';
+
+const FolderCover = ({ photos, title, count }) => {
+  const [imgIndex, setImgIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setImgIndex((prev) => (prev + 1) % photos.length);
+    }, 3000); 
+    return () => clearInterval(interval);
+  }, [photos.length]);
+
+  return (
+    <div className="folder-cover">
+      <AnimatePresence mode="wait">
+        <motion.img
+          key={imgIndex}
+          src={photos[imgIndex]}
+          alt={title}
+          initial={{ opacity: 0, scale: 1.1 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0 }}
+          transition={{ duration: 0.8 }}
+          style={{ 
+                width: '100%', 
+                height: '100%', 
+                objectFit: 'cover', 
+                objectPosition: 'center 20%'
+          }}
+        />
+      </AnimatePresence>
+      <div className="folder-meta">
+        <span className="photo-count"><IoImagesOutline /> {count} Photos</span>
+      </div>
+    </div>
+  );
+};
+
+const GalleryPage = () => {
+  const [selectedFolder, setSelectedFolder] = useState(null);
+  const [activePhotoIndex, setActivePhotoIndex] = useState(null);
+
+  useEffect(() => { window.scrollTo(0, 0); }, []);
+
+  const memoryFolders = [
+    {
+      id: 1,
+      title: "Fit India Sundays on Cycles",
+      date: "Feb 2026",
+      count: 20,
+      photos: ["/Assets/Images/FitIndiaCycle1.jpeg", "/Assets/Images/FitIndiaCycle4.jpeg", "/Assets/Images/FitIndiaCycle3.jpeg", "/Assets/Images/FitIndiaCycle5.jpeg", "/Assets/Images/FitIndiaCycle2.jpeg",
+         "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/FitIndiaCycle9.jpeg","/Assets/Images/FitIndiaCycle10.jpeg", "/Assets/Images/FitIndiaCycle11.jpeg", "/Assets/Images/FitIndiaCycle12.jpeg",
+        "/Assets/Images/FitIndiaCycle13.jpeg", "/Assets/Images/FitIndiaCycle14.jpeg", "/Assets/Images/FitIndiaCycle15.jpeg","/Assets/Images/FitIndiaCycle16.jpeg", "/Assets/Images/FitIndiaCycle17.jpeg", "/Assets/Images/FitIndiaCycle18.jpeg",
+        "/Assets/Images/FitIndiaCycle19.jpeg", "/Assets/Images/FitIndiaCycle20.jpeg"]
+    },
+    {
+      id: 2,
+      title: "Directorate Activity Clippings",
+      date: "Jan 2026",
+      count: 15,
+      photos: ["/Assets/Images/DirectorateActivity1.jpeg", "/Assets/Images/DirectorateActivity2.jpeg", "/Assets/Images/DirectorateActivity3.jpeg","/Assets/Images/DirectorateActivity4.jpeg", "/Assets/Images/DirectorateActivity5.jpeg",
+         "/Assets/Images/DirectorateActivity6.jpeg","/Assets/Images/DirectorateActivity7.jpeg", "/Assets/Images/DirectorateActivity8.jpeg", "/Assets/Images/DirectorateActivity9.jpeg", "/Assets/Images/DirectorateActivity11.jpeg",
+         "/Assets/Images/DirectorateActivity13.jpeg", "/Assets/Images/DirectorateActivity14.jpeg", "/Assets/Images/DirectorateActivity15.jpeg"]
+    },
+    {
+      id: 3,
+      title: "Badminton Asia U17 & U15 Junior Championships 2025",
+      date: "Oct 2025",
+      count: 28,
+      photos: ["/Assets/Images/Badminton1.jpeg", "/Assets/Images/Badminton2.jpeg", "/Assets/Images/Badminton3.jpeg","/Assets/Images/Badminton4.jpeg", "/Assets/Images/Badminton5.jpeg",
+         "/Assets/Images/Badminton6.jpeg","/Assets/Images/Badminton7.jpeg", "/Assets/Images/Badminton8.jpeg", "/Assets/Images/Badminton9.jpeg","/Assets/Images/Badminton10.jpeg", 
+         "/Assets/Images/Badminton11.jpeg", "/Assets/Images/Badminton12.jpeg","/Assets/Images/Badminton13.jpeg", "/Assets/Images/Badminton14.jpeg", "/Assets/Images/Badminton15.jpeg",
+         "/Assets/Images/Badminton16.jpeg", "/Assets/Images/Badminton17.jpeg", "/Assets/Images/Badminton18.jpeg","/Assets/Images/Badminton19.jpeg", "/Assets/Images/Badminton20.jpeg", 
+         "/Assets/Images/Badminton21.jpeg","/Assets/Images/Badminton22.jpeg", "/Assets/Images/Badminton23.jpeg", "/Assets/Images/Badminton24.jpeg","/Assets/Images/Badminton25.jpeg",
+         "/Assets/Images/Badminton26.jpeg", "/Assets/Images/Badminton27.jpeg","/Assets/Images/Badminton28.jpeg"]
+    },
+    {
+      id: 4,
+      title: "ISF U15 World School Volleyball Championship 2025",
+      date: "Dec 2025",
+      count: 8,
+      photos: ["/Assets/Images/Volleyball1.jpeg", "/Assets/Images/Volleyball2.jpeg", "/Assets/Images/Volleyball3.jpeg","/Assets/Images/Volleyball4.jpeg", "/Assets/Images/Volleyball5.jpeg"]
+    },
+    {
+      id: 5,
+      title: "National Sports Day Prize Distribution",
+      date: "Sep 2025",
+      count: 12,
+      photos: ["/Assets/Images/NSDPic1.jpeg", "/Assets/Images/NSDPic2.jpeg", "/Assets/Images/NSDPic3.jpeg","/Assets/Images/NSDPic4.jpeg", "/Assets/Images/NSDPic5.jpeg",
+         "/Assets/Images/NSDPic6.jpeg","/Assets/Images/NSDPic7.jpeg", "/Assets/Images/NSDPic8.jpeg", "/Assets/Images/NSDPic9.jpeg", "/Assets/Images/NSDPic10.jpeg",
+         "/Assets/Images/NSDPic11.jpeg", "/Assets/Images/NSDPic12.jpeg"]
+    },
+    {
+      id: 6,
+      title: "Sasci Scheme",
+      date: "Jan 2026",
+      count: 3,
+      photos: ["/Assets/Images/Sasci1.jpeg", "/Assets/Images/Sasci2.jpeg", "/Assets/Images/Sasci3.jpeg"]
+    },
+  ];
+
+  const handleNextPhoto = useCallback((e) => {
+    e?.stopPropagation();
+    if (!selectedFolder) return; 
+    setActivePhotoIndex((prev) => (prev + 1) % selectedFolder.photos.length);
+  }, [selectedFolder]);
+
+  const handlePrevPhoto = useCallback((e) => {
+    e?.stopPropagation();
+    if (!selectedFolder) return;
+    setActivePhotoIndex((prev) => (prev - 1 + selectedFolder.photos.length) % selectedFolder.photos.length);
+  }, [selectedFolder]);
+
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (activePhotoIndex === null) return;
+      if (e.key === 'ArrowRight') handleNextPhoto();
+      if (e.key === 'ArrowLeft') handlePrevPhoto();
+      if (e.key === 'Escape') setActivePhotoIndex(null);
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [activePhotoIndex, handleNextPhoto, handlePrevPhoto]);
+
+  return (
+    <div className="gallery-page-wrapper">
+      <section className="gallery-hero">
+        <Container>
+          <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }}>
+            <Badge className="gallery-badge mb-3">VISUAL ARCHIVE</Badge>
+            <h1 className="gallery-main-title"><span>SPORTS MEMORIES</span></h1>
+            <p className="gallery-subtitle">A professional archive of Puducherry's athletic spirit.</p>
+          </motion.div>
+        </Container>
+      </section>
+
+      <Container className="py-5">
+        <Row className="g-4">
+          {memoryFolders.map((folder) => (
+            <Col lg={4} md={6} key={folder.id}>
+              <motion.div 
+                className="memory-folder-card"
+                whileHover={{ y: -10 }}
+                onClick={() => setSelectedFolder(folder)}
+              >
+                <div className="folder-stack">
+                  <div className="stack-layer layer-3"></div>
+                  <div className="stack-layer layer-2"></div>
+                  <FolderCover photos={folder.photos} title={folder.title} count={folder.count} />
+                </div>
+                
+                {/* UPGRADED FOLDER INFO BADGES */}
+                <div className="folder-info text-center mt-3">
+                  <div className="title-badge-container mb-2">
+                    <h3 className="folder-title-badge">{folder.title}</h3>
+                  </div>
+                  <div className="date-badge-container">
+                    <span className="folder-date-badge">
+                      <IoCalendarOutline /> {folder.date}
+                    </span>
+                  </div>
+                </div>
+              </motion.div>
+            </Col>
+          ))}
+        </Row>
+      </Container>
+
+      {/* 1. FOLDER EXPANDED VIEW */}
+      <AnimatePresence>
+        {selectedFolder && (
+          <motion.div 
+            className="expanded-gallery-overlay"
+            initial={{ opacity: 0, scale: 1.05 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 1.05 }}
+            transition={{ duration: 0.4 }}
+          >
+            <div className="expanded-floating-nav">
+               <button className="nav-pill-btn" onClick={() => setSelectedFolder(null)}>
+                  <IoChevronBackOutline /> Close Archive
+               </button>
+               <div className="folder-name-tag">{selectedFolder.title}</div>
+            </div>
+
+            <Container className="expanded-content-area py-5">
+               <div className="photo-masonry-grid">
+                  {selectedFolder.photos.map((pic, idx) => (
+                    <motion.div 
+                      key={idx}
+                      className="masonry-pic-item"
+                      initial={{ opacity: 0, y: 30, rotate: 0 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      whileHover={{ scale: 1.05, rotate: 0, zIndex: 10 }}
+                      onClick={() => setActivePhotoIndex(idx)}
+                    >
+                      <div className="polaroid-inner">
+                        <div className="polaroid-tape"></div> 
+                        <img src={pic} alt="Memory" />
+                        <div className="polaroid-caption">
+                           <span className="expand-badge">
+                              <IoExpandOutline /> VIEW FULL
+                           </span>
+                        </div>
+                      </div>
+                    </motion.div>
+                  ))}
+               </div>
+            </Container>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* 2. FULL PHOTO VIEW */}
+      <AnimatePresence>
+        {activePhotoIndex !== null && selectedFolder && (
+          <motion.div 
+            className="photo-lightbox"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setActivePhotoIndex(null)}
+            style={{ cursor: 'zoom-out' }}
+          >
+            <button className="lb-close-fixed" onClick={() => setActivePhotoIndex(null)}>
+              <IoChevronBackOutline /> <span>BACK</span>
+            </button>
+            
+            <button className="lb-nav-btn lb-prev" onClick={handlePrevPhoto}>
+              <IoArrowBackOutline />
+            </button>
+
+            <motion.div 
+              className="lb-stage"
+              key={activePhotoIndex}
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              onClick={(e) => e.stopPropagation()}
+              style={{ cursor: 'default' }}
+            >
+              <img src={selectedFolder.photos[activePhotoIndex]} alt="Full view" className="img-fluid" />
+              <div className="lb-counter-pill">
+                {activePhotoIndex + 1} / {selectedFolder.photos.length}
+              </div>
+            </motion.div>
+
+            <button className="lb-nav-btn lb-next" onClick={handleNextPhoto}>
+              <IoArrowForwardOutline />
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </div>
+  );
+};
+
+export default GalleryPage;

@@ -1,21 +1,25 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect } from 'react'; // Removed unused useState
 import { motion } from 'framer-motion';
 import { Container, Row, Col, Badge } from 'react-bootstrap';
 import { GiTrophy, GiProgression, GiFactory, GiAchievement, GiTargetPrize } from "react-icons/gi";
 import './SDAP_Page.css';
 
 const SDAPPage = () => {
-  const [isDarkMode, setIsDarkMode] = useState(false);
+  // Removed 'isDarkMode' state to fix ESLint warning
 
   useEffect(() => {
     window.scrollTo(0, 0);
+    
+    // Theme sync logic (Keeping the observer for future-proofing)
     const checkTheme = () => {
-      const theme = document.documentElement.getAttribute('data-theme');
-      setIsDarkMode(theme === 'dark');
+      // Logic here if you ever need to trigger side-effects on theme change
+      // const theme = document.documentElement.getAttribute('data-theme');
     };
+    
     checkTheme();
     const observer = new MutationObserver(checkTheme);
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    
     return () => observer.disconnect();
   }, []);
 
@@ -33,7 +37,7 @@ const SDAPPage = () => {
 
   return (
     <div className="sdap-page-wrapper">
-      {/* HERO HEADER - Matches NCC/Stadium Tone */}
+      {/* HERO HEADER */}
       <div className="sdap-hero-section">
         <Container>
           <motion.div initial={{ opacity: 0, y: -20 }} animate={{ opacity: 1, y: 0 }}>
@@ -64,7 +68,7 @@ const SDAPPage = () => {
               <motion.div variants={itemVariants} className="bento-card highlight-card">
                 <GiTrophy className="float-icon" style={{ color: accentColor }} />
                 <h3 className="fw-bold text-white">MSP Cash Awards</h3>
-                <p className="text-white-50">The scheme for grant of cash to medal winners of resident of the UT of Puducherry in various sports and events organized by the Ministryof Youth Affairs and Sports (MoYAS) has been proposed and the  guidelines submitted for approval.</p>
+                <p className="text-white-50">The scheme for grant of cash to medal winners of resident of the UT of Puducherry in various sports and events organized by the Ministry of Youth Affairs and Sports (MoYAS) has been proposed and the guidelines submitted for approval.</p>
                 <div className="status-tag" style={{ borderLeftColor: accentColor }}>Scheme 2025</div>
               </motion.div>
             </Col>
@@ -90,7 +94,7 @@ const SDAPPage = () => {
                   <h3 className="fw-bold m-0">National Sports Day</h3>
                   <GiTargetPrize style={{ color: accentColor, fontSize: '1.5rem' }} />
                 </div>
-                <p className="small text">National Sports Day competitions conducted in collaboration with SAI over a period of  8 days for   various sportsand Games. There were 2785 participants from different age category. Prize Distribution Function was organized on 29th September 2025 under the chairmanship of Hon’ble Chief Minister of Puducherry. Sundays on cycle Rally was flagged off by  Hon’ble Lieutenant Governor on 31.08.2025. </p>
+                <p className="small text">National Sports Day competitions conducted in collaboration with SAI over a period of 8 days for various sports and Games. There were 2785 participants from different age category. Prize Distribution Function was organized on 29th September 2025 under the chairmanship of Hon’ble Chief Minister of Puducherry. Sundays on cycle Rally was flagged off by Hon’ble Lieutenant Governor on 31.08.2025. </p>
                 <div className="event-date-stamp fw-bold" style={{ color: accentColor }}>AUG 23 — AUG 31, 2025</div>
               </motion.div>
             </Col>
@@ -145,7 +149,6 @@ const SDAPPage = () => {
                   <Col md={10}>
                     <h3 className="fw-bold" style={{ color: accentColor }}>NCC Cadet Enrolment Expansion</h3>
                     <p className="desc fw-bold" style={{ color: "#ec7403" }}>NCC cadet’s enrolment expansion has commenced so as to cover all the Govt. School children and to train the newly recruited teachers. NCC Camp site infrastructure plan is initiated for which the PWD is to prepare the sketch, DPAR etc. </p>
-
                   </Col>
                 </Row>
               </motion.div>

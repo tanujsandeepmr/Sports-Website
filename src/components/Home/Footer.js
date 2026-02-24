@@ -104,7 +104,7 @@ const Footer = () => {
                     <i className="bi bi-geo-alt-fill text-warning me-3 mt-1"></i>
                     <span><strong>Address:</strong> Directorate Of Sports & Youth Affairs,
 
-                Perunthalaiver Karajar Centenary, Education Complex, Anna Nagar, Nellithope, Puducherry - 605 006. </span>
+                Perunthalaiver Kamarajar Centenary, Education Complex, Anna Nagar, Nellithope, Puducherry - 605 006. </span>
                   </p>
                   
                   <p className="mb-2 d-flex align-items-center">

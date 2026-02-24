@@ -7,14 +7,28 @@ const BASE_DIR = path.join(__dirname, '../components');
 // This ensures that even if the file is named "Awards_Page.js", 
 // the search result points to "/awards"
 const FILE_PATH_MAP = {
+    'Homepage.js': '/',
     'About_Us_Page.js': '/about-us',
-    'About_Us.js': '/', 
-    'Home.js': '/',
-    'Awards_Page.js': '/awards',      // Added mapping for Awards
-    'NCC_Page.js': '/ncc-puducherry', // Added mapping for NCC
-    'EventsPage.js': '/events',       // Added mapping for Events
-    'SDAP_Page.js': '/sdap',          // Added mapping for SDAP
-    'Tender.js': '/tender'            // Added mapping for Tender
+    'Tender.js': '/tender',
+    'Circular.js': '/circulars',
+    'NCC_Page.js': '/ncc-puducherry',
+    'EventsPage.js': '/events',
+    'SDAP_Page.js': '/sdap',
+    'Awards_Page.js': '/awards',
+    'PuducherryInfra.js': '/puducherry',
+    'PuducherryInfra1.js': '/infrastructure/puducherry/:stadiumId',
+    'KaraikalInfra.js': '/karaikal',
+    'Karaikal_Stadium_pg.js': '/infrastructure/karaikal-stadium',
+    'MaheInfra.js': '/infrastructure/mahe',
+    'Mahe_Stadium.js': '/infrastructure/mahe/:stadiumId',
+    'AccessibilityStatement.js': '/accessibility-statement',
+    'CopyrightPolicy.js': '/copyright',
+    'FAQ.js': '/faq',
+    'HyperlinkPolicy.js': '/hyperlink-policy',
+    'PrivacyPolicy.js': '/privacy-policy',
+    'TermsOfUse.js': '/terms',
+    'Disclaimer.js': '/disclaimer',
+    'Gallery.js': '/gallery',
 };
 
 const getAutoDirs = () => {
@@ -98,7 +112,6 @@ try {
     // 3. CLEANING DUPLICATES
     const finalIndex = Object.values(
         searchIndex.reduce((acc, item) => {
-            // Unique key based on path and partial content to avoid flooding search with similar lines
             const key = `${item.path}-${item.content.substring(0, 30)}`;
             if (!acc[key] || item.priority > acc[key].priority) acc[key] = item;
             return acc;

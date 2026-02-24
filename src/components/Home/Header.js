@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect } from 'react'; // Removed unused useMemo
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 
@@ -8,7 +8,6 @@ import '../Styles/Header.css';
 const Header = ({ onSearch }) => { 
   // State Management
   const [showNss, setShowNss] = useState(false);
-  const [showPuducherry, setShowPuducherry] = useState(false); 
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [showSlider, setShowSlider] = useState(false);
   const [currentFontSize, setCurrentFontSize] = useState(16);
@@ -65,7 +64,7 @@ const Header = ({ onSearch }) => {
   // SMART SKIP LOGIC
   const handleSkipToMain = (e) => {
     e.preventDefault();
-    const sections = document.querySelectorAll('section, main, .ncc-page, .about-page-wrapper');
+    const sections = document.querySelectorAll('section, main, .ncc-page, .about-page-wrapper, .awards-page-wrapper');
     const headerOffset = -5; 
     const currentScroll = window.pageYOffset || document.documentElement.scrollTop;
     let targetElement = null;
@@ -100,6 +99,7 @@ const Header = ({ onSearch }) => {
           if (id.includes('infra')) icon = 'bi-building';
           if (id.includes('event')) icon = 'bi-calendar-event';
           if (id.includes('contact')) icon = 'bi-telephone';
+          if (id.includes('award')) icon = 'bi-trophy-fill'; 
           return { ...item, title: displayTitle, icon, uniqueKey: `${item.path}-${item.id}-${index}`, category: item.id === "home" ? "PAGE" : "SECTION" };
         });
       setFilteredSuggestions(resultsWithIcons);
@@ -320,6 +320,7 @@ const Header = ({ onSearch }) => {
                 <NavDropdown.Item as={Link} to="/about#objectives">Objectives</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#mission">Mission & Vision</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#structure">Organisation Structure</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/awards">Awards</NavDropdown.Item> 
               </NavDropdown>
 
               <NavDropdown title="Services" show={activeKey === 'services'} onMouseEnter={() => setActiveKey('services')} onMouseLeave={() => { setActiveKey(null); setShowNss(false); }} id="services-dropdown" className="hover-dropdown">
@@ -343,18 +344,16 @@ const Header = ({ onSearch }) => {
               <Nav.Link onClick={() => navigate('/sdap')} className="nav-link px-2 custom-nav-item">SDAP</Nav.Link>
               <Nav.Link onClick={() => handleSectionClick('yoga')} className="nav-link px-2">Yoga Cell</Nav.Link>
               
-              <NavDropdown title="Infrastructure" show={activeKey === 'infra'} onMouseEnter={() => setActiveKey('infra')} onMouseLeave={() => { setActiveKey(null); setShowPuducherry(false); }} id="infrastructure-dropdown" className="hover-dropdown">
-                <div className="position-relative" onMouseEnter={() => setShowPuducherry(true)} onMouseLeave={() => setShowPuducherry(false)}>
+              <NavDropdown title="Infrastructure" show={activeKey === 'infra'} onMouseEnter={() => setActiveKey('infra')} onMouseLeave={() => setActiveKey(null)} id="infrastructure-dropdown" className="hover-dropdown">
                 <NavDropdown.Item as={Link} to="/puducherry" onClick={handleClose}>Puducherry</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/karaikal" onClick={handleClose}>Karaikal</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/infrastructure/mahe" onClick={handleClose}>Mahe</NavDropdown.Item>
                 <NavDropdown.Item onClick={() => handleSectionClick('yanam')}>Yanam</NavDropdown.Item>
-                </div>
               </NavDropdown>
 
               <NavDropdown title="Media" show={activeKey === 'media'} onMouseEnter={() => setActiveKey('media')} onMouseLeave={() => setActiveKey(null)} id="media-dropdown" className="hover-dropdown">
                 <NavDropdown.Item onClick={() => handleSectionClick('press-release')}>Press Release</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('gallery')}>Gallery</NavDropdown.Item>
+                <NavDropdown.Item onClick={() => { navigate('/gallery'); handleClose(); }}>Gallery</NavDropdown.Item>
               </NavDropdown>
 
               <Nav.Link 
@@ -367,7 +366,6 @@ const Header = ({ onSearch }) => {
               </Nav.Link>
             </div>
 
-            {/* ACTION AREA - Fixed Icons and Floating Logic */}
             <div className="d-flex align-items-center gap-2 position-relative">
               <motion.div 
                 whileHover={{ scale: 1.1 }}
@@ -382,7 +380,6 @@ const Header = ({ onSearch }) => {
                 <i className="bi bi-grid-fill fs-5"></i>
               </div>
 
-              {/* FLOATING DROPDOWN */}
               <AnimatePresence>
                 {isSearchOpen && (
                   <motion.div 
@@ -478,7 +475,7 @@ const Header = ({ onSearch }) => {
                 <NavDropdown title="Media Hub" id="slide-media" className="slide-link-dropdown" show={activeSlideKey === 'media-slide'} onClick={() => toggleSlideKey('media-slide')}>
                     <NavDropdown.Item onClick={() => handleSectionClick('press-release')}>Press Release</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('latest-news')}>Latest News</NavDropdown.Item>
-                    <NavDropdown.Item onClick={() => handleSectionClick('gallery')}>Gallery</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => { navigate('/gallery'); handleClose(); }}>Gallery</NavDropdown.Item>
                 </NavDropdown>
 
                 <Nav.Link onClick={() => handleSectionClick('policy')} className="slide-link">Policy</Nav.Link>

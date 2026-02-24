@@ -1,10 +1,10 @@
-/* THEME VARIABLES - Default Light */
+/* THEME VARIABLES */
 :root {
     --infra-bg: #f8fafc;
     --infra-card-bg: #ffffff;
     --infra-text-main: #1e293b;
     --infra-text-muted: #64748b;
-    --infra-accent: #1e4f94; /* Professional Blue */
+    --infra-accent: #1e4f94; 
     --infra-border: rgba(0, 0, 0, 0.05);
     --infra-shadow: rgba(0, 0, 0, 0.1);
     --infra-title-stroke: #1e293b;
@@ -16,7 +16,7 @@
     --infra-card-bg: #1e293b;
     --infra-text-main: #ffffff;
     --infra-text-muted: #94a3b8;
-    --infra-accent: #ffb300; /* Gold for Dark Mode */
+    --infra-accent: #ffb300; 
     --infra-border: rgba(255, 255, 255, 0.1);
     --infra-shadow: rgba(0, 0, 0, 0.4);
     --infra-title-stroke: #ffffff;
@@ -125,7 +125,7 @@
 }
 
 [data-theme='dark'] .card-badge {
-    color: #0f172a; /* Black text on gold for dark mode */
+    color: #0f172a; 
 }
 
 /* Info Section */
