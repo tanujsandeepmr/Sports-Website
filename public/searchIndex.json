@@ -960,277 +960,7 @@
     "snippet": "23 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-875",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "6:00 am",
-    "snippet": "6:00 AM"
-  },
-  {
-    "uid": "idx-EventsPage.js-893",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "major dhyan chand trophy",
-    "snippet": "Major Dhyan Chand Trophy"
-  },
-  {
-    "uid": "idx-EventsPage.js-931",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "hockey championship",
-    "snippet": "Hockey Championship"
-  },
-  {
-    "uid": "idx-EventsPage.js-964",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "future olympian",
-    "snippet": "Future Olympian"
-  },
-  {
-    "uid": "idx-EventsPage.js-993",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "achariya engineering college, villianur",
-    "snippet": "Achariya Engineering College, Villianur"
-  },
-  {
-    "uid": "idx-EventsPage.js-1087",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "300 players participated to celebrate the wizard of hockey.",
-    "snippet": "300 players participated to celebrate the wizard of hockey."
-  },
-  {
-    "uid": "idx-EventsPage.js-1159",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-1.png",
-    "snippet": "/Assets/Images/kheloeve-1.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-1192",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-1-1.png",
-    "snippet": "/Assets/Images/kheloeve-1-1.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-1271",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "10:00 am",
-    "snippet": "10:00 AM"
-  },
-  {
-    "uid": "idx-EventsPage.js-1290",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "kids sports meet",
-    "snippet": "Kids Sports Meet"
-  },
-  {
-    "uid": "idx-EventsPage.js-1320",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "future olympians",
-    "snippet": "Future Olympians"
-  },
-  {
-    "uid": "idx-EventsPage.js-1350",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "under-10",
-    "snippet": "Under-10"
-  },
-  {
-    "uid": "idx-EventsPage.js-1372",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "indira gandhi stadium, uppalam",
-    "snippet": "Indira Gandhi Stadium, Uppalam"
-  },
-  {
-    "uid": "idx-EventsPage.js-1462",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "250 kids participated in this grassroots olympian focused event.",
-    "snippet": "250 kids participated in this grassroots Olympian focused event."
-  },
-  {
-    "uid": "idx-EventsPage.js-1539",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-2.png",
-    "snippet": "/Assets/Images/kheloeve-2.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-1572",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-2-1.png",
-    "snippet": "/Assets/Images/kheloeve-2-1.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-1621",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "workers",
-    "snippet": "workers"
-  },
-  {
-    "uid": "idx-EventsPage.js-1638",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "25 aug",
-    "snippet": "25 Aug"
-  },
-  {
-    "uid": "idx-EventsPage.js-1654",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "8:00 am",
-    "snippet": "8:00 AM"
-  },
-  {
-    "uid": "idx-EventsPage.js-1672",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "front line workers meet",
-    "snippet": "Front Line Workers Meet"
-  },
-  {
-    "uid": "idx-EventsPage.js-1709",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "health day",
-    "snippet": "Health Day"
-  },
-  {
-    "uid": "idx-EventsPage.js-1733",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "well-being",
-    "snippet": "Well-being"
-  },
-  {
-    "uid": "idx-EventsPage.js-1757",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "oulgaret municipality",
-    "snippet": "Oulgaret Municipality"
-  },
-  {
-    "uid": "idx-EventsPage.js-1842",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "200 green warriors participated in matches focused on wellbeing.",
-    "snippet": "200 Green Warriors participated in matches focused on wellbeing."
-  },
-  {
-    "uid": "idx-EventsPage.js-1919",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-3.png",
-    "snippet": "/Assets/Images/kheloeve-3.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-1952",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-3-1.png",
-    "snippet": "/Assets/Images/kheloeve-3-1.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-2005",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": ", date:",
-    "snippet": ", date:"
-  },
-  {
-    "uid": "idx-EventsPage.js-2021",
+    "uid": "idx-EventsPage.js-870",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1240,7 +970,7 @@
     "snippet": ", time:"
   },
   {
-    "uid": "idx-EventsPage.js-2038",
+    "uid": "idx-EventsPage.js-887",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1250,7 +980,7 @@
     "snippet": ", title:"
   },
   {
-    "uid": "idx-EventsPage.js-2070",
+    "uid": "idx-EventsPage.js-922",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1260,7 +990,7 @@
     "snippet": ", subtitle:"
   },
   {
-    "uid": "idx-EventsPage.js-2105",
+    "uid": "idx-EventsPage.js-955",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1270,7 +1000,7 @@
     "snippet": ", category:"
   },
   {
-    "uid": "idx-EventsPage.js-2139",
+    "uid": "idx-EventsPage.js-984",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1280,7 +1010,7 @@
     "snippet": ", location:"
   },
   {
-    "uid": "idx-EventsPage.js-2224",
+    "uid": "idx-EventsPage.js-1075",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1290,7 +1020,7 @@
     "snippet": ", description:"
   },
   {
-    "uid": "idx-EventsPage.js-2306",
+    "uid": "idx-EventsPage.js-1151",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1300,7 +1030,67 @@
     "snippet": ", images: ["
   },
   {
-    "uid": "idx-EventsPage.js-2351",
+    "uid": "idx-EventsPage.js-1196",
+    "id": "lg",
+    "path": "/events",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "LG",
+    "content": "/assets/images/kheloeve-1-1.png",
+    "snippet": "/Assets/Images/kheloeve-1-1.png"
+  },
+  {
+    "uid": "idx-EventsPage.js-1580",
+    "id": "lg",
+    "path": "/events",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "LG",
+    "content": "/assets/images/kheloeve-2-1.png",
+    "snippet": "/Assets/Images/kheloeve-2-1.png"
+  },
+  {
+    "uid": "idx-EventsPage.js-1629",
+    "id": "lg",
+    "path": "/events",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "LG",
+    "content": "workers",
+    "snippet": "workers"
+  },
+  {
+    "uid": "idx-EventsPage.js-1646",
+    "id": "lg",
+    "path": "/events",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "LG",
+    "content": "25 aug",
+    "snippet": "25 Aug"
+  },
+  {
+    "uid": "idx-EventsPage.js-1964",
+    "id": "lg",
+    "path": "/events",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "LG",
+    "content": "/assets/images/kheloeve-3-1.png",
+    "snippet": "/Assets/Images/kheloeve-3-1.png"
+  },
+  {
+    "uid": "idx-EventsPage.js-2017",
+    "id": "lg",
+    "path": "/events",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "LG",
+    "content": ", date:",
+    "snippet": ", date:"
+  },
+  {
+    "uid": "idx-EventsPage.js-2367",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1310,7 +1100,7 @@
     "snippet": "/Assets/Images/kheloeve-4-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-2400",
+    "uid": "idx-EventsPage.js-2416",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1320,7 +1110,7 @@
     "snippet": "volleyball"
   },
   {
-    "uid": "idx-EventsPage.js-2420",
+    "uid": "idx-EventsPage.js-2436",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1330,67 +1120,7 @@
     "snippet": "26 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-2455",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "inter dept tournament",
-    "snippet": "Inter Dept Tournament"
-  },
-  {
-    "uid": "idx-EventsPage.js-2490",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "volleyball & throwball",
-    "snippet": "Volleyball & Throwball"
-  },
-  {
-    "uid": "idx-EventsPage.js-2526",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "govt competition",
-    "snippet": "Govt Competition"
-  },
-  {
-    "uid": "idx-EventsPage.js-2556",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "lawspet stadium",
-    "snippet": "Lawspet Stadium"
-  },
-  {
-    "uid": "idx-EventsPage.js-2634",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "250 staff participated to foster competitive spirit.",
-    "snippet": "250 staff participated to foster competitive spirit."
-  },
-  {
-    "uid": "idx-EventsPage.js-2699",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-5.png",
-    "snippet": "/Assets/Images/kheloeve-5.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-2732",
+    "uid": "idx-EventsPage.js-2752",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1400,77 +1130,7 @@
     "snippet": "/Assets/Images/kheloeve-5-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-2811",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "5:00 pm",
-    "snippet": "5:00 PM"
-  },
-  {
-    "uid": "idx-EventsPage.js-2829",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "divine yoga for women",
-    "snippet": "Divine Yoga for Women"
-  },
-  {
-    "uid": "idx-EventsPage.js-2864",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "physical literacy",
-    "snippet": "Physical Literacy"
-  },
-  {
-    "uid": "idx-EventsPage.js-2895",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "meditative manifestation",
-    "snippet": "Meditative Manifestation"
-  },
-  {
-    "uid": "idx-EventsPage.js-2933",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "mudaliyarpet hall",
-    "snippet": "Mudaliyarpet Hall"
-  },
-  {
-    "uid": "idx-EventsPage.js-3009",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "210 home makers participated in this mass programme.",
-    "snippet": "210 Home makers participated in this mass programme."
-  },
-  {
-    "uid": "idx-EventsPage.js-3074",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-6.png",
-    "snippet": "/Assets/Images/kheloeve-6.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-3107",
+    "uid": "idx-EventsPage.js-3131",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1480,7 +1140,7 @@
     "snippet": "/Assets/Images/kheloeve-6-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-3156",
+    "uid": "idx-EventsPage.js-3180",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1490,7 +1150,7 @@
     "snippet": "gated"
   },
   {
-    "uid": "idx-EventsPage.js-3171",
+    "uid": "idx-EventsPage.js-3195",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1500,77 +1160,7 @@
     "snippet": "27 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-3187",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "2:00 pm",
-    "snippet": "2:00 PM"
-  },
-  {
-    "uid": "idx-EventsPage.js-3205",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "gated community meet",
-    "snippet": "Gated Community Meet"
-  },
-  {
-    "uid": "idx-EventsPage.js-3239",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "vinayagar chathurthi sports",
-    "snippet": "Vinayagar Chathurthi Sports"
-  },
-  {
-    "uid": "idx-EventsPage.js-3280",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "community outreach",
-    "snippet": "Community Outreach"
-  },
-  {
-    "uid": "idx-EventsPage.js-3312",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "sri nivas towers",
-    "snippet": "Sri Nivas Towers"
-  },
-  {
-    "uid": "idx-EventsPage.js-3387",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "200 residents participated in festive sports celebrations.",
-    "snippet": "200 Residents participated in festive sports celebrations."
-  },
-  {
-    "uid": "idx-EventsPage.js-3458",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-7.png",
-    "snippet": "/Assets/Images/kheloeve-7.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-3491",
+    "uid": "idx-EventsPage.js-3519",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1580,7 +1170,7 @@
     "snippet": "/Assets/Images/kheloeve-7-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-3540",
+    "uid": "idx-EventsPage.js-3568",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1590,7 +1180,7 @@
     "snippet": "marathon"
   },
   {
-    "uid": "idx-EventsPage.js-3558",
+    "uid": "idx-EventsPage.js-3586",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1600,57 +1190,7 @@
     "snippet": "28 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-3614",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "sports for all",
-    "snippet": "Sports for All"
-  },
-  {
-    "uid": "idx-EventsPage.js-3642",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "coastal run",
-    "snippet": "Coastal Run"
-  },
-  {
-    "uid": "idx-EventsPage.js-3667",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "gandhi thidal, beach road",
-    "snippet": "Gandhi Thidal, Beach Road"
-  },
-  {
-    "uid": "idx-EventsPage.js-3752",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "175 students participated in this scenic coastal run.",
-    "snippet": "175 students participated in this scenic coastal run."
-  },
-  {
-    "uid": "idx-EventsPage.js-3818",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-8.png",
-    "snippet": "/Assets/Images/kheloeve-8.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-3851",
+    "uid": "idx-EventsPage.js-3883",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1660,7 +1200,7 @@
     "snippet": "/Assets/Images/kheloeve-8-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-3900",
+    "uid": "idx-EventsPage.js-3932",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1670,77 +1210,7 @@
     "snippet": "debate"
   },
   {
-    "uid": "idx-EventsPage.js-3932",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "3:00 pm",
-    "snippet": "3:00 PM"
-  },
-  {
-    "uid": "idx-EventsPage.js-3950",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "elocution & debates",
-    "snippet": "Elocution & Debates"
-  },
-  {
-    "uid": "idx-EventsPage.js-3983",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "khelo india discussion",
-    "snippet": "Khelo India Discussion"
-  },
-  {
-    "uid": "idx-EventsPage.js-4019",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "academic sports",
-    "snippet": "Academic Sports"
-  },
-  {
-    "uid": "idx-EventsPage.js-4048",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "presidency school, reddiyarpalayam",
-    "snippet": "Presidency School, Reddiyarpalayam"
-  },
-  {
-    "uid": "idx-EventsPage.js-4141",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "150 students debated on indian sports in the world arena.",
-    "snippet": "150 students debated on Indian sports in the world arena."
-  },
-  {
-    "uid": "idx-EventsPage.js-4211",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-9.png",
-    "snippet": "/Assets/Images/kheloeve-9.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-4244",
+    "uid": "idx-EventsPage.js-4280",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1750,7 +1220,7 @@
     "snippet": "/Assets/Images/kheloeve-9-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-4293",
+    "uid": "idx-EventsPage.js-4329",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1760,7 +1230,7 @@
     "snippet": "health"
   },
   {
-    "uid": "idx-EventsPage.js-4309",
+    "uid": "idx-EventsPage.js-4345",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1770,67 +1240,7 @@
     "snippet": "29 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-4344",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "mega sports health camp",
-    "snippet": "Mega Sports Health Camp"
-  },
-  {
-    "uid": "idx-EventsPage.js-4381",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "wellness for athletes",
-    "snippet": "Wellness for Athletes"
-  },
-  {
-    "uid": "idx-EventsPage.js-4416",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "athlete wellness",
-    "snippet": "Athlete Wellness"
-  },
-  {
-    "uid": "idx-EventsPage.js-4446",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "indira gandhi medical college",
-    "snippet": "Indira Gandhi Medical College"
-  },
-  {
-    "uid": "idx-EventsPage.js-4537",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "comprehensive health camp for regional coaching centres.",
-    "snippet": "Comprehensive health camp for regional coaching centres."
-  },
-  {
-    "uid": "idx-EventsPage.js-4606",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-11.png",
-    "snippet": "/Assets/Images/kheloeve-11.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-4640",
+    "uid": "idx-EventsPage.js-4680",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1840,7 +1250,7 @@
     "snippet": "/Assets/Images/kheloeve-10-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-4690",
+    "uid": "idx-EventsPage.js-4730",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1850,57 +1260,7 @@
     "snippet": "senior"
   },
   {
-    "uid": "idx-EventsPage.js-4740",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "senior citizen meet",
-    "snippet": "Senior Citizen Meet"
-  },
-  {
-    "uid": "idx-EventsPage.js-4773",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "fitness and recreational",
-    "snippet": "Fitness and Recreational"
-  },
-  {
-    "uid": "idx-EventsPage.js-4811",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "active aging",
-    "snippet": "Active Aging"
-  },
-  {
-    "uid": "idx-EventsPage.js-4837",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "lawspet sports ground",
-    "snippet": "Lawspet Sports Ground"
-  },
-  {
-    "uid": "idx-EventsPage.js-4914",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "175 senior citizens participated in recreational games.",
-    "snippet": "175 senior citizens participated in recreational games."
-  },
-  {
-    "uid": "idx-EventsPage.js-5016",
+    "uid": "idx-EventsPage.js-5060",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1910,7 +1270,7 @@
     "snippet": "/Assets/Images/kheloeve-11-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-5066",
+    "uid": "idx-EventsPage.js-5110",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1920,7 +1280,7 @@
     "snippet": "tennis"
   },
   {
-    "uid": "idx-EventsPage.js-5082",
+    "uid": "idx-EventsPage.js-5126",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -1930,77 +1290,7 @@
     "snippet": "30 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-5098",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "7:00 am",
-    "snippet": "7:00 AM"
-  },
-  {
-    "uid": "idx-EventsPage.js-5116",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "officers tennis match",
-    "snippet": "Officers Tennis Match"
-  },
-  {
-    "uid": "idx-EventsPage.js-5151",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "administrative fitness",
-    "snippet": "Administrative Fitness"
-  },
-  {
-    "uid": "idx-EventsPage.js-5187",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "exhibition match",
-    "snippet": "Exhibition Match"
-  },
-  {
-    "uid": "idx-EventsPage.js-5217",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "gorimedu court",
-    "snippet": "Gorimedu Court"
-  },
-  {
-    "uid": "idx-EventsPage.js-5292",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "top administrative officers leading by example.",
-    "snippet": "Top administrative officers leading by example."
-  },
-  {
-    "uid": "idx-EventsPage.js-5352",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-12.png",
-    "snippet": "/Assets/Images/kheloeve-12.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-5386",
+    "uid": "idx-EventsPage.js-5434",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2010,7 +1300,7 @@
     "snippet": "/Assets/Images/kheloeve-12-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-5436",
+    "uid": "idx-EventsPage.js-5484",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2020,67 +1310,7 @@
     "snippet": "badminton"
   },
   {
-    "uid": "idx-EventsPage.js-5489",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "heads badminton match",
-    "snippet": "Heads Badminton Match"
-  },
-  {
-    "uid": "idx-EventsPage.js-5524",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "flexible fitness",
-    "snippet": "Flexible Fitness"
-  },
-  {
-    "uid": "idx-EventsPage.js-5554",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "leadership match",
-    "snippet": "Leadership Match"
-  },
-  {
-    "uid": "idx-EventsPage.js-5584",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "lawspet court",
-    "snippet": "Lawspet Court"
-  },
-  {
-    "uid": "idx-EventsPage.js-5657",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "department and institution heads in a friendly show match.",
-    "snippet": "Department and Institution Heads in a friendly show match."
-  },
-  {
-    "uid": "idx-EventsPage.js-5728",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-13.png",
-    "snippet": "/Assets/Images/kheloeve-13.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-5762",
+    "uid": "idx-EventsPage.js-5814",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2090,7 +1320,7 @@
     "snippet": "/Assets/Images/kheloeve-13-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-5812",
+    "uid": "idx-EventsPage.js-5864",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2100,7 +1330,7 @@
     "snippet": "rally"
   },
   {
-    "uid": "idx-EventsPage.js-5827",
+    "uid": "idx-EventsPage.js-5879",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2110,67 +1340,7 @@
     "snippet": "31 Aug"
   },
   {
-    "uid": "idx-EventsPage.js-5861",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "national sports day rally",
-    "snippet": "National Sports Day Rally"
-  },
-  {
-    "uid": "idx-EventsPage.js-5900",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "sundays on cycles",
-    "snippet": "Sundays on Cycles"
-  },
-  {
-    "uid": "idx-EventsPage.js-5931",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "fit india campaign",
-    "snippet": "Fit India campaign"
-  },
-  {
-    "uid": "idx-EventsPage.js-5963",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "gandhi thidal",
-    "snippet": "Gandhi Thidal"
-  },
-  {
-    "uid": "idx-EventsPage.js-6045",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "300 cyclists celebrated national sports day.",
-    "snippet": "300 Cyclists celebrated National Sports Day."
-  },
-  {
-    "uid": "idx-EventsPage.js-6102",
-    "id": "lg",
-    "path": "/events",
-    "type": "PAGE CONTENT",
-    "priority": 1,
-    "title": "LG",
-    "content": "/assets/images/kheloeve-14.png",
-    "snippet": "/Assets/Images/kheloeve-14.png"
-  },
-  {
-    "uid": "idx-EventsPage.js-6136",
+    "uid": "idx-EventsPage.js-6192",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2180,7 +1350,7 @@
     "snippet": "/Assets/Images/kheloeve-14-1.png"
   },
   {
-    "uid": "idx-EventsPage.js-6414",
+    "uid": "idx-EventsPage.js-6470",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2190,7 +1360,7 @@
     "snippet": "hsl(27, 79%, 87%)"
   },
   {
-    "uid": "idx-EventsPage.js-7129",
+    "uid": "idx-EventsPage.js-7185",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2200,7 +1370,7 @@
     "snippet": "ArrowRight"
   },
   {
-    "uid": "idx-EventsPage.js-7178",
+    "uid": "idx-EventsPage.js-7234",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2210,7 +1380,7 @@
     "snippet": "ArrowLeft"
   },
   {
-    "uid": "idx-EventsPage.js-7242",
+    "uid": "idx-EventsPage.js-7298",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2220,7 +1390,7 @@
     "snippet": "keydown"
   },
   {
-    "uid": "idx-EventsPage.js-7298",
+    "uid": "idx-EventsPage.js-7354",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2230,7 +1400,7 @@
     "snippet": "mousemove"
   },
   {
-    "uid": "idx-EventsPage.js-7557",
+    "uid": "idx-EventsPage.js-7613",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2240,7 +1410,7 @@
     "snippet": "events-page-landscape pt-0"
   },
   {
-    "uid": "idx-EventsPage.js-7787",
+    "uid": "idx-EventsPage.js-7843",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2250,7 +1420,7 @@
     "snippet": "custom-nav-cursor"
   },
   {
-    "uid": "idx-EventsPage.js-8048",
+    "uid": "idx-EventsPage.js-8104",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2260,7 +1430,7 @@
     "snippet": "cursor-ring"
   },
   {
-    "uid": "idx-EventsPage.js-8150",
+    "uid": "idx-EventsPage.js-8206",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2270,7 +1440,7 @@
     "snippet": "cursor-arrow"
   },
   {
-    "uid": "idx-EventsPage.js-8224",
+    "uid": "idx-EventsPage.js-8280",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2280,7 +1450,7 @@
     "snippet": "rotate(90deg)"
   },
   {
-    "uid": "idx-EventsPage.js-8242",
+    "uid": "idx-EventsPage.js-8298",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2290,7 +1460,7 @@
     "snippet": "rotate(-90deg)"
   },
   {
-    "uid": "idx-EventsPage.js-8411",
+    "uid": "idx-EventsPage.js-8467",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2300,7 +1470,7 @@
     "snippet": "events-hero-landscape mt-0"
   },
   {
-    "uid": "idx-EventsPage.js-8465",
+    "uid": "idx-EventsPage.js-8521",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2310,7 +1480,7 @@
     "snippet": "hero-overlay-landscape"
   },
   {
-    "uid": "idx-EventsPage.js-8527",
+    "uid": "idx-EventsPage.js-8583",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2320,7 +1490,7 @@
     "snippet": "position-relative"
   },
   {
-    "uid": "idx-EventsPage.js-8576",
+    "uid": "idx-EventsPage.js-8632",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2330,7 +1500,7 @@
     "snippet": "hero-flex-wrapper"
   },
   {
-    "uid": "idx-EventsPage.js-8629",
+    "uid": "idx-EventsPage.js-8685",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2340,7 +1510,7 @@
     "snippet": "hero-text-content"
   },
   {
-    "uid": "idx-EventsPage.js-8687",
+    "uid": "idx-EventsPage.js-8743",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2350,7 +1520,7 @@
     "snippet": "gov-label-landscape"
   },
   {
-    "uid": "idx-EventsPage.js-8708",
+    "uid": "idx-EventsPage.js-8764",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2360,7 +1530,7 @@
     "snippet": "Government of Puducherry"
   },
   {
-    "uid": "idx-EventsPage.js-8776",
+    "uid": "idx-EventsPage.js-8832",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2370,7 +1540,7 @@
     "snippet": "main-event-title-landscape"
   },
   {
-    "uid": "idx-EventsPage.js-8804",
+    "uid": "idx-EventsPage.js-8860",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2380,7 +1550,7 @@
     "snippet": "KHELO PUDUCHERRY"
   },
   {
-    "uid": "idx-EventsPage.js-8827",
+    "uid": "idx-EventsPage.js-8883",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2390,7 +1560,7 @@
     "snippet": "MAHATSAV"
   },
   {
-    "uid": "idx-EventsPage.js-8883",
+    "uid": "idx-EventsPage.js-8939",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2400,7 +1570,7 @@
     "snippet": "event-range-landscape"
   },
   {
-    "uid": "idx-EventsPage.js-8906",
+    "uid": "idx-EventsPage.js-8962",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2410,7 +1580,7 @@
     "snippet": "National Sports Day 2025 | 23rd — 31st August"
   },
   {
-    "uid": "idx-EventsPage.js-9275",
+    "uid": "idx-EventsPage.js-9331",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2420,7 +1590,7 @@
     "snippet": "hero-poster-flashcard shadow-2xl"
   },
   {
-    "uid": "idx-EventsPage.js-9359",
+    "uid": "idx-EventsPage.js-9415",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2430,7 +1600,7 @@
     "snippet": "/Assets/Images/kheloimg.png"
   },
   {
-    "uid": "idx-EventsPage.js-9393",
+    "uid": "idx-EventsPage.js-9449",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2440,7 +1610,7 @@
     "snippet": "Khelo India Poster"
   },
   {
-    "uid": "idx-EventsPage.js-9453",
+    "uid": "idx-EventsPage.js-9509",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2450,7 +1620,7 @@
     "snippet": "poster-shine"
   },
   {
-    "uid": "idx-EventsPage.js-9631",
+    "uid": "idx-EventsPage.js-9687",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2460,7 +1630,7 @@
     "snippet": "horizontal-nav-bar shadow-sm"
   },
   {
-    "uid": "idx-EventsPage.js-9733",
+    "uid": "idx-EventsPage.js-9789",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2470,7 +1640,7 @@
     "snippet": "horizontal-scroll-track"
   },
   {
-    "uid": "idx-EventsPage.js-10699",
+    "uid": "idx-EventsPage.js-10755",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2480,7 +1650,7 @@
     "snippet": ">\r\n          <AnimatePresence mode="
   },
   {
-    "uid": "idx-EventsPage.js-12823",
+    "uid": "idx-EventsPage.js-12879",
     "id": "lg",
     "path": "/events",
     "type": "PAGE CONTENT",
@@ -2488,6 +1658,1036 @@
     "title": "LG",
     "content": "active",
     "snippet": "active"
+  },
+  {
+    "uid": "idx-Gallery.js-56",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "react",
+    "snippet": "react"
+  },
+  {
+    "uid": "idx-Gallery.js-106",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "framer-motion",
+    "snippet": "framer-motion"
+  },
+  {
+    "uid": "idx-Gallery.js-167",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "react-bootstrap",
+    "snippet": "react-bootstrap"
+  },
+  {
+    "uid": "idx-Gallery.js-334",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "react-icons/io5",
+    "snippet": "react-icons/io5"
+  },
+  {
+    "uid": "idx-Gallery.js-361",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "./gallery.css",
+    "snippet": "./Gallery.css"
+  },
+  {
+    "uid": "idx-Gallery.js-721",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "folder-cover",
+    "snippet": "folder-cover"
+  },
+  {
+    "uid": "idx-Gallery.js-1163",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "cover",
+    "snippet": "cover"
+  },
+  {
+    "uid": "idx-Gallery.js-1206",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "center 20%",
+    "snippet": "center 20%"
+  },
+  {
+    "uid": "idx-Gallery.js-1293",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "folder-meta",
+    "snippet": "folder-meta"
+  },
+  {
+    "uid": "idx-Gallery.js-1333",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "photo-count",
+    "snippet": "photo-count"
+  },
+  {
+    "uid": "idx-Gallery.js-1704",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "fit india sundays on cycles",
+    "snippet": "Fit India Sundays on Cycles"
+  },
+  {
+    "uid": "idx-Gallery.js-1748",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "feb 2026",
+    "snippet": "Feb 2026"
+  },
+  {
+    "uid": "idx-Gallery.js-1794",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle1.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle1.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-1832",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle4.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle4.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-1870",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle3.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle3.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-1908",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle5.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle5.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-1946",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle2.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle2.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-1994",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle6.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle6.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-2032",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle7.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle7.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-2070",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle8.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle8.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-2107",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle9.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle9.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-2188",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "directorate activity clippings",
+    "snippet": "Directorate Activity Clippings"
+  },
+  {
+    "uid": "idx-Gallery.js-2235",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "jan 2026",
+    "snippet": "Jan 2026"
+  },
+  {
+    "uid": "idx-Gallery.js-2281",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/directorateactivity1.jpeg",
+    "snippet": "/Assets/Images/DirectorateActivity1.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-2918",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "badminton asia u17 & u15 junior championships 2025",
+    "snippet": "Badminton Asia U17 & U15 Junior Championships 2025"
+  },
+  {
+    "uid": "idx-Gallery.js-2985",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "oct 2025",
+    "snippet": "Oct 2025"
+  },
+  {
+    "uid": "idx-Gallery.js-3031",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton1.jpeg",
+    "snippet": "/Assets/Images/Badminton1.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3065",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton2.jpeg",
+    "snippet": "/Assets/Images/Badminton2.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3099",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton3.jpeg",
+    "snippet": "/Assets/Images/Badminton3.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3132",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton4.jpeg",
+    "snippet": "/Assets/Images/Badminton4.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3166",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton5.jpeg",
+    "snippet": "/Assets/Images/Badminton5.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3210",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton6.jpeg",
+    "snippet": "/Assets/Images/Badminton6.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3243",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton7.jpeg",
+    "snippet": "/Assets/Images/Badminton7.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3277",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton8.jpeg",
+    "snippet": "/Assets/Images/Badminton8.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3311",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton9.jpeg",
+    "snippet": "/Assets/Images/Badminton9.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3344",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton10.jpeg",
+    "snippet": "/Assets/Images/Badminton10.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3390",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton11.jpeg",
+    "snippet": "/Assets/Images/Badminton11.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3425",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton12.jpeg",
+    "snippet": "/Assets/Images/Badminton12.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3459",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton13.jpeg",
+    "snippet": "/Assets/Images/Badminton13.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3494",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton14.jpeg",
+    "snippet": "/Assets/Images/Badminton14.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3529",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton15.jpeg",
+    "snippet": "/Assets/Images/Badminton15.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3574",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton16.jpeg",
+    "snippet": "/Assets/Images/Badminton16.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3609",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton17.jpeg",
+    "snippet": "/Assets/Images/Badminton17.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3644",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton18.jpeg",
+    "snippet": "/Assets/Images/Badminton18.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3678",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton19.jpeg",
+    "snippet": "/Assets/Images/Badminton19.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3713",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton20.jpeg",
+    "snippet": "/Assets/Images/Badminton20.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3759",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton21.jpeg",
+    "snippet": "/Assets/Images/Badminton21.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3793",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton22.jpeg",
+    "snippet": "/Assets/Images/Badminton22.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3828",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton23.jpeg",
+    "snippet": "/Assets/Images/Badminton23.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3863",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton24.jpeg",
+    "snippet": "/Assets/Images/Badminton24.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3897",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton25.jpeg",
+    "snippet": "/Assets/Images/Badminton25.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3942",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton26.jpeg",
+    "snippet": "/Assets/Images/Badminton26.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-3977",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton27.jpeg",
+    "snippet": "/Assets/Images/Badminton27.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4011",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/badminton28.jpeg",
+    "snippet": "/Assets/Images/Badminton28.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4089",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "isf u15 world school volleyball championship 2025",
+    "snippet": "ISF U15 World School Volleyball Championship 2025"
+  },
+  {
+    "uid": "idx-Gallery.js-4155",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "dec 2025",
+    "snippet": "Dec 2025"
+  },
+  {
+    "uid": "idx-Gallery.js-4200",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/volleyball1.jpeg",
+    "snippet": "/Assets/Images/Volleyball1.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4235",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/volleyball2.jpeg",
+    "snippet": "/Assets/Images/Volleyball2.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4270",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/volleyball3.jpeg",
+    "snippet": "/Assets/Images/Volleyball3.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4304",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/volleyball4.jpeg",
+    "snippet": "/Assets/Images/Volleyball4.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4339",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/volleyball5.jpeg",
+    "snippet": "/Assets/Images/Volleyball5.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4417",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "national sports day prize distribution",
+    "snippet": "National Sports Day Prize Distribution"
+  },
+  {
+    "uid": "idx-Gallery.js-4472",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "sep 2025",
+    "snippet": "Sep 2025"
+  },
+  {
+    "uid": "idx-Gallery.js-4518",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic1.jpeg",
+    "snippet": "/Assets/Images/NSDPic1.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4549",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic2.jpeg",
+    "snippet": "/Assets/Images/NSDPic2.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4580",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic3.jpeg",
+    "snippet": "/Assets/Images/NSDPic3.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4610",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic4.jpeg",
+    "snippet": "/Assets/Images/NSDPic4.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4641",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic5.jpeg",
+    "snippet": "/Assets/Images/NSDPic5.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4682",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic6.jpeg",
+    "snippet": "/Assets/Images/NSDPic6.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4712",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic7.jpeg",
+    "snippet": "/Assets/Images/NSDPic7.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4743",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic8.jpeg",
+    "snippet": "/Assets/Images/NSDPic8.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4774",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic9.jpeg",
+    "snippet": "/Assets/Images/NSDPic9.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4805",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic10.jpeg",
+    "snippet": "/Assets/Images/NSDPic10.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4847",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic11.jpeg",
+    "snippet": "/Assets/Images/NSDPic11.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4879",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/nsdpic12.jpeg",
+    "snippet": "/Assets/Images/NSDPic12.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-4954",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "sasci scheme",
+    "snippet": "Sasci Scheme"
+  },
+  {
+    "uid": "idx-Gallery.js-5028",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/sasci1.jpeg",
+    "snippet": "/Assets/Images/Sasci1.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5058",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/sasci2.jpeg",
+    "snippet": "/Assets/Images/Sasci2.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5088",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/sasci3.jpeg",
+    "snippet": "/Assets/Images/Sasci3.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5161",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "fit india sundays on cycles - karaikal",
+    "snippet": "Fit India Sundays on Cycles - Karaikal"
+  },
+  {
+    "uid": "idx-Gallery.js-5262",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle10.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle10.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5301",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle11.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle11.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5340",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle12.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle12.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5388",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle13.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle13.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5427",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle14.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle14.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5466",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle15.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle15.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5504",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle16.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle16.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5543",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle17.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle17.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5582",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle18.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle18.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5630",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle19.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle19.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-5669",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "/assets/images/fitindiacycle20.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle20.jpeg"
+  },
+  {
+    "uid": "idx-Gallery.js-6309",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "arrowright",
+    "snippet": "ArrowRight"
+  },
+  {
+    "uid": "idx-Gallery.js-6363",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "arrowleft",
+    "snippet": "ArrowLeft"
+  },
+  {
+    "uid": "idx-Gallery.js-6416",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "escape",
+    "snippet": "Escape"
+  },
+  {
+    "uid": "idx-Gallery.js-6490",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "keydown",
+    "snippet": "keydown"
+  },
+  {
+    "uid": "idx-Gallery.js-6684",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery-page-wrapper",
+    "snippet": "gallery-page-wrapper"
+  },
+  {
+    "uid": "idx-Gallery.js-6734",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery-hero",
+    "snippet": "gallery-hero"
+  },
+  {
+    "uid": "idx-Gallery.js-6888",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery-badge mb-3",
+    "snippet": "gallery-badge mb-3"
+  },
+  {
+    "uid": "idx-Gallery.js-6908",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "visual archive",
+    "snippet": "VISUAL ARCHIVE"
+  },
+  {
+    "uid": "idx-Gallery.js-6959",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery-main-title",
+    "snippet": "gallery-main-title"
+  },
+  {
+    "uid": "idx-Gallery.js-6985",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "sports memories",
+    "snippet": "SPORTS MEMORIES"
+  },
+  {
+    "uid": "idx-Gallery.js-7040",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "gallery-subtitle",
+    "snippet": "gallery-subtitle"
+  },
+  {
+    "uid": "idx-Gallery.js-7058",
+    "id": "top",
+    "path": "/gallery",
+    "type": "PAGE CONTENT",
+    "priority": 1,
+    "title": "GALLERY",
+    "content": "a professional archive of puducherry's athletic spirit.",
+    "snippet": "A professional archive of Puducherry's athletic spirit."
   },
   {
     "uid": "idx-AboutUs.js-51",
@@ -2550,7 +2750,7 @@
     "snippet": "about-section overflow-hidden"
   },
   {
-    "uid": "idx-AboutUs.js-2553",
+    "uid": "idx-AboutUs.js-2532",
     "id": "about",
     "path": "/",
     "type": "HOME SECTION",
@@ -3370,7 +3570,7 @@
     "snippet": "ministry-section overflow-hidden"
   },
   {
-    "uid": "idx-PhotoGallery.js-139",
+    "uid": "idx-PhotoGallery.js-182",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
@@ -3380,187 +3580,47 @@
     "snippet": "../Styles/PhotoGallery.css"
   },
   {
-    "uid": "idx-PhotoGallery.js-383",
+    "uid": "idx-PhotoGallery.js-411",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "GALLERY",
-    "content": "/assets/images/gallery1.avif",
-    "snippet": "/Assets/Images/gallery1.avif"
+    "content": "/assets/images/badminton28.jpeg",
+    "snippet": "/Assets/Images/Badminton28.jpeg"
   },
   {
-    "uid": "idx-PhotoGallery.js-422",
+    "uid": "idx-PhotoGallery.js-459",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "GALLERY",
-    "content": "soccer excellence",
-    "snippet": "Soccer Excellence"
+    "content": "/assets/images/volleyball4.jpeg",
+    "snippet": "/Assets/Images/Volleyball4.jpeg"
   },
   {
-    "uid": "idx-PhotoGallery.js-453",
+    "uid": "idx-PhotoGallery.js-508",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "GALLERY",
-    "content": "football",
-    "snippet": "FOOTBALL"
+    "content": "/assets/images/directorateactivity8.jpeg",
+    "snippet": "/Assets/Images/DirectorateActivity8.jpeg"
   },
   {
-    "uid": "idx-PhotoGallery.js-479",
+    "uid": "idx-PhotoGallery.js-566",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
     "priority": 1,
     "title": "GALLERY",
-    "content": "/assets/images/gallery2.jpg",
-    "snippet": "/Assets/Images/gallery2.jpg"
+    "content": "/assets/images/fitindiacycle7.jpeg",
+    "snippet": "/Assets/Images/FitIndiaCycle7.jpeg"
   },
   {
-    "uid": "idx-PhotoGallery.js-517",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "speed sprinting",
-    "snippet": "Speed Sprinting"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-546",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "athletics",
-    "snippet": "ATHLETICS"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-573",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "/assets/images/gallery3.jpg",
-    "snippet": "/Assets/Images/gallery3.jpg"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-611",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "precision javelin",
-    "snippet": "Precision Javelin"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-642",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "track",
-    "snippet": "TRACK"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-665",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "/assets/images/gallery4.avif",
-    "snippet": "/Assets/Images/gallery4.avif"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-704",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "hockey championship",
-    "snippet": "Hockey Championship"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-737",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "hockey",
-    "snippet": "HOCKEY"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-761",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "/assets/images/gallery5.jpg",
-    "snippet": "/Assets/Images/gallery5.jpg"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-799",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "cricketing spirit",
-    "snippet": "Cricketing Spirit"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-830",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "cricket",
-    "snippet": "CRICKET"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-855",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "/assets/images/gallery6.avif",
-    "snippet": "/Assets/Images/gallery6.avif"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-894",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "tennis tournament",
-    "snippet": "Tennis Tournament"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-925",
-    "id": "gallery",
-    "path": "/",
-    "type": "HOME SECTION",
-    "priority": 1,
-    "title": "GALLERY",
-    "content": "tennis",
-    "snippet": "TENNIS"
-  },
-  {
-    "uid": "idx-PhotoGallery.js-1329",
+    "uid": "idx-PhotoGallery.js-999",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
@@ -3570,7 +3630,7 @@
     "snippet": "gallery"
   },
   {
-    "uid": "idx-PhotoGallery.js-1349",
+    "uid": "idx-PhotoGallery.js-1019",
     "id": "gallery",
     "path": "/",
     "type": "HOME SECTION",
@@ -3620,7 +3680,7 @@
     "snippet": "/awards"
   },
   {
-    "uid": "idx-services.js-1134",
+    "uid": "idx-services.js-1119",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3630,7 +3690,7 @@
     "snippet": "COACHING CENTRE"
   },
   {
-    "uid": "idx-services.js-1166",
+    "uid": "idx-services.js-1151",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3640,7 +3700,7 @@
     "snippet": "Coaching Centre nurtures athletes with expert guidance, structured tra..."
   },
   {
-    "uid": "idx-services.js-1437",
+    "uid": "idx-services.js-1422",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3650,7 +3710,7 @@
     "snippet": "/coaching"
   },
   {
-    "uid": "idx-services.js-1479",
+    "uid": "idx-services.js-1464",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3660,7 +3720,7 @@
     "snippet": "SCHOLARSHIP"
   },
   {
-    "uid": "idx-services.js-1507",
+    "uid": "idx-services.js-1492",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3670,7 +3730,7 @@
     "snippet": "Empowering future leaders through recognition of academic excellence a..."
   },
   {
-    "uid": "idx-services.js-1739",
+    "uid": "idx-services.js-1724",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3680,7 +3740,7 @@
     "snippet": "/scholarship"
   },
   {
-    "uid": "idx-services.js-1806",
+    "uid": "idx-services.js-1791",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",
@@ -3690,7 +3750,7 @@
     "snippet": "services"
   },
   {
-    "uid": "idx-services.js-1835",
+    "uid": "idx-services.js-1820",
     "id": "services",
     "path": "/",
     "type": "HOME SECTION",

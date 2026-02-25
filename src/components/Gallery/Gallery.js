@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Container, Row, Col, Badge } from 'react-bootstrap';
 import { 
-   IoImagesOutline, IoCalendarOutline, 
+  IoImagesOutline, IoCalendarOutline, 
   IoArrowBackOutline, IoArrowForwardOutline, IoChevronBackOutline,
   IoExpandOutline 
 } from "react-icons/io5";
@@ -111,6 +111,20 @@ const GalleryPage = () => {
       photos: ["/Assets/Images/FitIndiaCycle10.jpeg", "/Assets/Images/FitIndiaCycle11.jpeg", "/Assets/Images/FitIndiaCycle12.jpeg",
         "/Assets/Images/FitIndiaCycle13.jpeg", "/Assets/Images/FitIndiaCycle14.jpeg", "/Assets/Images/FitIndiaCycle15.jpeg","/Assets/Images/FitIndiaCycle16.jpeg", "/Assets/Images/FitIndiaCycle17.jpeg", "/Assets/Images/FitIndiaCycle18.jpeg",
         "/Assets/Images/FitIndiaCycle19.jpeg", "/Assets/Images/FitIndiaCycle20.jpeg"]
+    },
+    {
+      id: 8,
+      title: "High Altitude Achievement",
+      date: "Jan 2026",
+      count: 6,
+      photos: ["/Assets/Images/Mountain2.jpeg", "/Assets/Images/Mountain3.jpeg", "/Assets/Images/Mountain1.jpeg",
+        "/Assets/Images/Mountain4.jpeg", "/Assets/Images/Mountain5.jpeg", "/Assets/Images/Mountain6.jpeg"],
+      content: `
+Our own Ms.XXXX is an professional mountaineer from Puducherry who has successfully summited Mount Elbrus (5,642 m), the highest peak in Europe continent, and Mount Kun (7,077 m), Kargil which is the second-highest peak ever climbed by a Tamilian—and I am the first Tamilian to summit it.
+
+She has been trained in advanced rock and ice craft and recognized for my strong technical mountaineering skills. On Republic Day 2026, I was honoured with the Government of Puducherry Excellence Award in Adventure Sports.
+
+Also she represented Puducherry as a Fit India Ambassador at the national cycling rally.`
     }
   ];
 
@@ -164,7 +178,6 @@ const GalleryPage = () => {
                   <FolderCover photos={folder.photos} title={folder.title} count={folder.count} />
                 </div>
                 
-                {/* UPGRADED FOLDER INFO BADGES */}
                 <div className="folder-info text-center mt-3">
                   <div className="title-badge-container mb-2">
                     <h3 className="folder-title-badge">{folder.title}</h3>
@@ -199,6 +212,20 @@ const GalleryPage = () => {
             </div>
 
             <Container className="expanded-content-area py-5">
+                {/* BIO SECTION FOR ALBUMS WITH CONTENT */}
+                {selectedFolder.content && (
+                  <motion.div 
+                    className="folder-description-box"
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ delay: 0.2 }}
+                  >
+                    <p className="professional-bio-text">
+                      {selectedFolder.content}
+                    </p>
+                  </motion.div>
+                )}
+
                <div className="photo-masonry-grid">
                   {selectedFolder.photos.map((pic, idx) => (
                     <motion.div 
