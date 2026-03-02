@@ -84,7 +84,7 @@ const Footer = () => {
           <Row className="g-5">
             <Col lg={5}>
               <div className="d-flex align-items-center mb-4">
-                <img src="/Assets/Images/PY-Logo.png" alt="Govt Logo" className="footer-govt-logo me-3" />
+                <img src="/Assets/Images/Sports-Logo.png" alt="Govt Logo" className="footer-govt-logo me-3" />
                 <div>
                   <h5 className="mb-0 fw-bold">Directorate of Sports and Youth Affairs</h5>
                   <p className="mb-0">Puducherry</p>
@@ -95,7 +95,7 @@ const Footer = () => {
                 {/* Manager Title Section */}
                 <div className="manager-box mb-4 p-3 rounded" style={{ background: 'rgba(255,255,255,0.05)', borderLeft: '4px solid #ffb300' }}>
                   <p className="mb-0">For any query regarding this website, please contact the Web Information Manager</p>
-                  <p className="mb-0 fw-bold text-white">T. Sudhakar, Director of School Education</p>
+                  <p className="mb-0 fw-bold text-white">T. Sudhakar, Director of Sports and Youth Affairs</p>
                 </div>
 
                 {/* Contact Details */}

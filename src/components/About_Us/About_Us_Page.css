@@ -1,41 +1,124 @@
-/* --- PAGE WRAPPER --- */
 .about-page-wrapper {
-  min-height: 100vh;
-  display: flex;
-  align-items: center; 
-  padding-top: 100px;
-  color: #ffffff;
-  width: 100%;
+    position: relative;
+    overflow-x: hidden;
 }
 
-.about-heading-minimal {
-  font-size: 5rem;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: -1px;
-  color: #ffffff;
-  margin-bottom: 30px;
-  text-align: left;
-  text-shadow: 2px 2px 0px #1a237e, 4px 4px 0px rgba(255, 179, 0, 0.8);
-  transition: transform 0.3s ease;
+/* Subtle patriotic glow matching your gallery theme */
+.patriotic-blur-glow {
+    position: absolute;
+    top: 10%;
+    right: -10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 179, 0, 0.1) 0%, transparent 70%);
+    filter: blur(80px);
+    z-index: 0;
+    pointer-events: none;
 }
 
-.about-text-minimal {
-  text-align: left;
-  max-width: 650px;
-  border-left: 3px solid #ffb300;
-  padding-left: 30px;
+.about-badge {
+    background: #ffb300 !important;
+    color: #000 !important;
+    font-weight: 800;
+    letter-spacing: 2px;
+    padding: 8px 20px;
 }
 
-.about-lead {
-  font-size: 1.5rem;
-  line-height: 1.5;
-  color: #ffb300;
-  margin-bottom: 20px;
+.about-main-title {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 900;
+    line-height: 0.9;
+    letter-spacing: -3px;
+    text-transform: uppercase;
 }
 
-@media (max-width: 768px) {
-  .about-heading-minimal {
-    font-size: 3rem;
-  }
+.about-main-title span {
+    color: transparent;
+    -webkit-text-stroke: 1.5px #ffb300;
+}
+
+.title-underline-gold {
+    height: 6px;
+    width: 120px;
+    background: #ffb300;
+    margin-top: 15px;
+}
+
+.about-lead-pro {
+    font-size: 1.4rem;
+    font-weight: 300;
+    color: #e0e0e0;
+    max-width: 90%;
+}
+
+/* Glass Cards for History */
+.about-glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 24px;
+    transition: 0.4s ease;
+}
+
+.border-gold {
+    border-color: rgba(255, 179, 0, 0.3);
+}
+
+.about-glass-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-5px);
+}
+
+.card-icon-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #ffb300;
+}
+
+.card-icon-header h3 {
+    margin: 0;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+}
+
+.about-glass-card p {
+    line-height: 1.8;
+    color: #cccccc;
+    font-size: 1.05rem;
+}
+
+/* Core Values Section */
+.feature-item {
+    padding: 30px;
+    border-radius: 20px;
+    background: rgba(10, 25, 47, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #ffb300;
+    margin-bottom: 20px;
+}
+
+.feature-item h4 {
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.winning-edge-pill {
+    background: #ffffff;
+    color: #0a192f;
+    padding: 10px 20px;
+    font-weight: 900;
+    display: inline-block;
+    border-radius: 50px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
 }

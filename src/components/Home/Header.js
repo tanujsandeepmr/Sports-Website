@@ -302,9 +302,9 @@ const Header = ({ onSearch }) => {
       <Navbar expand="lg" className="py-2 main-navbar-custom bg-white position-relative">
         <Container fluid className="px-lg-5 d-flex justify-content-between align-items-center">
           <Navbar.Brand as={Link} to="/" className="d-flex align-items-center">
-            <img src="/Assets/Images/indian_emblem.png" alt="Emblem" style={{ height: '55px' }} />
+            <img src="/Assets/Images/PY-Logo.png" alt="Emblem" style={{ height: '55px' }} />
             <div className="border-start border-secondary mx-3 opacity-50 d-none d-md-block" style={{height: '40px'}}></div>
-            <img src="/Assets/Images/PY-Logo.png" alt="PY Logo" style={{ height: '55px' }} className="me-3" />
+            <img src="/Assets/Images/Sports-Logo.png" alt="PY Logo" style={{ height: '55px' }} className="me-3" />
             <div className="lh-1 d-none d-sm-block">
               <h6 className="mb-0 fw-bold directorate-title">Directorate of Sports and Youth Affairs</h6>
               <small className="fw-bold directorate-subtitle">Puducherry</small>
@@ -315,10 +315,16 @@ const Header = ({ onSearch }) => {
             <div className="d-none d-lg-flex align-items-center gap-0 fw-bold">
               <Nav.Link as={Link} to="/" className="nav-link px-2">Home</Nav.Link>
               
-              <NavDropdown title="About Us" show={activeKey === 'about'} onMouseEnter={() => setActiveKey('about')} onMouseLeave={() => setActiveKey(null)} id="about-us-dropdown" className="hover-dropdown">
+              <NavDropdown title={<span onClick={() => { navigate('/about-us'); handleClose(); }} style={{ cursor: 'pointer' }}> About Us </span>} 
+                  show={activeKey === 'about'} 
+                  onMouseEnter={() => setActiveKey('about')} 
+                  onMouseLeave={() => setActiveKey(null)} 
+                  id="about-us-dropdown" 
+                  className="hover-dropdown"
+                >
                 <NavDropdown.Item as={Link} to="/about#introduction">Introduction</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#objectives">Objectives</NavDropdown.Item>
-                <NavDropdown.Item as={Link} to="/about#mission">Mission & Vision</NavDropdown.Item>
+                <NavDropdown.Item as={Link} to="/mission-vision" onClick={handleClose}>Mission & Vision</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/about#structure">Organisation Structure</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/awards">Awards</NavDropdown.Item> 
               </NavDropdown>
@@ -344,7 +350,18 @@ const Header = ({ onSearch }) => {
               <Nav.Link onClick={() => navigate('/sdap')} className="nav-link px-2 custom-nav-item">SDAP</Nav.Link>
               <Nav.Link onClick={() => handleSectionClick('yoga')} className="nav-link px-2">Yoga Cell</Nav.Link>
               
-              <NavDropdown title="Infrastructure" show={activeKey === 'infra'} onMouseEnter={() => setActiveKey('infra')} onMouseLeave={() => setActiveKey(null)} id="infrastructure-dropdown" className="hover-dropdown">
+              <NavDropdown 
+                  title={
+                    <span onClick={() => { navigate('/infrastructure'); handleClose(); }} style={{ cursor: 'pointer' }}>
+                      Infrastructure
+                    </span>
+                  } 
+                  show={activeKey === 'infra'} 
+                  onMouseEnter={() => setActiveKey('infra')} 
+                  onMouseLeave={() => setActiveKey(null)} 
+                  id="infrastructure-dropdown" 
+                  className="hover-dropdown"
+                >
                 <NavDropdown.Item as={Link} to="/puducherry" onClick={handleClose}>Puducherry</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/karaikal" onClick={handleClose}>Karaikal</NavDropdown.Item>
                 <NavDropdown.Item as={Link} to="/infrastructure/mahe" onClick={handleClose}>Mahe</NavDropdown.Item>

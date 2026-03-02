@@ -5,11 +5,11 @@ import "slick-carousel/slick/slick-theme.css";
 import "./PartnersCarousel.css";
 
 const logos = [
-  { src: "/Assets/Images/makeinindia.jpeg", alt: "Make in India" },
-  { src: "/Assets/Images/india.gov.in.png", alt: "India.gov.in" },
-  { src: "/Assets/Images/NIC.png", alt: "NIC" },
-  { src: "/Assets/Images/minisofelec.jpeg", alt: "MeitY" },
-  { src: "/Assets/Images/G2O.png", alt: "G20 India" },
+  { src: "/Assets/Images/makeinindia.jpeg", alt: "Make in India", link: "https://www.makeinindia.com" },
+  { src: "/Assets/Images/india.gov.in.png", alt: "India.gov.in", link: "https://www.india.gov.in" },
+  { src: "/Assets/Images/NIC.png", alt: "NIC", link: "https://www.nic.in" },
+  { src: "/Assets/Images/minisofelec.jpeg", alt: "MeitY", link: "https://www.meity.gov.in" },
+  { src: "/Assets/Images/G2O.png", alt: "G20 India", link: "https://www.g20.in" },
 ];
 
 const PartnersCarousel = () => {
@@ -22,6 +22,7 @@ const PartnersCarousel = () => {
     autoplay: true,
     autoplaySpeed: 2500,
     arrows: false,
+    cssEase: "linear", 
     responsive: [
       {
         breakpoint: 992,
@@ -44,7 +45,14 @@ const PartnersCarousel = () => {
         <Slider {...settings}>
           {logos.map((logo, index) => (
             <div key={index} className="logo-slide">
-              <img src={logo.src} alt={logo.alt} className="logo-img" />
+              <a 
+                href={logo.link} 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="logo-link"
+              >
+                <img src={logo.src} alt={logo.alt} className="logo-img" />
+              </a>
             </div>
           ))}
         </Slider>

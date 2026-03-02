@@ -3,17 +3,17 @@
   "name": "Directorate of Sports and Youth Affairs, Puducherry",
   "icons": [
     {
-      "src": "logo.avif",
+      "src": "Sports-Logo.jpeg",
       "sizes": "64x64 32x32 24x24 16x16",
       "type": "image/avif"
     },
     {
-      "src": "logo.avif",
+      "src": "Sports-Logo.jpeg",
       "type": "image/avif",
       "sizes": "192x192"
     },
     {
-      "src": "logo.avif",
+      "src": "Sports-Logo.jpeg",
       "type": "image/avif",
       "sizes": "512x512"
     }

@@ -38,7 +38,8 @@ import EventsPage from './components/Events/EventsPage';
 import SDAPPage from './components/SDAP/SDAP_Page';
 import AwardsPage from './components/Awards_Page/Awards_Page';
 import Gallery from './components/Gallery/Gallery';
-
+import InfrastructureHub from './components/Infrastructure/InfrastructureHub';
+import MissionVision from './components/About_Us/MissionVision';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -67,6 +68,7 @@ function AnimatedRoutes() {
         <Route path="/disclaimer" element={<Disclaimer />} />
         <Route path="/about" element={<Navigate to="/about-us" replace />} />
         <Route path="/circulars" element={<Circular />} />
+        <Route path="/infrastructure" element={<InfrastructureHub />} />
         <Route path="/puducherry" element={<PuducherryInfra />} />
         <Route path="/infrastructure/puducherry/:stadiumId" element={<PuducherryInfra1 />} />
         <Route path="/karaikal" element={<KaraikalInfra />} />
@@ -78,6 +80,7 @@ function AnimatedRoutes() {
         <Route path="/sdap" element={<SDAPPage />} />
         <Route path="/awards" element={<AwardsPage />} />
         <Route path="/gallery" element={<Gallery />} />
+        <Route path="/mission-vision" element={<MissionVision />} />
         <Route path="/all-events" element={<Home />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

@@ -14,21 +14,24 @@ const FolderCover = ({ photos, title, count }) => {
   useEffect(() => {
     const interval = setInterval(() => {
       setImgIndex((prev) => (prev + 1) % photos.length);
-    }, 3000); 
+    }, 7000); 
     return () => clearInterval(interval);
   }, [photos.length]);
 
   return (
-    <div className="folder-cover">
+    <div className="folder-cover" style={{ overflow: 'hidden' }}>
       <AnimatePresence mode="wait">
         <motion.img
           key={imgIndex}
           src={photos[imgIndex]}
           alt={title}
-          initial={{ opacity: 0, scale: 1.1 }}
-          animate={{ opacity: 1, scale: 1 }}
+          initial={{ opacity: 0, scale: 1 }}
+          animate={{ opacity: 1, scale: 1.25 }}
           exit={{ opacity: 0 }}
-          transition={{ duration: 0.8 }}
+          transition={{ 
+            opacity: { duration: 0.5 }, 
+            scale: { duration: 5, ease: "linear" }
+           }} 
           style={{ 
                 width: '100%', 
                 height: '100%', 
@@ -53,11 +56,10 @@ const GalleryPage = () => {
   const memoryFolders = [
     {
       id: 1,
-      title: "Fit India Sundays on Cycles",
+      title: "Central Minister & LG Headed Fit India Sundays on Cycles",
       date: "Feb 2026",
-      count: 20,
-      photos: ["/Assets/Images/FitIndiaCycle1.jpeg", "/Assets/Images/FitIndiaCycle4.jpeg", "/Assets/Images/FitIndiaCycle3.jpeg", "/Assets/Images/FitIndiaCycle5.jpeg", "/Assets/Images/FitIndiaCycle2.jpeg",
-         "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/FitIndiaCycle9.jpeg"]
+      count: 4,
+      photos: ["/Assets/Images/FitIndiaCycle1.jpeg", "/Assets/Images/FitIndiaCycle4.jpeg", "/Assets/Images/FitIndiaCycle3.jpeg", "/Assets/Images/FitIndiaCycle2.jpeg"]
     },
     {
       id: 2,
@@ -65,8 +67,8 @@ const GalleryPage = () => {
       date: "Jan 2026",
       count: 15,
       photos: ["/Assets/Images/DirectorateActivity1.jpeg", "/Assets/Images/DirectorateActivity2.jpeg", "/Assets/Images/DirectorateActivity3.jpeg","/Assets/Images/DirectorateActivity4.jpeg", "/Assets/Images/DirectorateActivity5.jpeg",
-         "/Assets/Images/DirectorateActivity6.jpeg","/Assets/Images/DirectorateActivity7.jpeg", "/Assets/Images/DirectorateActivity8.jpeg", "/Assets/Images/DirectorateActivity9.jpeg", "/Assets/Images/DirectorateActivity11.jpeg",
-         "/Assets/Images/DirectorateActivity13.jpeg", "/Assets/Images/DirectorateActivity14.jpeg", "/Assets/Images/DirectorateActivity15.jpeg"]
+           "/Assets/Images/DirectorateActivity6.jpeg","/Assets/Images/DirectorateActivity7.jpeg", "/Assets/Images/DirectorateActivity8.jpeg", "/Assets/Images/DirectorateActivity9.jpeg", "/Assets/Images/DirectorateActivity11.jpeg",
+           "/Assets/Images/DirectorateActivity13.jpeg", "/Assets/Images/DirectorateActivity14.jpeg", "/Assets/Images/DirectorateActivity15.jpeg"]
     },
     {
       id: 3,
@@ -74,11 +76,11 @@ const GalleryPage = () => {
       date: "Oct 2025",
       count: 28,
       photos: ["/Assets/Images/Badminton1.jpeg", "/Assets/Images/Badminton2.jpeg", "/Assets/Images/Badminton3.jpeg","/Assets/Images/Badminton4.jpeg", "/Assets/Images/Badminton5.jpeg",
-         "/Assets/Images/Badminton6.jpeg","/Assets/Images/Badminton7.jpeg", "/Assets/Images/Badminton8.jpeg", "/Assets/Images/Badminton9.jpeg","/Assets/Images/Badminton10.jpeg", 
-         "/Assets/Images/Badminton11.jpeg", "/Assets/Images/Badminton12.jpeg","/Assets/Images/Badminton13.jpeg", "/Assets/Images/Badminton14.jpeg", "/Assets/Images/Badminton15.jpeg",
-         "/Assets/Images/Badminton16.jpeg", "/Assets/Images/Badminton17.jpeg", "/Assets/Images/Badminton18.jpeg","/Assets/Images/Badminton19.jpeg", "/Assets/Images/Badminton20.jpeg", 
-         "/Assets/Images/Badminton21.jpeg","/Assets/Images/Badminton22.jpeg", "/Assets/Images/Badminton23.jpeg", "/Assets/Images/Badminton24.jpeg","/Assets/Images/Badminton25.jpeg",
-         "/Assets/Images/Badminton26.jpeg", "/Assets/Images/Badminton27.jpeg","/Assets/Images/Badminton28.jpeg"]
+           "/Assets/Images/Badminton6.jpeg","/Assets/Images/Badminton7.jpeg", "/Assets/Images/Badminton8.jpeg", "/Assets/Images/Badminton9.jpeg","/Assets/Images/Badminton10.jpeg", 
+           "/Assets/Images/Badminton11.jpeg", "/Assets/Images/Badminton12.jpeg","/Assets/Images/Badminton13.jpeg", "/Assets/Images/Badminton14.jpeg", "/Assets/Images/Badminton15.jpeg",
+           "/Assets/Images/Badminton16.jpeg", "/Assets/Images/Badminton17.jpeg", "/Assets/Images/Badminton18.jpeg","/Assets/Images/Badminton19.jpeg", "/Assets/Images/Badminton20.jpeg", 
+           "/Assets/Images/Badminton21.jpeg","/Assets/Images/Badminton22.jpeg", "/Assets/Images/Badminton23.jpeg", "/Assets/Images/Badminton24.jpeg","/Assets/Images/Badminton25.jpeg",
+           "/Assets/Images/Badminton26.jpeg", "/Assets/Images/Badminton27.jpeg","/Assets/Images/Badminton28.jpeg"]
     },
     {
       id: 4,
@@ -93,8 +95,8 @@ const GalleryPage = () => {
       date: "Sep 2025",
       count: 12,
       photos: ["/Assets/Images/NSDPic1.jpeg", "/Assets/Images/NSDPic2.jpeg", "/Assets/Images/NSDPic3.jpeg","/Assets/Images/NSDPic4.jpeg", "/Assets/Images/NSDPic5.jpeg",
-         "/Assets/Images/NSDPic6.jpeg","/Assets/Images/NSDPic7.jpeg", "/Assets/Images/NSDPic8.jpeg", "/Assets/Images/NSDPic9.jpeg", "/Assets/Images/NSDPic10.jpeg",
-         "/Assets/Images/NSDPic11.jpeg", "/Assets/Images/NSDPic12.jpeg"]
+           "/Assets/Images/NSDPic6.jpeg","/Assets/Images/NSDPic7.jpeg", "/Assets/Images/NSDPic8.jpeg", "/Assets/Images/NSDPic9.jpeg", "/Assets/Images/NSDPic10.jpeg",
+           "/Assets/Images/NSDPic11.jpeg", "/Assets/Images/NSDPic12.jpeg"]
     },
     {
       id: 6,
@@ -125,6 +127,14 @@ Our own Ms.XXXX is an professional mountaineer from Puducherry who has successfu
 She has been trained in advanced rock and ice craft and recognized for my strong technical mountaineering skills. On Republic Day 2026, I was honoured with the Government of Puducherry Excellence Award in Adventure Sports.
 
 Also she represented Puducherry as a Fit India Ambassador at the national cycling rally.`
+    },
+    {
+      id: 9,
+      title: "Fit India Sundays on Cycles - Puducherry",
+      date: "Feb 2026",
+      count: 5,
+      photos: ["/Assets/Images/FitIndiaCycle5.jpeg",
+           "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/FitIndiaCycle9.jpeg"]
     }
   ];
 
