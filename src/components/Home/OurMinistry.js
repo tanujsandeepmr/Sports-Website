@@ -18,22 +18,23 @@ const Ministry = () => {
   const ministryData = [
     { name: "Shri. K. Kailashanathan", role: "Lieutenant Governor", img: "/Assets/Images/Lieu_Gov.jpeg" },
     { name: "Shri. N. Rangasamy", role: "Honourable Chief Minister", img: "/Assets/Images/CM.avif" },
-    { name: "Shri. A. Namassivayam", role: "Minister for Sports & Youth Affairs", img: "/Assets/Images/Sport_Min.jpeg" },
+    { name: "Shri. A. Namassivayam", role: "Honourable Minister for Sports & Youth Affairs", img: "/Assets/Images/Sport_Min.jpeg" },
     { name: "Shri. T. Sudhakar", role: "Directorate of Sports & Youth Affairs", img: "/Assets/Images/Director.png" } 
   ];
 
   return (
     <section id="ministry" className="ministry-section" ref={sectionRef}>
-      {/* --- VIDEO BACKGROUND --- */}
+      {/* --- CINEMATIC NATURAL VIDEO BACKGROUND --- */}
       <div className="ministry-video-wrapper">
         <video autoPlay muted loop playsInline className="ministry-video-element">
           <source src="/Assets/Videos/Ministry.mp4" type="video/mp4" />
         </video>
+        {/* Neutral overlay to reduce distraction without changing video colors */}
         <div className="ministry-video-overlay"></div>
       </div>
 
       <Container fluid className="px-lg-5 position-relative z-index-2">
-        {/* HEADER*/}
+        {/* HEADER */}
         <div className={`d-flex align-items-center mb-5 reveal-left ${isVisible ? 'active' : ''}`}>
           <div className="title-line-blue"></div>
           <span className="ministry-tag ms-3 fw-bold">OUR MINISTRY</span>

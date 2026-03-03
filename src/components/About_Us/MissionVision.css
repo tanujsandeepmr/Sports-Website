@@ -1,76 +1,116 @@
-.ministry-section {
-    position: relative;
-    padding: 120px 0;
-    min-height: 650px;
+/* --- MAIN WRAPPER --- */
+.mission-vision-wrapper {
+    background-color: #0a192f; 
+    min-height: 80vh;
+    padding-bottom: 80px;
+    color: white; 
 }
 
-/* Video Positioning */
-.ministry-video-wrapper {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    z-index: 0;
-}
-
-.ministry-video-element {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-/* Dark Gradient Overlay for Readability */
-.ministry-video-overlay {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(
-        135deg, 
-        rgba(10, 25, 47, 0.9) 0%, 
-        rgba(30, 79, 148, 0.7) 100%
-    );
-}
-
-.z-index-1 { z-index: 1; }
-
-/* Glassmorphism Cards */
-.ministry-card-glass {
-    background: rgba(255, 255, 255, 0.1);
-    backdrop-filter: blur(12px);
-    border: 1px solid rgba(255, 255, 255, 0.15);
-    border-radius: 20px;
-    padding: 25px;
+/* --- HERO SECTION --- */
+.mv-hero {
+    padding: 60px 0;
     text-align: center;
-    transition: all 0.4s ease;
+    background: linear-gradient(to bottom, #074cb4, #403311);
 }
 
-.ministry-card-glass:hover {
-    transform: translateY(-12px);
-    background: rgba(255, 255, 255, 0.15);
-    border-color: #ffb300; /* Gold highlight on hover */
+.mv-badge {
+    background-color: #1e4f94 !important;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: 700;
 }
 
-.ministry-img-container {
-    width: 140px;
-    height: 140px;
-    margin: 0 auto 20px;
-    border-radius: 50%;
-    border: 3px solid rgba(255, 179, 0, 0.5);
+.mv-main-title {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 900;
+    color: white;
+}
+
+.mv-main-title span {
+    color: transparent;
+    -webkit-text-stroke: 1.5px #ffb300; 
+}
+
+.mv-subtitle {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2rem;
+}
+
+/* --- DUAL BOX DESIGN --- */
+.mv-dual-container {
+    background: rgba(255, 255, 255, 0.03); 
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
     overflow: hidden;
 }
 
-.ministry-name {
-    color: #ffb300; /* Gold from your theme */
-    font-weight: 800;
-    text-transform: uppercase;
-    font-size: 0.95rem;
+.mv-box {
+    padding: 80px 50px;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-.ministry-role {
-    color: #e0e0e0;
-    font-weight: 300;
+@media (min-width: 992px) {
+    .vision-border {
+        border-right: 1px solid rgba(255, 255, 255, 0.1);
+        border-bottom: none;
+    }
+}
+
+.mv-content-card {
+    max-width: 450px;
+    text-align: center;
+}
+
+/* --- ICONS & TYPOGRAPHY --- */
+.mv-icon-circle {
+    width: 80px;
+    height: 80px;
+    background: #1e4f94;
+    color: #ffb300; 
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    margin: 0 auto 30px;
+    box-shadow: 0 0 20px rgba(30, 79, 148, 0.4);
+}
+
+.mv-title {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-bottom: 25px;
+    color: #ffb300; 
+}
+
+.mv-quote {
+    font-size: 1.3rem;
+    line-height: 1.8;
+    color: white;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.mv-keywords {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.mv-keywords span {
+    background: rgba(255, 179, 0, 0.1);
+    padding: 8px 18px;
+    border-radius: 50px;
     font-size: 0.85rem;
+    font-weight: 800;
+    color: #ffb300;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(255, 179, 0, 0.2);
 }
