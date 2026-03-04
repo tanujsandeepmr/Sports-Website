@@ -2,10 +2,9 @@
   padding: 100px 0;
   position: relative;
   z-index: 10;
-  background-color: #f8f9fa !important; /* Locks background color */
+  background-color: #f8f9fa !important; 
 }
 
-/* Force all text to stay dark */
 .services-section .services-main-title,
 .services-section .service-title,
 .services-section .section-tag,
@@ -19,7 +18,6 @@
   background-color: #3b71ca !important;
 }
 
-/* Glass Card - Forced to stay light in Dark Mode */
 .service-glass-card {
   background: rgba(255, 255, 255, 0.8) !important; 
   backdrop-filter: blur(15px);
@@ -42,7 +40,6 @@
   background: rgba(255, 255, 255, 0.95) !important;
 }
 
-/* Fix for Icons */
 .service-icon-box {
   width: 70px;
   height: 70px;

@@ -51,7 +51,7 @@
   top: 0; left: 0; right: 0; bottom: 0;
   background-image: radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
                     radial-gradient(circle at 90% 80%, rgba(255, 255, 255, 0.05) 0%, transparent 40%);
-  z-index: -1; /* Sits behind everything inside footer-content */
+  z-index: -1; 
 }
 
 /* Layer for floating decorations */
@@ -62,7 +62,7 @@
   width: 100%;
   height: 100%;
   pointer-events: none;
-  z-index: 0; /* Sits above the background but below the text */
+  z-index: 0; 
 }
 
 .floating-element {
@@ -79,7 +79,6 @@
    3. FOOTER CONTENT STYLES
    ========================================================================== */
 
-/* FORCE TEXT CONTAINER TO BE ON TOP */
 .footer-content .container,
 .footer-content .container-fluid {
   position: relative;
@@ -131,7 +130,6 @@
   animation: pulse-animation 2s infinite;
 }
 
-/* Vertical alignment for icons and text */
 .details-grid p i {
   min-width: 20px;
   text-align: center;

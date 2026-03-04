@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react'; // Removed unused useMemo
+import React, { useState, useEffect } from 'react'; 
 import { Navbar, Nav, Container, Offcanvas, NavDropdown } from 'react-bootstrap';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion'; 

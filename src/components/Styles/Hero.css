@@ -103,7 +103,6 @@
     filter: drop-shadow(0 0 2px rgba(255, 235, 59, 0.2)); 
   }
   15% { 
-    /* The peak of the glow happens while the bell is ringing */
     filter: drop-shadow(0 0 15px rgba(255, 235, 59, 0.8)) 
             drop-shadow(0 0 25px rgba(255, 235, 59, 0.4)); 
   }

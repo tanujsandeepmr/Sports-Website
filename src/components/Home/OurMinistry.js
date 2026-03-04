@@ -24,12 +24,11 @@ const Ministry = () => {
 
   return (
     <section id="ministry" className="ministry-section" ref={sectionRef}>
-      {/* --- CINEMATIC NATURAL VIDEO BACKGROUND --- */}
+      {/* --- VIDEO BACKGROUND --- */}
       <div className="ministry-video-wrapper">
         <video autoPlay muted loop playsInline className="ministry-video-element">
           <source src="/Assets/Videos/Ministry.mp4" type="video/mp4" />
         </video>
-        {/* Neutral overlay to reduce distraction without changing video colors */}
         <div className="ministry-video-overlay"></div>
       </div>
 

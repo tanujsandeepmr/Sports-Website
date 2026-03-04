@@ -3706,11 +3706,11 @@
     "type": "HOME SECTION",
     "priority": 1,
     "title": "MINISTRY",
-    "content": "minister for sports & youth affairs",
-    "snippet": "Minister for Sports & Youth Affairs"
+    "content": "honourable minister for sports & youth affairs",
+    "snippet": "Honourable Minister for Sports & Youth Affairs"
   },
   {
-    "uid": "idx-OurMinistry.js-894",
+    "uid": "idx-OurMinistry.js-905",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3720,7 +3720,7 @@
     "snippet": "/Assets/Images/Sport_Min.jpeg"
   },
   {
-    "uid": "idx-OurMinistry.js-942",
+    "uid": "idx-OurMinistry.js-953",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3730,7 +3730,7 @@
     "snippet": "Shri. T. Sudhakar"
   },
   {
-    "uid": "idx-OurMinistry.js-969",
+    "uid": "idx-OurMinistry.js-980",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3740,7 +3740,7 @@
     "snippet": "Directorate of Sports & Youth Affairs"
   },
   {
-    "uid": "idx-OurMinistry.js-1015",
+    "uid": "idx-OurMinistry.js-1026",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3750,7 +3750,7 @@
     "snippet": "/Assets/Images/Director.png"
   },
   {
-    "uid": "idx-OurMinistry.js-1085",
+    "uid": "idx-OurMinistry.js-1096",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3760,7 +3760,7 @@
     "snippet": "ministry"
   },
   {
-    "uid": "idx-OurMinistry.js-1106",
+    "uid": "idx-OurMinistry.js-1117",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3770,7 +3770,7 @@
     "snippet": "ministry-section"
   },
   {
-    "uid": "idx-OurMinistry.js-1205",
+    "uid": "idx-OurMinistry.js-1234",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3780,7 +3780,7 @@
     "snippet": "ministry-video-wrapper"
   },
   {
-    "uid": "idx-OurMinistry.js-1289",
+    "uid": "idx-OurMinistry.js-1318",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3790,7 +3790,7 @@
     "snippet": "ministry-video-element"
   },
   {
-    "uid": "idx-OurMinistry.js-1338",
+    "uid": "idx-OurMinistry.js-1367",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3800,7 +3800,7 @@
     "snippet": "/Assets/Videos/Ministry.mp4"
   },
   {
-    "uid": "idx-OurMinistry.js-1430",
+    "uid": "idx-OurMinistry.js-1544",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",

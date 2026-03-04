@@ -41,7 +41,7 @@ const HyperlinkPolicy = () => {
                 </p>
               </div>
 
-              {/* Policy Content with Fixed Alignment */}
+              {/* Policy Content */}
               <div className="policy-content" style={{ fontSize: '1.02rem', lineHeight: '1.7' }}>
                 
                 <section className="mb-4">

@@ -9,7 +9,7 @@ import { FiChevronLeft, FiChevronRight, FiX, FiMaximize2 } from "react-icons/fi"
 const StadiumDetails = () => {
   const navigate = useNavigate();
   const [isDarkMode, setIsDarkMode] = useState(false);
-  const [selectedImgIdx, setSelectedImgIdx] = useState(null); // Track index for navigation
+  const [selectedImgIdx, setSelectedImgIdx] = useState(null); 
   const [heroSlideIdx, setHeroSlideIdx] = useState(0);
 
   // Monitor Theme Changes

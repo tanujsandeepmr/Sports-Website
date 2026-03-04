@@ -329,7 +329,6 @@
   color: #ffffff !important;
 }
 
-/* Remove border from last row */
 .ncc-table tr:last-child td {
   border-bottom: none !important;
 }

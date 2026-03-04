@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Container } from 'react-bootstrap';
 import { useNavigate } from 'react-router-dom';
-import './MaheInfra.css'; // Reusing the established card CSS
+import './MaheInfra.css'; 
 
 const MaheInfra = () => {
   const navigate = useNavigate();

@@ -1,19 +1,16 @@
-import React, { useEffect } from 'react'; // Removed unused useState
+import React, { useEffect } from 'react'; 
 import { motion } from 'framer-motion';
 import { Container, Row, Col, Badge } from 'react-bootstrap';
 import { GiTrophy, GiProgression, GiFactory, GiAchievement, GiTargetPrize } from "react-icons/gi";
 import './SDAP_Page.css';
 
 const SDAPPage = () => {
-  // Removed 'isDarkMode' state to fix ESLint warning
 
   useEffect(() => {
     window.scrollTo(0, 0);
     
-    // Theme sync logic (Keeping the observer for future-proofing)
+    // Theme sync logic 
     const checkTheme = () => {
-      // Logic here if you ever need to trigger side-effects on theme change
-      // const theme = document.documentElement.getAttribute('data-theme');
     };
     
     checkTheme();
@@ -23,8 +20,7 @@ const SDAPPage = () => {
     return () => observer.disconnect();
   }, []);
 
-  const accentColor = "#ffb300"; // Signature Gold
-
+  const accentColor = "#ffb300";
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: { opacity: 1, transition: { staggerChildren: 0.1 } }

@@ -927,7 +927,7 @@ body {
 .goog-tooltip:hover {
     display: none !important;
 }
-/* Animation for Search Icon - Theme Matched */
+/* Animation for Search Icon */
 .search-icon-circle {
     width: 42px;
     height: 42px;
@@ -955,7 +955,7 @@ body {
 }
 
 .active-search {
-    background: #ffb300 !important; /* Stays Gold when open */
+    background: #ffb300 !important; 
     color: #1a237e !important;
     border-color: #ffb300 !important;
 }
@@ -991,7 +991,7 @@ body {
     border-radius: 10px;
 }
 .compact-suggestion-scroll::-webkit-scrollbar-thumb:hover {
-    background: #ffb300; /* Turns Gold on Hover */
+    background: #ffb300; 
 }
 
 .active-search {
@@ -1150,7 +1150,6 @@ body {
    ========================================================================== */
 
 [data-theme='dark'] {
-    /* 1. Global scrollbar for the entire page (optional but recommended) */
     scrollbar-color: #444 #1a1a1a;
 }
 
@@ -1197,7 +1196,7 @@ body {
 [data-theme='dark'] .chat-window::-webkit-scrollbar-thumb:hover,
 [data-theme='dark'] .rec-scroll-container::-webkit-scrollbar-thumb:hover,
 [data-theme='dark'] .compact-suggestion-scroll::-webkit-scrollbar-thumb:hover {
-    background: #ffb300 !important; /* Gold hover for the dark scrollbar */
+    background: #ffb300 !important; 
 }
 
 /* --- COMPACT SEARCH CARDS IN DARK MODE --- */

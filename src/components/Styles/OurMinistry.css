@@ -20,7 +20,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.5; /* Remove dimming */
+  opacity: 0.5; 
 }
 
 .ministry-video-overlay {
@@ -35,18 +35,18 @@
 
 /* --- HEADER TAG --- */
 .ministry-tag {
-  letter-spacing: 5px; /* Cinematic spacing */
+  letter-spacing: 5px; 
   font-size: 0.85rem;
-  color: #ffb300; /* Gold Brand Theme */
+  color: #ffb300; 
   text-transform: uppercase;
   font-weight: 900;
-  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); /* Readable over video */
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); 
 }
 
 /* --- GLASS NAMEPLATES --- */
 .ministry-card-glass {
   background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(15px); /* Frosted glass effect */
+  backdrop-filter: blur(15px); 
   -webkit-backdrop-filter: blur(15px);
   border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: 24px;
@@ -67,7 +67,7 @@
   width: 140px;
   height: 140px;
   margin: 0 auto 20px;
-  border-radius: 50%; /* Circular frame */
+  border-radius: 50%; 
   overflow: hidden;
   border: 3px solid rgba(255, 179, 0, 0.6);
   background-color: #f0f0f0;
@@ -80,17 +80,16 @@
   width: 100%;
   height: 100%;
   object-fit: cover; 
-  object-position: center 15%; /* Fixes face alignment */
+  object-position: center 15%; 
   transition: transform 0.5s ease;
 }
 
-/* Specific override for Chief Minister's photo position */
 .row > div:nth-child(2) .ministry-img {
   object-position: center 10% !important; 
 }
 
 .ministry-card-glass:hover .ministry-img {
-  transform: scale(1.1); /* Subtle zoom on hover */
+  transform: scale(1.1); 
 }
 
 /* --- TYPOGRAPHY --- */

@@ -323,7 +323,7 @@
   box-shadow: 0 10px 20px rgba(0,0,0,0.3);
 }
 
-/* Glassmorphism Arrows Correction */
+/* Glassmorphism Arrows */
 .lb-nav-btn {
   position: fixed;
   top: 50%;
@@ -392,7 +392,6 @@
     letter-spacing: 0.2px;
 }
 
-/* Adjust grid padding when description is present */
 .expanded-content-area {
-    padding-top: 180px !important; /* Ensure content is below floating nav */
+    padding-top: 180px !important; 
 }

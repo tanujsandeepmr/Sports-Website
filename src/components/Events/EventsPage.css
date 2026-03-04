@@ -32,7 +32,7 @@
     background: linear-gradient(to bottom, rgba(26, 35, 126, 0.95), rgba(30, 79, 148, 0.8));
 }
 
-/* New Flex Layout for Hero */
+/* Flex Layout for Hero */
 .hero-flex-wrapper {
     display: flex;
     justify-content: space-between;

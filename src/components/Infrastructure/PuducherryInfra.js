@@ -45,7 +45,7 @@ const PuducherryInfra = () => {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ delay: index * 0.1 }}
-              onClick={() => navigate(card.path)} // Navigation Trigger
+              onClick={() => navigate(card.path)}
             >
               <motion.div 
                 className="pro-flashcard"

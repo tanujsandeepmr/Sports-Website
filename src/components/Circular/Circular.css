@@ -4,7 +4,6 @@
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* Ensure full-width alignment */
 .tenders-filter-wrapper {
     width: 90%;
     margin-left: 90px;
@@ -28,7 +27,7 @@
     overflow: visible;
 }
 
-/* Enhanced Spacing for the Ribbon */
+/* Ribbon */
 .filter-ribbon {
     background: #1e4f94;
     color: white;

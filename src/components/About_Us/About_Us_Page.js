@@ -32,7 +32,7 @@ const AboutPage = () => {
 
   return (
     <motion.div className="about-page-wrapper" style={pageHeroStyle}>
-      {/* Subtle Patriotic Accent Background */}
+      {/* Subtle Accent Background */}
       <div className="patriotic-blur-glow"></div>
 
       <Container className="pb-5">

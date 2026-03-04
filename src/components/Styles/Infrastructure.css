@@ -1,5 +1,5 @@
 /* ==========================================================================
-   1. MAIN PAGE GRID STYLES (Keep existing masonry)
+   1. MAIN PAGE GRID STYLES 
    ========================================================================== */
 .infra-section {
   background-color: var(--site-bg);
@@ -45,7 +45,7 @@
 }
 
 /* ==========================================================================
-   2. UNIQUE FUN MODAL STYLES (For the "View All" Popup)
+   2. MODAL STYLES 
    ========================================================================== */
 .fun-modal-content {
   background: #f8f9ff !important;
@@ -62,7 +62,7 @@
   padding: 40px 40px 20px !important;
 }
 
-/* FUN CARDS WITHIN MODAL */
+/* CARDS WITHIN MODAL */
 .fun-card {
   position: relative;
   padding: 30px;
