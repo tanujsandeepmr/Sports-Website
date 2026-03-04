@@ -2,7 +2,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Container, Row, Col, Badge } from 'react-bootstrap';
 import { GiTrophyCup, GiMedal, GiVolleyballBall } from "react-icons/gi";
-import { IoCloseOutline, IoArrowBack, IoArrowForward } from "react-icons/io5"; // Install react-icons/io5
+import { IoCloseOutline, IoArrowBack, IoArrowForward } from "react-icons/io5"; 
 import './Awards_Page.css';
 
 const AwardsPage = () => {
