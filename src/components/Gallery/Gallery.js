@@ -59,7 +59,7 @@ const GalleryPage = () => {
       title: "Central Minister & LG Headed Fit India Sundays on Cycles",
       date: "Feb 2026",
       count: 4,
-      photos: ["/Assets/Images/FitIndiaCycle1.jpeg", "/Assets/Images/FitIndiaCycle4.jpeg", "/Assets/Images/FitIndiaCycle3.jpeg", "/Assets/Images/FitIndiaCycle2.jpeg"]
+      photos: ["/Assets/Images/FitIndiaCycle2.jpeg", "/Assets/Images/FitIndiaCycle4.jpeg", "/Assets/Images/FitIndiaCycle1.jpeg", "/Assets/Images/FitIndiaCycle3.jpeg"]
     },
     {
       id: 2,

@@ -125,7 +125,6 @@ const AwardsPage = () => {
           {/* 3. PHOTO GRID SIDEBAR */}
           <Col lg={5}>
             <div className="awards-photo-masonry">
-              {/* Large Image */}
               <motion.div 
                 whileHover={{ scale: 1.02 }} 
                 className="masonry-item aw-large cursor-pointer"
