@@ -10,6 +10,7 @@ const logos = [
   { src: "/Assets/Images/NIC.png", alt: "NIC", link: "https://www.nic.in" },
   { src: "/Assets/Images/minisofelec.jpeg", alt: "MeitY", link: "https://www.meity.gov.in" },
   { src: "/Assets/Images/G2O.png", alt: "G20 India", link: "https://www.g20.in" },
+  { src: "/Assets/Images/DIT Logo.png", alt: "DIT", link: "https://dit.py.gov.in/" }
 ];
 
 const PartnersCarousel = () => {

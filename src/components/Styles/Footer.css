@@ -194,3 +194,33 @@
     display: none;
   }
 }
+
+
+.social-media-wrapper {
+    /* Or use relative positioning for precise pixel control */
+    position: relative;
+    top: -50px;
+    
+     
+}
+
+.social-icon-btn:hover {
+    background: #ffb300 !important; /* Gold on hover */
+    color: #1a237e !important; /* Navy text on hover */
+    border-color: #ffb300 !important;
+    box-shadow: 0 4px 15px rgba(255, 179, 0, 0.3);
+}
+
+/* Optional: Individual brand colors on hover if you prefer them over the gold theme */
+/*.social-icon-btn:nth-child(1):hover { background: #1877F2 !important; color: white !important; }
+.social-icon-btn:nth-child(2):hover { background: #000000 !important; color: white !important; }
+.social-icon-btn:nth-child(3):hover { background: #e60a9c !important; color: white !important; }
+.social-icon-btn:nth-child(4):hover { background: #FF0000 !important; color: white !important; }
+*/
+
+@media (max-width: 991px) {
+    .social-media-wrapper {
+        align-items: center !important;
+        margin-top: 50px !important;
+    }
+}

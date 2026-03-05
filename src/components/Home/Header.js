@@ -342,11 +342,37 @@ const Header = ({ onSearch }) => {
                 </div>
               </NavDropdown>
 
-              <NavDropdown title="Schemes" show={activeKey === 'schemes'} onMouseEnter={() => setActiveKey('schemes')} onMouseLeave={() => setActiveKey(null)} id="schemes-dropdown" className="hover-dropdown">
-                <NavDropdown.Item onClick={() => handleSectionClick('mission-intl')}>Mission International</NavDropdown.Item>
-                <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>Medals Scheme</NavDropdown.Item>
-              </NavDropdown>
+              <NavDropdown 
+                title="Schemes" 
+                show={activeKey === 'schemes'} 
+                onMouseEnter={() => setActiveKey('schemes')} 
+                onMouseLeave={() => setActiveKey(null)} 
+                id="schemes-dropdown" 
+                className="hover-dropdown"
+              >
+                <NavDropdown.Item onClick={() => handleSectionClick('mission-intl')}>
+                  Mission International
+                </NavDropdown.Item>
+                <NavDropdown.Item onClick={() => handleSectionClick('medals-scheme')}>
+                  Medals Scheme
+                </NavDropdown.Item>
 
+                {/* --- SPORTS ACADEMIES WITH NESTED SLIDE MENU --- */}
+                <div className="nss-has-submenu">
+                  <NavDropdown.Item className="d-flex justify-content-between align-items-center">
+                    Sports Academies <span style={{ fontSize: '0.7rem' }}>▶</span>
+                  </NavDropdown.Item>
+                  
+                  <div className="nss-submenu">
+                    <div onClick={() => handleSectionClick('academy-Excellance')}>Center Of Excellance</div>
+                    <div onClick={() => handleSectionClick('academy-Residential')}>Residential Center</div>
+                    <div onClick={() => handleSectionClick('academy-Boarding')}>Day Boarding</div>
+                    <div onClick={() => handleSectionClick('academy-Khelo')}>Khelo India Centers</div>
+                    <div onClick={() => handleSectionClick('academy-Fit')}>Fit India</div>
+                  </div>
+                </div>
+              </NavDropdown>
+ 
               <Nav.Link onClick={() => navigate('/sdap')} className="nav-link px-2 custom-nav-item">SDAP</Nav.Link>
               <Nav.Link onClick={() => handleSectionClick('yoga')} className="nav-link px-2">Yoga Cell</Nav.Link>
               
@@ -481,6 +507,7 @@ const Header = ({ onSearch }) => {
                     <NavDropdown.Item onClick={() => handleSectionClick('scholarship')}>Scholarship</NavDropdown.Item>
                     <NavDropdown.Item onClick={() => handleSectionClick('recruitment')}>Recruitment</NavDropdown.Item>
                     <NavDropdown.Item as={Link} to="/circulars" onClick={handleClose}>Circular & Notice</NavDropdown.Item>
+                    <NavDropdown.Item onClick={() => handleSectionClick('recruitment')}>Action Plan</NavDropdown.Item>
                 </NavDropdown>
 
                 <NavDropdown title="Notification" id="slide-notif" className="slide-link-dropdown" show={activeSlideKey === 'notif'} onClick={() => toggleSlideKey('notif')}>
