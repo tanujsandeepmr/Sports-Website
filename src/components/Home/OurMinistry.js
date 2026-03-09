@@ -1,5 +1,6 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
+import { motion } from 'framer-motion';
 import '../Styles/OurMinistry.css';
 
 const Ministry = () => {
@@ -17,8 +18,10 @@ const Ministry = () => {
 
   const ministryData = [
     { name: "Shri. K. Kailashanathan", role: "Lieutenant Governor", img: "/Assets/Images/Lieu_Gov.jpeg" },
-    { name: "Shri. N. Rangasamy", role: "Honourable Chief Minister", img: "/Assets/Images/CM.avif" },
+    { name: "Shri. N. Rangasamy", role: "Honourable Chief Minister", img: "/Assets/Images/CM.png" },
     { name: "Shri. A. Namassivayam", role: "Honourable Minister for Sports & Youth Affairs", img: "/Assets/Images/Sport_Min.jpeg" },
+    { name: "Shri. Sharat Chauhan", role: "I.A.S - Chief Secretary to Government", img: "/Assets/Images/CS.png" },
+    { name: "Shri. Krishna Mohan Uppu", role: "I.A.S - Secretary Sports & Youth Affairs", img: "/Assets/Images/krishnamohanuppuias.jpg.jpeg" },
     { name: "Shri. T. Sudhakar", role: "Directorate of Sports & Youth Affairs", img: "/Assets/Images/Director.png" } 
   ];
 
@@ -34,16 +37,26 @@ const Ministry = () => {
 
       <Container fluid className="px-lg-5 position-relative z-index-2">
         {/* HEADER */}
-        <div className={`d-flex align-items-center mb-5 reveal-left ${isVisible ? 'active' : ''}`}>
+        <motion.div 
+          className="d-flex align-items-center mb-5"
+          initial={{ opacity: 0, x: -50 }}
+          animate={isVisible ? { opacity: 1, x: 0 } : {}}
+          transition={{ duration: 0.8 }}
+        >
           <div className="title-line-blue"></div>
           <span className="ministry-tag ms-3 fw-bold">OUR MINISTRY</span>
-        </div>
+        </motion.div>
 
-        {/* CARDS */}
-        <Row className={`g-4 reveal-right ${isVisible ? 'active' : ''}`}>
+        {/* CARDS: lg={4} creates 3 columns per row (12 / 4 = 3) */}
+        <Row className="g-4">
           {ministryData.map((person, index) => (
-            <Col key={index} lg={3} md={6}>
-              <div className="ministry-card-glass shadow-lg">
+            <Col key={index} lg={4} md={6}>
+              <motion.div 
+                className="ministry-card-glass shadow-lg"
+                initial={{ opacity: 0, y: 30 }}
+                animate={isVisible ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.6, delay: index * 0.1 }}
+              >
                 <div className="ministry-img-container">
                   <img src={person.img} alt={person.name} className="ministry-img" />
                 </div>
@@ -51,7 +64,7 @@ const Ministry = () => {
                   <h6 className="ministry-name mb-1">{person.name}</h6>
                   <p className="ministry-role mb-0">{person.role}</p>
                 </div>
-              </div>
+              </motion.div>
             </Col>
           ))}
         </Row>

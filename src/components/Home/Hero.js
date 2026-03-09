@@ -19,7 +19,7 @@ const Hero = () => {
     {
       time: "2 DAYS AGO",
       color: "#ffeb3b",
-      text: "New registration portal for the upcoming State Level Athletics Meet is now live. Athletes are encouraged to register before the weekend deadline."
+      text: "new registration portal for the upcoming State level athletics meet is now live. athletes are encouraged to register before the weekend deadline for Smooth Verification."
     }
   ];
 

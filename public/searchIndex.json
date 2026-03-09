@@ -1060,7 +1060,7 @@
     "snippet": ", file:"
   },
   {
-    "uid": "idx-Circular.js-3323",
+    "uid": "idx-Circular.js-3338",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1070,7 +1070,7 @@
     "snippet": ", to:"
   },
   {
-    "uid": "idx-Circular.js-4701",
+    "uid": "idx-Circular.js-4716",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1080,7 +1080,7 @@
     "snippet": ");\r\n        setTempToDate("
   },
   {
-    "uid": "idx-Circular.js-5170",
+    "uid": "idx-Circular.js-5185",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1090,7 +1090,7 @@
     "snippet": ");\r\n        return parts.length === 3 ?"
   },
   {
-    "uid": "idx-Circular.js-5896",
+    "uid": "idx-Circular.js-5911",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1100,7 +1100,7 @@
     "snippet": ");\r\n        setter("
   },
   {
-    "uid": "idx-Circular.js-6383",
+    "uid": "idx-Circular.js-6398",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1110,7 +1110,7 @@
     "snippet": ";\r\n        if (cat.includes("
   },
   {
-    "uid": "idx-Circular.js-6418",
+    "uid": "idx-Circular.js-6433",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1120,7 +1120,7 @@
     "snippet": ")) return"
   },
   {
-    "uid": "idx-Circular.js-6761",
+    "uid": "idx-Circular.js-6776",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1130,7 +1130,7 @@
     "snippet": ";\r\n        return"
   },
   {
-    "uid": "idx-Circular.js-7532",
+    "uid": "idx-Circular.js-7547",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1140,7 +1140,7 @@
     "snippet": ">\r\n                                    <input type="
   },
   {
-    "uid": "idx-Circular.js-7589",
+    "uid": "idx-Circular.js-7604",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1150,7 +1150,7 @@
     "snippet": "placeholder="
   },
   {
-    "uid": "idx-Circular.js-7876",
+    "uid": "idx-Circular.js-7891",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1160,7 +1160,7 @@
     "snippet": "></i></button>\r\n                                    <input type="
   },
   {
-    "uid": "idx-Circular.js-11817",
+    "uid": "idx-Circular.js-11832",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -1170,7 +1170,7 @@
     "snippet": "active"
   },
   {
-    "uid": "idx-Circular.js-12117",
+    "uid": "idx-Circular.js-12132",
     "id": "top",
     "path": "/circulars",
     "type": "PAGE CONTENT",
@@ -3620,7 +3620,17 @@
     "snippet": "Roller Skating Rink"
   },
   {
-    "uid": "idx-OurMinistry.js-124",
+    "uid": "idx-OurMinistry.js-140",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "framer-motion",
+    "snippet": "framer-motion"
+  },
+  {
+    "uid": "idx-OurMinistry.js-165",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3630,7 +3640,7 @@
     "snippet": "../Styles/OurMinistry.css"
   },
   {
-    "uid": "idx-OurMinistry.js-608",
+    "uid": "idx-OurMinistry.js-649",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3640,7 +3650,7 @@
     "snippet": "Shri. K. Kailashanathan"
   },
   {
-    "uid": "idx-OurMinistry.js-641",
+    "uid": "idx-OurMinistry.js-682",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3650,7 +3660,7 @@
     "snippet": "Lieutenant Governor"
   },
   {
-    "uid": "idx-OurMinistry.js-669",
+    "uid": "idx-OurMinistry.js-710",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3660,7 +3670,7 @@
     "snippet": "/Assets/Images/Lieu_Gov.jpeg"
   },
   {
-    "uid": "idx-OurMinistry.js-716",
+    "uid": "idx-OurMinistry.js-757",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3670,7 +3680,7 @@
     "snippet": "Shri. N. Rangasamy"
   },
   {
-    "uid": "idx-OurMinistry.js-744",
+    "uid": "idx-OurMinistry.js-785",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3680,7 +3690,7 @@
     "snippet": "Honourable Chief Minister"
   },
   {
-    "uid": "idx-OurMinistry.js-778",
+    "uid": "idx-OurMinistry.js-819",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3690,7 +3700,7 @@
     "snippet": "/Assets/Images/CM.avif"
   },
   {
-    "uid": "idx-OurMinistry.js-819",
+    "uid": "idx-OurMinistry.js-860",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3700,7 +3710,7 @@
     "snippet": "Shri. A. Namassivayam"
   },
   {
-    "uid": "idx-OurMinistry.js-850",
+    "uid": "idx-OurMinistry.js-891",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3710,7 +3720,7 @@
     "snippet": "Honourable Minister for Sports & Youth Affairs"
   },
   {
-    "uid": "idx-OurMinistry.js-905",
+    "uid": "idx-OurMinistry.js-946",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3720,7 +3730,67 @@
     "snippet": "/Assets/Images/Sport_Min.jpeg"
   },
   {
-    "uid": "idx-OurMinistry.js-953",
+    "uid": "idx-OurMinistry.js-994",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "shri. sharat chauhan",
+    "snippet": "Shri. Sharat Chauhan"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1024",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "i.a.s - chief secretary to government",
+    "snippet": "I.A.S - Chief Secretary to Government"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1070",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "/assets/images/cs.png",
+    "snippet": "/Assets/Images/CS.png"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1110",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "shri. krishna mohan uppu",
+    "snippet": "Shri. Krishna Mohan Uppu"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1144",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "i.a.s - secretary sports & youth affairs",
+    "snippet": "I.A.S - Secretary Sports & Youth Affairs"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1193",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "/assets/images/krishnamohanuppuias.jpg.jpeg",
+    "snippet": "/Assets/Images/krishnamohanuppuias.jpg.jpeg"
+  },
+  {
+    "uid": "idx-OurMinistry.js-1255",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3730,7 +3800,7 @@
     "snippet": "Shri. T. Sudhakar"
   },
   {
-    "uid": "idx-OurMinistry.js-980",
+    "uid": "idx-OurMinistry.js-1282",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3740,7 +3810,7 @@
     "snippet": "Directorate of Sports & Youth Affairs"
   },
   {
-    "uid": "idx-OurMinistry.js-1026",
+    "uid": "idx-OurMinistry.js-1328",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3750,7 +3820,7 @@
     "snippet": "/Assets/Images/Director.png"
   },
   {
-    "uid": "idx-OurMinistry.js-1096",
+    "uid": "idx-OurMinistry.js-1398",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3760,7 +3830,7 @@
     "snippet": "ministry"
   },
   {
-    "uid": "idx-OurMinistry.js-1117",
+    "uid": "idx-OurMinistry.js-1419",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3770,7 +3840,7 @@
     "snippet": "ministry-section"
   },
   {
-    "uid": "idx-OurMinistry.js-1216",
+    "uid": "idx-OurMinistry.js-1518",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3780,7 +3850,7 @@
     "snippet": "ministry-video-wrapper"
   },
   {
-    "uid": "idx-OurMinistry.js-1300",
+    "uid": "idx-OurMinistry.js-1602",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3790,7 +3860,7 @@
     "snippet": "ministry-video-element"
   },
   {
-    "uid": "idx-OurMinistry.js-1349",
+    "uid": "idx-OurMinistry.js-1651",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3800,7 +3870,7 @@
     "snippet": "/Assets/Videos/Ministry.mp4"
   },
   {
-    "uid": "idx-OurMinistry.js-1441",
+    "uid": "idx-OurMinistry.js-1743",
     "id": "ministry",
     "path": "/",
     "type": "HOME SECTION",
@@ -3808,6 +3878,36 @@
     "title": "MINISTRY",
     "content": "ministry-video-overlay",
     "snippet": "ministry-video-overlay"
+  },
+  {
+    "uid": "idx-OurMinistry.js-2146",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "title-line-blue",
+    "snippet": "title-line-blue"
+  },
+  {
+    "uid": "idx-OurMinistry.js-2198",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "ministry-tag ms-3 fw-bold",
+    "snippet": "ministry-tag ms-3 fw-bold"
+  },
+  {
+    "uid": "idx-OurMinistry.js-2225",
+    "id": "ministry",
+    "path": "/",
+    "type": "HOME SECTION",
+    "priority": 1,
+    "title": "MINISTRY",
+    "content": "our ministry",
+    "snippet": "OUR MINISTRY"
   },
   {
     "uid": "idx-PhotoGallery.js-182",

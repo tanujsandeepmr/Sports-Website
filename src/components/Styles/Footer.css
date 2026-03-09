@@ -196,17 +196,19 @@
 }
 
 
+/* ==========================================================================
+   5. SOCIAL MEDIA SECTION
+   ========================================================================== */
+
 .social-media-wrapper {
-    /* Or use relative positioning for precise pixel control */
     position: relative;
-    top: -50px;
-    
+    top: -50px; 
      
 }
 
 .social-icon-btn:hover {
-    background: #ffb300 !important; /* Gold on hover */
-    color: #1a237e !important; /* Navy text on hover */
+    background: #ffb300 !important; 
+    color: #1a237e !important;
     border-color: #ffb300 !important;
     box-shadow: 0 4px 15px rgba(255, 179, 0, 0.3);
 }

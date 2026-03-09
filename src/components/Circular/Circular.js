@@ -13,8 +13,8 @@ const circularData = [
     { id: 8, title: "Renovation Works at Sakshi Malik Hall", description: "Tender Document For Repairing/Renovation Works At Sakshi Malik Hall, NCOE Sonepat Sports Authority Of India.", startDate: "2025-11-07", category: "Notice", file: "#" },
     { id: 9, title: "Procurement of Non Consumable Sports Equipment", description: "Tender Document for Procurement of non consumable sports equipment of para fencing and para athletics Sports Authority Of India.", startDate: "2025-11-06", category: "Tender", file: "#" },
     { id: 10, title: "Procurement of 3D Motion Capture System", description: "Tender Document for Procurement of 3D Motion Capture System Sports Authority Of India.", startDate: "2025-11-13", category: "Tender", file: "#" },
-    { id: 11, title: "Sports Equipment Supply Tender", description: "Tender Document For Supply Of Sports Equipment For National Centers.", startDate: "2025-11-15", category: "Tender", file: "#" },
-    { id: 12, title: "Construction Of New Stadium", description: "Tender Document For Construction Of New Indoor Stadium Sports Authority Of India.", startDate: "2025-11-17", category: "Tender", file: "#" },
+    { id: 11, title: "Sports Equipment Supply Tender", description: "Tender Document For Supply Of Sports Equipment For National Centers SV.", startDate: "2025-11-15", category: "Tender", file: "#" },
+    { id: 12, title: "Construction Of New Stadium", description: "Tender Document For Launch of Sports Website which has been developed by Sri Venkatesh March.", startDate: "2025-11-17", category: "Tender", file: "#" },
 ];
 
 const Circular = () => {
