@@ -59,18 +59,10 @@ const SDAPPage = () => {
               </motion.div>
             </Col>
 
-            {/* 2. MSP CASH AWARDS */}
-            <Col lg={4}>
-              <motion.div variants={itemVariants} className="bento-card highlight-card">
-                <GiTrophy className="float-icon" style={{ color: accentColor }} />
-                <h3 className="fw-bold text-white">MSP Cash Awards</h3>
-                <p className="text-white-50">The scheme for grant of cash to medal winners of resident of the UT of Puducherry in various sports and events organized by the Ministry of Youth Affairs and Sports (MoYAS) has been proposed and the guidelines submitted for approval.</p>
-                <div className="status-tag" style={{ borderLeftColor: accentColor }}>Scheme 2025</div>
-              </motion.div>
-            </Col>
+      
 
             {/* 3. VIKSIT BHARATH STATS */}
-            <Col lg={4}>
+            {/* <Col lg={4}>
               <motion.div variants={itemVariants} className="bento-card stats-card border-top-gold">
                 <h3 className="fw-bold">Viksit Bharath Quiz</h3>
                 <div className="stats-row">
@@ -81,7 +73,7 @@ const SDAPPage = () => {
                 </div>
                 <div className="status-tag" style={{ borderLeftColor: accentColor }}>Total: 13,668 Registered</div>
               </motion.div>
-            </Col>
+            </Col> */}
 
             {/* 4. NATIONAL SPORTS DAY */}
             <Col lg={4}>

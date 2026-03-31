@@ -1,0 +1,135 @@
+:root {
+  --hub-bg: #f8fafc;
+  --hub-card: #ffffff;
+  --hub-text: #0f172a;
+  --hub-text-light: #475569;
+  --hub-accent: #1e4f94; 
+  --hub-gold: #ffb300;
+  --hub-border: rgba(0, 0, 0, 0.08);
+  --hub-shadow: rgba(0, 0, 0, 0.05);
+  --hero-gradient: linear-gradient(135deg, #0d1b2a 0%, #1a237e 100%);
+}
+
+[data-theme='dark'] {
+  --hub-bg: #0a192f;
+  --hub-card: #112240;
+  --hub-text: #ffffff;
+  --hub-text-light: #94a3b8;
+  --hub-accent: #ffb300;
+  --hub-border: rgba(255, 255, 255, 0.1);
+  --hub-shadow: rgba(0, 0, 0, 0.3);
+  --hero-gradient: linear-gradient(135deg, #020617 0%, #0f172a 100%);
+}
+
+.award-hub-page {
+  background-color: var(--hub-bg);
+  min-height: 100vh;
+  transition: all 0.4s ease;
+}
+
+/* --- HERO SECTION --- */
+.hub-hero-section {
+  padding: 80px 0 100px;
+  background: var(--hero-gradient);
+  color: white;
+  text-align: center;
+  border-bottom: 4px solid var(--hub-gold);
+}
+
+.hub-label-badge {
+  background: var(--hub-gold) !important;
+  color: #1a237e !important;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.hub-title-main {
+  font-size: clamp(2rem, 5vw, 4rem);
+  font-weight: 900;
+  letter-spacing: -1px;
+  text-transform: uppercase;
+  color: white !important;
+}
+
+.hub-title-main span {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(255,255,255,0.6);
+}
+
+/* --- AWARD CARDS --- */
+.region-card-pro {
+  background: var(--hub-card);
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--hub-border);
+  box-shadow: 0 15px 35px var(--hub-shadow);
+  transition: 0.3s ease;
+  height: 100%;
+}
+
+.card-img-holder {
+  height: 250px;
+  position: relative;
+  background: #f1f5f9; /* Fallback */
+}
+
+.card-img-holder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-gradient-overlay {
+  position: absolute;
+  inset: 0;
+  /* This creates the smooth transition from image to card background */
+  background: linear-gradient(to top, var(--hub-card) 0%, transparent 50%);
+}
+
+.card-text-body {
+  padding: 30px;
+  text-align: left;
+}
+
+.region-pill {
+  color: var(--hub-gold);
+  font-weight: 800;
+  font-size: 0.7rem;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.region-display-name {
+  color: var(--hub-text);
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.region-short-desc {
+  color: var(--hub-text-light);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.region-action-btn {
+  color: var(--hub-accent);
+  font-weight: 800;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.region-card-pro:hover {
+  border-color: var(--hub-gold);
+}
+
+.region-card-pro:hover .region-action-btn {
+  padding-left: 10px;
+}

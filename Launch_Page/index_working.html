@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSYA | Official Launch Ceremony</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --curtain-red: #8b0000;
+            --gold: #d4af37;
+        }
+
+        body, html {
+            margin: 0; padding: 0; height: 100%;
+            background: #000;
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+        }
+
+        /* --- Theater Curtains --- */
+        .curtain-container {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 1000;
+            display: flex;
+            pointer-events: none;
+        }
+
+        .curtain {
+            width: 50.5%;
+            height: 100%;
+            background: var(--curtain-red);
+            background-image: repeating-linear-gradient(90deg, transparent, transparent 40px, rgba(0,0,0,0.2) 45px, rgba(0,0,0,0.2) 50px);
+            transition: transform 2.5s cubic-bezier(0.645, 0.045, 0.355, 1);
+            box-shadow: inset 0 0 100px #000;
+            pointer-events: all;
+        }
+
+        .opened .left { transform: translateX(-100%) skewY(2deg); }
+        .opened .right { transform: translateX(100%) skewY(-2deg); }
+
+        /* --- UI Overlay Layout --- */
+        .portal-overlay {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 1001;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: opacity 0.8s ease;
+        }
+
+        /* --- Header Section --- */
+        .ceremony-header {
+            position: absolute;
+            top: 0; left: 0; width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+        }
+
+        .center-branding {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .title-line {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 5px;
+        }
+
+        .dept-title-central {
+            color: white;
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            letter-spacing: 2px;
+            margin: 0;
+            text-shadow: 0 0 15px rgba(0,0,0,1);
+            line-height: 1.2;
+        }
+
+        .govt-subtext {
+            font-size: 0.8rem;
+            color: var(--gold);
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 5px;
+            text-shadow: 0 0 10px rgba(212, 175, 55, 0.4);
+        }
+
+        .side-logo { 
+            height: 60px;
+            width: auto; 
+            filter: drop-shadow(0 0 8px white); 
+        }
+
+        .side-logo-small { 
+            height: 35px;
+            width: auto; 
+        }
+
+        .photo-frame-small {
+            width: 130px; height: 145px; border-radius: 50%; border: 2px solid var(--gold);
+            padding: 2px; background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.3); overflow: hidden;
+            display: inline-block; margin-bottom: 5px;
+        }
+
+        .center-officer-group {
+            display: flex; justify-content: center; align-items: flex-start;
+            gap: 35px; margin-top: 100px; margin-bottom: 50px;
+            width: 95%; max-width: 1400px;
+        }
+
+        .officer-card { flex: 0 1 280px; text-align: center; }
+
+        .photo-frame-main {
+            width: 120px; height: 150px; border-radius: 50%; border: 3px solid var(--gold);
+            padding: 4px; background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.4); overflow: hidden;
+            display: inline-block; margin-bottom: 12px;
+        }
+
+        img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+
+        .dignitary-name-small { color: var(--gold); font-size: 1rem; font-weight: 600; margin: 0; }
+        .dignitary-title-small { color: #fff; font-size: 0.75rem; opacity: 0.9; line-height: 1.2; }
+
+        /* --- PÉTANQUE GAME AREA --- */
+        .game-launch-zone {
+            position: relative; width: 500px; height: 110px;
+            background: rgba(255,255,255,0.05); border-radius: 60px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            display: flex; align-items: center; overflow: hidden;
+            margin-top: 20px;
+        }
+
+        .petanque-boule {
+            width: 55px; height: 55px; border-radius: 50%;
+            background: radial-gradient(circle at 35% 35%, #ffffff, #888);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5), inset -5px -5px 10px rgba(0,0,0,0.4);
+            cursor: pointer; position: absolute; left: 20px; z-index: 10;
+            transition: transform 0.2s;
+        }
+        .petanque-boule:hover { transform: scale(1.1); }
+
+        .cochonnet {
+            position: absolute; right: 35px; width: 20px; height: 20px; border-radius: 50%;
+            background: #d63031; box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+        }
+
+        .game-text {
+            width: 100%; text-align: center; color: var(--gold);
+            font-family: 'Cinzel'; font-size: 0.85rem; letter-spacing: 2px;
+        }
+
+        .boule-strike { animation: strikeAction 0.8s forwards cubic-bezier(0.5, 0, 0.5, 1); }
+        @keyframes strikeAction {
+            0% { left: 20px; transform: rotate(0deg); }
+            100% { left: 435px; transform: rotate(720deg); }
+        }
+
+        /* --- Hand Animation --- */
+        .click-hint {
+            position: absolute;
+            left: 45px;
+            top: 50px;
+            font-size: 1.5rem;
+            pointer-events: none;
+            animation: handPulse 1.5s infinite;
+            z-index: 20;
+        }
+
+        @keyframes handPulse {
+            0% { transform: translateY(0) scale(1); opacity: 0.8; }
+            50% { transform: translateY(-10px) scale(1.1); opacity: 1; }
+            100% { transform: translateY(0) scale(1); opacity: 0.8; }
+        }
+
+        /* --- COUNTDOWN OVERLAY --- */
+        #launch-timer-overlay {
+            position: fixed; inset: 0; z-index: 1500;
+            background: rgba(0,0,0,0.9); display: none;
+            flex-direction: column; align-items: center; justify-content: center;
+        }
+        .countdown-num {
+            font-family: 'Cinzel'; font-size: 10rem; color: var(--gold);
+            text-shadow: 0 0 30px var(--gold); margin: 0;
+        }
+
+        .spotlight {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            background: radial-gradient(circle at 50% 40%, transparent 10%, rgba(0,0,0,0.85) 80%);
+            z-index: 999; pointer-events: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="portal-overlay" id="portalContent">
+        <div class="ceremony-header">
+            <div class="officer-card">
+                <div class="photo-frame-small"><img src="Images/LG.jpeg"></div>
+                <p class="dignitary-name-small" style="font-size: 0.85rem;">Shri. K. Kailashnathan IAS (Rtd.)</p>
+                <p class="dignitary-title-small" style="font-size: 0.65rem;">Hon'ble Lt. Governor</p>
+            </div>
+
+            <div class="center-branding">
+                <div class="title-stack">
+                    <div class="title-line">
+                        <img src="Images/Sports-Logo.png" class="side-logo">
+                        <h1 class="dept-title-central">Directorate of Sports & Youth Affairs</h1>
+                    </div>
+                    <div class="title-line">
+                        <img src="Images/PY-Logo.png" class="side-logo-small">
+                        <span class="govt-subtext"><b>Government of Puducherry</b></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="officer-card">
+                <div class="photo-frame-small"><img src="Images/CM.jpg"></div>
+                <p class="dignitary-name-small" style="font-size: 0.85rem;">Shri. N. Rangasamy</p>
+                <p class="dignitary-title-small" style="font-size: 0.65rem;">Hon'ble Chief Minister</p>
+            </div>
+        </div>
+
+        <div class="center-officer-group">
+            <div class="officer-card">
+                <div class="photo-frame-main"><img src="Images/Sport_Min.jpeg"></div>
+                <p class="dignitary-name-small">Shri. A. Namassivayam</p>
+                <p class="dignitary-title-small">Hon'ble Minister for Sports & Youth Affairs</p>
+            </div>
+            <div class="officer-card">
+                <div class="photo-frame-main"><img src="Images/CS.png"></div>
+                <p class="dignitary-name-small">Shri. Dr. Sharat Chauhan IAS</p>
+                <p class="dignitary-title-small">Chief Secretary to Government</p>
+            </div>
+            <div class="officer-card">
+                <div class="photo-frame-main"><img src="Images/krishnamohanuppuias.jpg.jpeg"></div>
+                <p class="dignitary-name-small">Shri. Krishna Mohan Uppu IAS</p>
+                <p class="dignitary-title-small">Secretary Sports & Youth Affairs</p>
+            </div>
+            <div class="officer-card">
+                <div class="photo-frame-main"><img src="Images/Director.png"></div>
+                <p class="dignitary-name-small">Shri. T. Sudhakar</p>
+                <p class="dignitary-title-small">Director of Sports & Youth Affairs</p>
+            </div>
+        </div>
+
+        <div class="game-launch-zone">
+            <div class="petanque-boule" id="gameBall" onclick="playGame()"></div>
+            <div class="click-hint" id="handIcon">👆</div> 
+            <div class="game-text">HIT THE PETANQUE TO LAUNCH</div>
+            <div class="cochonnet"></div>
+        </div>
+    </div>
+
+    <div id="launch-timer-overlay">
+        <h2 style="color:white; font-family:'Cinzel'; letter-spacing:5px;">OFFICIAL LAUNCH IN</h2>
+        <h1 class="countdown-num" id="timerValue">5</h1>
+    </div>
+
+    <div class="curtain-container" id="curtains">
+        <div class="curtain left"></div>
+        <div class="curtain right"></div>
+    </div>
+
+    <div class="spotlight"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script>
+        function playGame() {
+            const ball = document.getElementById('gameBall');
+            const hand = document.getElementById('handIcon');
+            
+            if(hand) hand.style.display = 'none';
+            
+            ball.classList.add('boule-strike');
+            setTimeout(() => { startCountdown(); }, 800);
+        }
+
+        function startCountdown() {
+            const timerOverlay = document.getElementById('launch-timer-overlay');
+            const timerText = document.getElementById('timerValue');
+            let count = 5;
+            timerOverlay.style.display = 'flex';
+            const interval = setInterval(() => {
+                count--;
+                timerText.innerText = count;
+                if (count === 0) {
+                    clearInterval(interval);
+                    timerOverlay.style.display = 'none';
+                    executeLaunch();
+                }
+            }, 1000);
+        }
+
+        function executeLaunch() {
+            const curtains = document.getElementById('curtains');
+            const content = document.getElementById('portalContent');
+            curtains.classList.add('opened');
+            
+            const duration = 3 * 1000;
+            const animationEnd = Date.now() + duration;
+            const defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 2000, colors: ['#d4af37', '#ffffff', '#ff0000'] };
+
+            const interval = setInterval(function() {
+                const timeLeft = animationEnd - Date.now();
+                if (timeLeft <= 0) return clearInterval(interval);
+                const particleCount = 50 * (timeLeft / duration);
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: Math.random() * 0.2 + 0.1, y: Math.random() - 0.2 } }));
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: Math.random() * 0.2 + 0.7, y: Math.random() - 0.2 } }));
+            }, 250);
+
+            setTimeout(() => { content.style.opacity = '0'; }, 1500); 
+            setTimeout(() => { window.location.href = "https://dsya.py.gov.in/"; }, 1500); 
+        }
+    </script>
+</body>
+</html>

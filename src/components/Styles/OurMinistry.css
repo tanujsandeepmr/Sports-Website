@@ -102,6 +102,7 @@
   letter-spacing: 1px;
   font-size: 0.95rem;
   text-shadow: none; 
+  text-transform: none;
 }
 
 .ministry-role {

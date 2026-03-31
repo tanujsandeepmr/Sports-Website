@@ -67,7 +67,7 @@ const Infrastructure = () => {
               {/* Card 3: Sub Card */}
               <Col xs={6}>
                 <div className="infra-card sub-card" onClick={goToInfraHub} style={{ cursor: 'pointer' }}>
-                  <img src="/Assets/Images/Infrapic3.avif" alt="Dr. YSR Stadium" className="infra-img" />
+                  <img src="/Assets/Images/Infrapic3.jpg" alt="Dr. YSR Stadium" className="infra-img" />
                   <div className="infra-overlay">
                     <h5 className="fw-bold mb-1">Dr. YSR Stadium</h5>
                   </div>

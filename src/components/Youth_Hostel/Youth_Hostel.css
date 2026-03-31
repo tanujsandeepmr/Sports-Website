@@ -1,0 +1,381 @@
+/* ==========================================================================
+   YOUTH HOSTEL - PROFESSIONAL THEME (LIGHT AS DEFAULT)
+   ========================================================================== */
+
+:root {
+  /* --- Default Light Theme Variables --- */
+  --yh-bg: #f8fafc;
+  --yh-card: #ffffff;
+  --yh-text-main: #0f172a;
+  --yh-text-muted: #475569;
+  --yh-navy-accent: #1e4f94;
+  --yh-gold-accent: #ffb300;
+  --yh-border: rgba(0, 0, 0, 0.1);
+  --yh-hero-grad: linear-gradient(135deg, #0d1b2a 0%, #1e4f94 100%);
+}
+
+[data-theme='dark'] {
+  /* --- Professional Dark Theme Variables --- */
+  --yh-bg: #0a192f;
+  --yh-card: #112240;
+  --yh-text-main: #f1f5f9;
+  --yh-text-muted: #94a3b8;
+  --yh-navy-accent: #ffb300; /* Flip accent to gold for visibility */
+  --yh-gold-accent: #ffb300;
+  --yh-border: rgba(255, 255, 255, 0.1);
+  --yh-hero-grad: linear-gradient(135deg, #010811 0%, #0d1b2a 100%);
+}
+
+.yh-master-wrapper {
+  background-color: var(--yh-bg) !important;
+  color: var(--yh-text-main) !important;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+  font-family: inherit;
+}
+
+/* --- HERO SECTION --- */
+.yh-hero-section {
+  background: var(--yh-hero-grad);
+  padding: 80px 0;
+  border-bottom: 5px solid var(--yh-gold-accent);
+  color: white;
+  text-align: center;
+}
+
+.yh-title { 
+  font-weight: 800; 
+  font-size: clamp(2rem, 5vw, 3rem); 
+  color: white !important; 
+}
+
+.gold-text { color: var(--yh-gold-accent) !important; }
+
+.yh-subtitle { 
+  opacity: 0.9; 
+  font-size: 1.1rem; 
+  max-width: 800px; 
+  margin: 0 auto;
+  line-height: 1.6; 
+  color: #e2e8f0 !important; 
+}
+
+.yh-top-badge {
+  background: var(--yh-gold-accent) !important;
+  color: #0d1b2a !important;
+  font-weight: 800;
+  padding: 8px 20px;
+  border-radius: 50px;
+  letter-spacing: 1px;
+}
+
+/* --- CONTENT CARDS --- */
+.yh-content-card {
+  background: var(--yh-card) !important;
+  padding: 30px;
+  border-radius: 15px;
+  border: 1px solid var(--yh-border);
+  color: var(--yh-text-main) !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  height: 100%;
+}
+
+.border-start-gold { border-left: 5px solid var(--yh-gold-accent) !important; }
+.border-start-navy { border-left: 5px solid var(--yh-navy-accent) !important; }
+
+.yh-feature-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.yh-pill {
+  background: var(--yh-bg);
+  border: 1px solid var(--yh-border);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--yh-text-main);
+}
+
+/* --- MANAGEMENT BOX --- */
+.current-charge-alert {
+  background: rgba(255, 179, 0, 0.1);
+  border: 1px solid rgba(255, 179, 0, 0.3);
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+[data-theme='dark'] .current-charge-alert {
+  background: rgba(30, 79, 148, 0.2);
+  border-color: var(--yh-navy-accent);
+}
+
+.tiny-label { 
+  font-size: 0.7rem; 
+  font-weight: 800; 
+  color: var(--yh-gold-accent); 
+  text-transform: uppercase;
+  letter-spacing: 1.5px; 
+  margin-bottom: 8px; 
+}
+
+/* --- PORTRAIT IMAGE STYLING --- */
+.yh-portrait-container {
+  position: relative;
+  background: var(--yh-card);
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--yh-border);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+}
+
+.yh-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 600px;
+  filter: brightness(var(--yh-img-br, 1));
+}
+
+[data-theme='dark'] { --yh-img-br: 0.85; }
+
+.yh-portrait-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(transparent, rgba(13, 27, 42, 0.95));
+  padding: 30px 20px;
+  color: white;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  backdrop-filter: blur(2px);
+}
+
+/* --- RESPONSIVE FIXES --- */
+@media (max-width: 768px) {
+  .yh-hero-section { padding: 50px 20px; }
+  .yh-portrait-img { min-height: 400px; }
+  .yh-content-card { padding: 20px; }
+}
+
+/* --- TARIFF TABLE STYLES --- */
+.custom-yh-table thead.table-success-head th {
+  background-color: #8bc34a !important; /* Matches your image's green theme */
+  color: white !important;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  padding: 15px;
+  border: none;
+}
+
+.custom-yh-table td {
+  font-size: 0.9rem;
+  padding: 12px 15px !important;
+  vertical-align: middle;
+  color: var(--yh-text-main) !important;
+}
+
+/* --- FACILITIES LIST --- */
+.facilities-list li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+}
+
+.text-gold { color: #ffb300; }
+
+/* --- GALLERY STYLES --- */
+.yh-gallery-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.yh-gallery-card img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.yh-gallery-card:hover img {
+  transform: scale(1.1);
+}
+
+.gallery-overlay {
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  padding: 15px;
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.yh-gallery-card:hover .gallery-overlay {
+  opacity: 1;
+}
+
+/* --- DARK MODE TABLE FIX --- */
+[data-theme='dark'] .custom-yh-table td {
+  background-color: var(--yh-card) !important;
+  border-color: var(--yh-border) !important;
+}
+
+/* --- Lightbox Overlay Styles --- */
+.yh-lightbox-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.9);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+}
+
+.yh-lightbox-card {
+    position: relative;
+    max-width: 90vw;
+    max-height: 85vh;
+}
+
+.expanded-img {
+    max-width: 100%;
+    max-height: 60vh;
+    border-radius: 12px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.5);
+    border: 3px solid rgba(255,255,255,0.1);
+}
+
+.yh-lightbox-caption {
+    color: white;
+    text-align: center;
+    margin-top: 15px;
+    font-weight: 700;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+}
+
+.yh-close-btn {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10000;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* --- Gallery Interactions --- */
+.gallery-img-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.gallery-overlay-v2 {
+    position: absolute;
+    inset: 0;
+    background: rgba(30, 79, 148, 0.7);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.yh-gallery-item:hover .gallery-overlay-v2 {
+    opacity: 1;
+}
+
+/* --- Pulse indicator for Status --- */
+.pulse-indicator {
+    width: 10px; height: 10px;
+    background: #ffb300;
+    border-radius: 50%;
+    box-shadow: 0 0 0 rgba(255, 179, 0, 0.4);
+    animation: pulse-alert 2s infinite;
+}
+
+@keyframes pulse-alert {
+    0% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(255, 179, 0, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(255, 179, 0, 0); }
+}
+
+/* --- Lightbox Navigation Buttons --- */
+.yh-lb-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 10001;
+}
+
+.yh-lb-nav-btn:hover {
+    background: white;
+    color: var(--n1-navy-accent, #1e4f94);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.yh-lb-nav-btn.left { left: 40px; }
+.yh-lb-nav-btn.right { right: 40px; }
+
+/* Close button adjustment */
+.yh-lb-btn.close-btn {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    background: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10002;
+}
+
+/* Lightbox caption count */
+.tiny-text {
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Responsive arrows for mobile */
+@media (max-width: 768px) {
+    .yh-lb-nav-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 1.5rem;
+    }
+    .yh-lb-nav-btn.left { left: 10px; }
+    .yh-lb-nav-btn.right { right: 10px; }
+}

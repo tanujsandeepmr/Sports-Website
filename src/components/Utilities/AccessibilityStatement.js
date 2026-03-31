@@ -9,7 +9,7 @@ const AccessibilityStatement = () => {
       animate={{ opacity: 1 }} 
       className="accessibility-section py-5 min-vh-100 d-flex align-items-center"
       style={{ 
-        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Assets/Images/AccessibilityStatementBG.webp')`,
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Assets/Images/AccessibilityStatementBG.png')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center 5%',
         backgroundAttachment: 'fixed', 

@@ -49,12 +49,8 @@ const AboutUs = () => {
               </h1>
               
               <p className="about-description mb-5">
-                An autonomous body for the development of sports activities 
-                among the youth – Chairman (Education Minister) Fully funded by 
-                the Government. Sports Council recognizes the State Sports 
-                National level championship in collaboration with sports associations. 
-                Funding for National and Zonal Championships participants. 
-                Cash awards to winners of International and National Level sports events.
+                Dedicated to sports excellence, we strive to promote a strong sporting culture by nurturing talent and encouraging active participation among youth. Our mission is to develop skilled athletes by providing quality training, modern infrastructure, and equal opportunities for growth. We aim to inspire discipline, teamwork, and determination through sports at every level. By continuously supporting innovation and development in sports activities, we work towards raising the overall standards of performance. Through these efforts, we empower the next generation to achieve excellence and represent their community with pride. 🏆
+
               </p>
               
               <button 
@@ -86,7 +82,7 @@ const AboutUs = () => {
                 </Col>
                 <Col xs={6}>
                   <img 
-                    src="/Assets/Images/NSDPic11.jpeg" 
+                    src="/Assets/Images/Default image.png" 
                     alt="Badminton" 
                     className="img-fluid sub-about-img shadow" 
                   />

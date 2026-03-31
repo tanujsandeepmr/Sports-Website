@@ -269,7 +269,7 @@
    EXISTING STYLES 
    ========================================================================== */
 .top-bar {
-  background: linear-gradient(to right, #ffeb3b, #ffb300); 
+  background: linear-gradient(to right, #ffb300, #ffb300); 
   min-height: 50px;
   display: flex;
   align-items: center;
@@ -1251,24 +1251,37 @@ body {
   animation: fadeInSlideRight 0.3s ease-out; /* Uses your custom animation */
 }
 
+/* ==========================================================================
+   NSS SUBMENU (THEME AWARE)
+   ========================================================================== */
+
 /* Submenu container style */
 .nss-submenu {
-  background: rgba(255, 255, 255, 0.95); 
+  /* Use variables for background and border */
+  background: var(--navbar-bg) !important; 
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
+  
   min-width: 220px;
-  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  /* Dynamic shadow: lighter in light mode, deeper in dark mode */
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); 
+  
+  /* Use variable for border color */
+  border: 1px solid var(--border-color) !important;
   border-radius: 8px;
   padding: 8px 0;
   z-index: 1050;
   transform-origin: left top;
+  
+  /* Ensure animation is smooth */
+  animation: fadeInSlideRight 0.3s ease-out;
 }
 
 /* Items inside the nested menu */
 .nss-submenu div {
   padding: 10px 20px;
-  color: #1a237e;
+  /* Use variable for text color */
+  color: var(--text-main) !important;
   font-size: 0.9rem;
   cursor: pointer;
   transition: all 0.2s ease;
@@ -1277,11 +1290,17 @@ body {
   text-decoration: none;
 }
 
-/* Hover effect matching your gold theme */
+/* Hover effect: Gold for the 4th option sub-items */
 .nss-submenu div:hover {
-  background-color: #006eff; 
-  color: #ffffff !important;
+  background: linear-gradient(135deg, #ffee00 0%, #041be6 100%) !important;
+  color: #1a237e !important; /* Dark blue text on gold background */
   padding-left: 25px; 
+}
+
+/* Dark Mode Specific Refinement */
+[data-theme='dark'] .nss-submenu {
+  background: rgba(30, 30, 30, 0.95) !important; /* Deep navy/grey backdrop */
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
 }
 
 /* Mobile adjustments */
@@ -1292,8 +1311,69 @@ body {
   }
   .nss-submenu {
     box-shadow: none;
-    background: rgba(0, 0, 0, 0.05);
-    border: none;
+    /* In mobile dark mode, use a slightly lighter tint for contrast */
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: none !important;
     padding-left: 20px;
   }
 }
+
+/* --- Offcanvas Menu Spacing Fix --- */
+.custom-sliding-menu .offcanvas-body {
+    padding-top: 15px !important;
+    background-color: var(--n1-bg, #f8fafc); /* Using your site variables */
+}
+
+/* Base style for every link/dropdown in the sidebar */
+.slide-menu-nav .slide-link,
+.slide-menu-nav .slide-link-dropdown > .dropdown-toggle {
+    padding: 18px 25px !important; /* Increased padding for better touch targets */
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: var(--n1-text-main, #0f172a) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    display: flex;
+    align-items: center;
+    transition: background 0.3s ease;
+}
+
+/* Hover effects */
+.slide-menu-nav .slide-link:hover,
+.slide-menu-nav .slide-link-dropdown > .dropdown-toggle:hover {
+    background-color: rgba(30, 79, 148, 0.05);
+    color: var(--n1-navy-accent, #1e4f94) !important;
+}
+
+/* Sub-menu item styling (The items inside dropdowns) */
+.slide-menu-nav .dropdown-menu {
+    background-color: rgba(0, 0, 0, 0.02); /* Slight tint for sub-menu background */
+    border: none;
+    padding: 0;
+    margin: 0;
+}
+
+.slide-menu-nav .dropdown-item {
+    padding: 12px 25px 12px 60px !important; /* Indent sub-items to the right */
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--n1-text-muted, #475569) !important;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.03);
+}
+
+/* Icon adjustments */
+.slide-menu-nav i {
+    font-size: 1.25rem;
+    width: 25px; /* Fixed width so text aligns vertically */
+    text-align: center;
+    color: var(--n1-navy-accent, #1e4f94);
+}
+
+/* Dark mode overrides if needed */
+[data-theme='dark'] .slide-menu-nav .slide-link,
+[data-theme='dark'] .slide-menu-nav .slide-link-dropdown > .dropdown-toggle {
+    border-bottom-color: rgba(255, 255, 255, 0.05);
+}
+
+[data-theme='dark'] .slide-menu-nav .dropdown-menu {
+    background-color: rgba(255, 255, 255, 0.03);
+} 

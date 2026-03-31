@@ -8,10 +8,12 @@ const PuducherryInfra = () => {
   const navigate = useNavigate(); 
 
   const cards = [
-  { id: 1, src: '/Assets/Images/Puducherry_infra1.png', title: 'Atal Bihari Vajpayee Indoor Stadium', tag: 'STADIUM', path: '/infrastructure/puducherry/atal-bihari-stadium' },
-  { id: 2, src: '/Assets/Images/Puducherry_infra2.png', title: 'Puducherry Skating Arena', tag: 'FIELD', path: '/infrastructure/puducherry/skating-arena' },
-  { id: 3, src: '/Assets/Images/Puducherry_infra3.png', title: 'Thavalakuppam Indoor Stadium', tag: 'GROUND', path: '/infrastructure/puducherry/thavalakuppam-stadium' },    //{ id: 4, src: 'https://images.unsplash.com/photo-1526676037777-05a232554f77', title: 'Indoor Court', tag: 'INDOOR' },
-    //{ id: 5, src: 'https://images.unsplash.com/photo-1577223625816-7546f13df25d', title: 'Swimming Pool', tag: 'AQUATIC' },
+  { id: 1, src: '/Assets/Images/atal.png', title: 'Atal Bihari Vajpayee Indoor Stadium', tag: 'STADIUM', path: '/infrastructure/puducherry/atal-bihari-stadium' },
+  { id: 2, src: '/Assets/Images/skate.png', title: 'Puducherry Skating Arena', tag: 'FIELD', path: '/infrastructure/puducherry/skating-arena' },
+  { id: 3, src: '/Assets/Images/Puducherry_infra3.png', title: 'Thavalakuppam Multi Purpose Sports Facility', tag: 'GROUND', path: '/infrastructure/puducherry/thavalakuppam-stadium' },
+  { id: 4, src: '/Assets/Images/Indira.png', title: 'Indira Gandhi Sports Complex', tag: 'STADIUM', path: '/infrastructure/puducherry/indira-gandhi-stadium' },
+  { id: 5, src: '/Assets/Images/Rajiv.png', title: 'Rajiv Gandhi Indoor Stadium', tag: 'INDOOR', path: '/infrastructure/puducherry/rajiv-gandhi-stadium' },
+  { id: 6, src: '/Assets/Images/Bahour.png', title: 'AAI CSR Mini Multi Purpose Sports Facility Bahour', tag: 'STADIUM', path: '/infrastructure/puducherry/aai-csr-mini-stadium-bahour' },
     //{ id: 6, src: 'https://images.unsplash.com/photo-1519861531473-9200262188bf', title: 'Basketball Arena', tag: 'COURTS' },
   ];
 

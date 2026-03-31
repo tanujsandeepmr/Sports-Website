@@ -11,7 +11,7 @@ const FAQ = () => {
       style={{ 
         height: '90vh', 
         overflow: 'hidden',
-        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Assets/Images/AccessibilityStatementBG.webp')`,
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('/Assets/Images/AccessibilityStatementBG.png')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center 5%', 
         backgroundAttachment: 'fixed', 

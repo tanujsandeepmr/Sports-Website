@@ -1,0 +1,306 @@
+/* ==========================================================================
+   TRACK EVE - SPORTS INFRASTRUCTURE MASTER STYLES
+   ========================================================================== */
+
+:root {
+  --track-navy: #0d1b2a;
+  --track-blue: #1e4f94;
+  --track-gold: #ffb300;
+  --track-surface: #f8fafc;
+  --track-card: #ffffff;
+  --track-text-muted: #64748b;
+  --track-border: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --track-navy: #010811;
+  --track-blue: #ffb300;
+  --track-surface: #0a192f;
+  --track-card: #112240;
+  --track-text-muted: #94a3b8;
+  --track-border: rgba(255, 255, 255, 0.1);
+}
+
+.track-eve-wrapper {
+  background-color: var(--track-surface) !important;
+  color: var(--track-navy);
+  min-height: 100vh;
+  transition: all 0.3s ease;
+}
+
+/* --- HERO SECTION --- */
+.track-hero {
+  background: linear-gradient(135deg, #0d1b2a 0%, #1e4f94 100%);
+  padding: 80px 0;
+  border-bottom: 5px solid var(--track-gold);
+  color: white;
+  text-align: center;
+}
+
+.track-main-title { 
+  font-weight: 900; 
+  font-size: clamp(2rem, 5vw, 3.5rem); 
+  letter-spacing: -1px;
+}
+
+.track-main-title span { color: var(--track-gold); }
+
+.track-event-meta { 
+  font-weight: 600; 
+  font-size: 1.1rem; 
+  opacity: 0.9; 
+  letter-spacing: 1px;
+}
+
+.title-accent-track {
+  width: 100px;
+  height: 4px;
+  background: var(--track-gold);
+  margin: 25px auto 0;
+  border-radius: 2px;
+}
+
+/* --- CHIEF GUEST CARD --- */
+.guest-card-container {
+  background: var(--track-card);
+  border-radius: 25px;
+  overflow: hidden;
+  border: 1px solid var(--track-border);
+  margin-top: -50px;
+}
+
+.guest-img-box {
+  background: #0d1b2a;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  min-height: 400px;
+}
+
+.guest-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.prime-label {
+  position: absolute;
+  top: 20px; left: 20px;
+  background: var(--track-gold);
+  color: #0d1b2a;
+  padding: 6px 18px;
+  font-weight: 800;
+  border-radius: 5px;
+  z-index: 2;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+}
+
+.guest-name { font-weight: 800; color: var(--track-blue); }
+.guest-desig { font-weight: 600; color: var(--track-text-muted); }
+.divider-gold { border-top: 3px solid var(--track-gold); width: 60px; opacity: 1; margin: 20px 0; }
+
+.vip-list span {
+  display: block;
+  margin-bottom: 10px;
+  color: var(--track-navy);
+  font-size: 0.95rem;
+  border-left: 3px solid var(--track-gold);
+  padding-left: 15px;
+  font-weight: 500;
+}
+
+/* --- PROJECT MINI CARDS (3+2 GRID) --- */
+.project-mini-card {
+  background: var(--track-card);
+  padding: 30px;
+  border-radius: 22px;
+  border: 1px solid var(--track-border);
+  height: 100%;
+  transition: transform 0.3s ease, border-color 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.project-mini-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--track-gold);
+}
+
+.mini-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.project-icon-top { font-size: 2.8rem; color: var(--track-blue); opacity: 0.3; }
+.type-badge { background: var(--track-blue) !important; font-weight: 800; padding: 6px 12px; }
+
+.project-title-mini { 
+  font-weight: 800; 
+  color: var(--track-navy); 
+  margin-bottom: 15px; 
+  line-height: 1.4; 
+  font-size: 1.25rem;
+}
+
+.project-details-mini p { 
+  font-size: 0.9rem; 
+  color: var(--track-text-muted); 
+  margin-bottom: 10px; 
+  display: flex;
+  align-items: center;
+}
+
+/* Bold Cost Styling */
+.cost-row {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px dashed var(--track-border);
+  color: var(--track-navy) !important;
+}
+
+.bold-crore {
+  font-weight: 900 !important;
+  color: var(--track-navy);
+  font-size: 1.2rem;
+  margin-left: 5px;
+}
+
+/* --- HIGHLIGHTS / GALLERY SECTION --- */
+.track-gallery-section {
+  background-color: var(--track-surface);
+  border-top: 1px solid var(--track-border);
+}
+
+.gallery-thumb-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 15px;
+  cursor: pointer;
+  aspect-ratio: 4/3;
+  background: #000;
+}
+
+.gallery-thumb-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.165, 0.84, 0.44, 1), opacity 0.3s ease;
+}
+
+.gallery-thumb-card:hover img {
+  transform: scale(1.1);
+  opacity: 0.6;
+}
+
+.gallery-thumb-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.8) 0%, transparent 60%);
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-thumb-card:hover .gallery-thumb-overlay {
+  opacity: 1;
+}
+
+.accent-line-sm {
+  width: 50px;
+  height: 4px;
+  background: var(--track-gold);
+  margin-top: 5px;
+  border-radius: 2px;
+}
+
+/* --- DARK MODE ADJUSTMENTS --- */
+[data-theme='dark'] .track-main-title { color: #ffffff !important; }
+[data-theme='dark'] .project-title-mini { color: #ffffff !important; }
+[data-theme='dark'] .bold-crore { color: var(--track-gold) !important; }
+[data-theme='dark'] .vip-list span { color: #e2e8f0; }
+[data-theme='dark'] .mini-card-header .project-icon-top { opacity: 0.6; }
+[data-theme='dark'] .cost-row { border-top-color: rgba(255, 255, 255, 0.1); }
+
+/* --- RESPONSIVE FIXES --- */
+@media (max-width: 991px) {
+  .track-main-title { font-size: 2.2rem; }
+  .guest-img-box { min-height: 300px; }
+  .project-mini-card { padding: 20px; }
+  .projects-grid-section .row { margin-bottom: 0 !important; }
+}
+
+/* LIGHTBOX BASE */
+.yh-lightbox-overlay {
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.95);
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(10px);
+}
+
+.yh-lightbox-card {
+    position: relative;
+    max-width: 90vw;
+    max-height: 60vh;
+    text-align: center;
+}
+
+.expanded-img {
+    max-width: 100%;
+    max-height: 75vh;
+    border-radius: 12px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.yh-lightbox-caption {
+    color: white;
+    margin-top: 15px;
+    font-weight: 700;
+    font-size: 1.2rem;
+}
+
+/* NAVIGATION BUTTONS */
+.yh-lb-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: white;
+    width: 50px; height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yh-lb-nav-btn:hover { background: white; color: #0d1b2a; }
+.yh-lb-nav-btn.left { left: 30px; }
+.yh-lb-nav-btn.right { right: 30px; }
+
+.yh-lb-btn.close-btn {
+    position: absolute;
+    top: 30px; right: 30px;
+    background: white;
+    border: none;
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

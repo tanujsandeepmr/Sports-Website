@@ -7,17 +7,17 @@ const Hero = () => {
 
   const newsItems = [
     {
-      time: "2 HOURS AGO",
-      color: "#ffeb3b",
-      text: "4K Sports is redefining sports infrastructure by introducing international standard turf and equipment across all major Puducherry stadiums to benefit local athletes."
-    },
-    {
       time: "YESTERDAY",
-      color: "#ffb300",
-      text: "Training sessions for youth athletes have officially started at the Indira Gandhi Sports Complex under the guidance of certified national-level coaches."
+      color: "#ffeb3b",
+      text: "Cash Award Function to the Meritorious Sports persons of U.T. of Puducherry for their achievements at International, National and South Zonal Competitions in various Sports and Games."
     },
     {
-      time: "2 DAYS AGO",
+      time: "3 DAYS AGO",
+      color: "#ffb300",
+      text: "Sundays On Cycle on the occassion of International Women's Day Celebration."
+    },
+    {
+      time: "7 DAYS AGO",
       color: "#ffeb3b",
       text: "new registration portal for the upcoming State level athletics meet is now live. athletes are encouraged to register before the weekend deadline for Smooth Verification."
     }

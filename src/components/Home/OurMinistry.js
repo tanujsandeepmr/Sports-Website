@@ -16,14 +16,31 @@ const Ministry = () => {
     return () => observer.disconnect();
   }, []);
 
-  const ministryData = [
-    { name: "Shri. K. Kailashanathan", role: "Lieutenant Governor", img: "/Assets/Images/Lieu_Gov.jpeg" },
-    { name: "Shri. N. Rangasamy", role: "Honourable Chief Minister", img: "/Assets/Images/CM.png" },
-    { name: "Shri. A. Namassivayam", role: "Honourable Minister for Sports & Youth Affairs", img: "/Assets/Images/Sport_Min.jpeg" },
-    { name: "Shri. Sharat Chauhan", role: "I.A.S - Chief Secretary to Government", img: "/Assets/Images/CS.png" },
-    { name: "Shri. Krishna Mohan Uppu", role: "I.A.S - Secretary Sports & Youth Affairs", img: "/Assets/Images/krishnamohanuppuias.jpg.jpeg" },
-    { name: "Shri. T. Sudhakar", role: "Directorate of Sports & Youth Affairs", img: "/Assets/Images/Director.png" } 
+  // Split data into two categories
+  const ministryLeadership = [
+    { name: "Shri. K. Kailashanathan", role: "Hon'ble Lieutenant Governor", img: "/Assets/Images/LG.jpeg" },
+    { name: "Shri. N. Rangasamy", role: "Hon'ble Chief Minister", img: "/Assets/Images/Default image.png" },
+    { name: "Shri. A. Namassivayam", role: "Hon'ble Minister for Sports & Youth Affairs", img: "/Assets/Images/Default image.png" }
   ];
+
+  const administrativeLeadership = [
+    { name: "Shri. Sharat Chauhan I.A.S", role: "Chief Secretary to Government", img: "/Assets/Images/CS1.png" },
+    { name: "Shri. Krishna Mohan Uppu I.A.S", role: "Development Commisioner-Cum-Secretary (Sports & Youth Affairs) ", img: "/Assets/Images/krishnamohanuppuias.jpg.jpeg" },
+    { name: "Shri. T. Sudhakar", role: "Director of Sports & Youth Affairs", img: "/Assets/Images/Director1.png" } 
+  ];
+
+  // Helper component for Header to keep code DRY (Don't Repeat Yourself)
+  const SectionHeader = ({ title }) => (
+    <motion.div 
+      className="d-flex align-items-center mb-5 mt-5"
+      initial={{ opacity: 0, x: -50 }}
+      animate={isVisible ? { opacity: 1, x: 0 } : {}}
+      transition={{ duration: 0.8 }}
+    >
+      <div className="title-line-blue"></div>
+      <span className="ministry-tag ms-3 fw-bold">{title}</span>
+    </motion.div>
+  );
 
   return (
     <section id="ministry" className="ministry-section" ref={sectionRef}>
@@ -36,20 +53,11 @@ const Ministry = () => {
       </div>
 
       <Container fluid className="px-lg-5 position-relative z-index-2">
-        {/* HEADER */}
-        <motion.div 
-          className="d-flex align-items-center mb-5"
-          initial={{ opacity: 0, x: -50 }}
-          animate={isVisible ? { opacity: 1, x: 0 } : {}}
-          transition={{ duration: 0.8 }}
-        >
-          <div className="title-line-blue"></div>
-          <span className="ministry-tag ms-3 fw-bold">OUR MINISTRY</span>
-        </motion.div>
-
-        {/* CARDS: lg={4} creates 3 columns per row (12 / 4 = 3) */}
+        
+        {/* --- OUR MINISTRY SECTION --- */}
+        <SectionHeader title="OUR MINISTRY" />
         <Row className="g-4">
-          {ministryData.map((person, index) => (
+          {ministryLeadership.map((person, index) => (
             <Col key={index} lg={4} md={6}>
               <motion.div 
                 className="ministry-card-glass shadow-lg"
@@ -68,6 +76,30 @@ const Ministry = () => {
             </Col>
           ))}
         </Row>
+
+        {/* --- OUR ADMINISTRATION SECTION --- */}
+        <SectionHeader title="OUR ADMINISTRATION" />
+        <Row className="g-4">
+          {administrativeLeadership.map((person, index) => (
+            <Col key={index} lg={4} md={6}>
+              <motion.div 
+                className="ministry-card-glass shadow-lg"
+                initial={{ opacity: 0, y: 30 }}
+                animate={isVisible ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.6, delay: index * 0.1 + 0.3 }} // Extra delay for the second group
+              >
+                <div className="ministry-img-container">
+                  <img src={person.img} alt={person.name} className="ministry-img" />
+                </div>
+                <div className="ministry-info">
+                  <h6 className="ministry-name mb-1">{person.name}</h6>
+                  <p className="ministry-role mb-0">{person.role}</p>
+                </div>
+              </motion.div>
+            </Col>
+          ))}
+        </Row>
+
       </Container>
     </section>
   );

@@ -1,0 +1,452 @@
+/* ==========================================================================
+   NSS1 CELL - MASTER PROFESSIONAL THEME (LIGHT & DARK)
+   ========================================================================== */
+
+:root {
+  /* --- Default Light Theme Variables --- */
+  --n1-bg: #f8fafc;
+  --n1-card: #ffffff;
+  --n1-text-main: #0f172a;
+  --n1-text-muted: #475569;
+  --n1-navy-accent: #1e4f94;
+  --n1-gold-accent: #ffb300;
+  --n1-border: rgba(0, 0, 0, 0.1);
+  --n1-table-head: #1e4f94;
+  --n1-glass: rgba(255, 255, 255, 0.95);
+  --hierarchy-br: 1;
+}
+
+[data-theme='dark'] {
+  /* --- Professional Dark Theme Variables --- */
+  --n1-bg: #0a192f;
+  --n1-card: #112240;
+  --n1-text-main: #f1f5f9;
+  --n1-text-muted: #94a3b8;
+  --n1-navy-accent: #ffb300; /* Contrast flip */
+  --n1-gold-accent: #ffb300;
+  --n1-border: rgba(255, 255, 255, 0.1);
+  --n1-table-head: #010811;
+  --n1-glass: rgba(13, 27, 42, 0.95);
+  --hierarchy-br: 0.85;
+}
+
+.nss1-page-wrapper {
+  background-color: var(--n1-bg) !important;
+  color: var(--n1-text-main) !important;
+  min-height: 100vh;
+  transition: all 0.3s ease;
+  padding-bottom: 50px;
+}
+
+/* --- HERO SECTION --- */
+.nss1-hero {
+  background: linear-gradient(135deg, #0d1b2a 0%, #1e4f94 100%);
+  padding: 80px 0;
+  border-bottom: 5px solid var(--n1-gold-accent);
+  text-align: center;
+}
+
+.nss1-main-title {
+  font-weight: 800;
+  font-size: clamp(1.8rem, 5vw, 3.5rem);
+  margin-bottom: 5px;
+  color: white !important;
+  letter-spacing: 1px;
+}
+
+.nss1-motto {
+  color: var(--n1-gold-accent);
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+}
+
+.nss1-title-accent {
+  width: 80px;
+  height: 4px;
+  background: var(--n1-gold-accent);
+  margin: 20px auto 0;
+  border-radius: 2px;
+}
+
+/* --- SECTION HEADERS --- */
+.section-header-wrap {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-left: 5px solid var(--n1-gold-accent);
+  padding-left: 20px;
+  margin-bottom: 25px;
+}
+
+.section-title {
+  font-weight: 800;
+  color: var(--n1-text-main) !important; /* Fixed immersion */
+  margin-bottom: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.header-icon {
+  font-size: 2.2rem;
+}
+
+/* --- HIERARCHY IMAGE STYLES --- */
+.hierarchy-image-container {
+    background: white; /* Contrast for official documents */
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid var(--n1-border);
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.hierarchy-img {
+    width: 100%;
+    height: auto;
+    max-width: 1200px;
+    border-radius: 12px;
+    display: block;
+    transition: transform 0.5s ease;
+    filter: brightness(var(--hierarchy-br));
+}
+
+.hierarchy-image-container:hover .hierarchy-img {
+    transform: scale(1.02);
+}
+
+.hierarchy-overlay-hint {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(13, 27, 42, 0.85);
+    color: var(--n1-gold-accent);
+    padding: 10px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    backdrop-filter: blur(4px);
+}
+
+/* --- FUNDING CARDS --- */
+.fund-card-n1 {
+  border-radius: 18px;
+  overflow: hidden;
+  color: white !important;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.fund-card-n1.nss-theme {
+  background: linear-gradient(135deg, #1a237e 0%, #1e4f94 100%);
+}
+
+.fund-card-n1.css-theme {
+  background: linear-gradient(135deg, #926b00 0%, #705200 100%);
+}
+
+.card-header-n1 {
+  padding: 18px 25px;
+  font-weight: 800;
+  font-size: 1.1rem;
+  background: rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+}
+
+.source-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  opacity: 0.85;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  display: block;
+}
+
+.alert-mini-n1 {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px dashed rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+}
+
+/* --- STATS TABLES (THEMED & HIGH CONTRAST) --- */
+.table-container-n1 {
+  background: var(--n1-card);
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--n1-border);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.stats-table-n1 {
+  margin-bottom: 0 !important;
+  color: var(--n1-text-main) !important;
+}
+
+.stats-table-n1 thead {
+  background: var(--n1-table-head);
+  color: white !important;
+}
+
+.stats-table-n1 th {
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  padding: 18px !important;
+  border: none !important;
+  text-align: center;
+}
+
+.stats-table-n1 td {
+  padding: 15px !important;
+  border-bottom: 1px solid var(--n1-border) !important;
+  font-weight: 500;
+  color: var(--n1-text-main) !important;
+  text-align: center;
+  background-color: var(--n1-card) !important;
+}
+
+.grand-total-n1 td {
+  background-color: rgba(30, 79, 148, 0.1) !important;
+  font-weight: 900 !important;
+}
+
+[data-theme='dark'] .grand-total-n1 td {
+  background-color: rgba(255, 179, 0, 0.1) !important;
+}
+
+/* --- INFO BOXES --- */
+.info-box-n1 {
+  background: var(--n1-card) !important;
+  padding: 30px;
+  border-radius: 20px;
+  border: 1px solid var(--n1-border);
+}
+
+.box-title {
+  font-weight: 800;
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  color: var(--n1-text-main);
+}
+
+.staff-table-n1 td {
+  padding: 10px 0 !important;
+  font-weight: 600;
+  color: var(--n1-text-main) !important;
+  background-color: transparent !important;
+  text-align: left !important;
+}
+
+.status-bg {
+  border: 2px solid rgba(178, 31, 31, 0.2);
+  background: rgba(178, 31, 31, 0.03) !important;
+}
+
+.tiny-text {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  opacity: 0.8;
+  color: var(--n1-text-muted);
+}
+
+/* --- ACTIVITY TAGS --- */
+.activity-grid-n1 {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 12px;
+}
+
+.activity-tag-n1 {
+  background: var(--n1-card);
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-align: center;
+  border: 1px solid var(--n1-border);
+  border-bottom: 4px solid var(--n1-gold-accent);
+  color: var(--n1-text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 70px;
+  transition: all 0.3s ease;
+}
+
+/* --- RESPONSIVE FIXES --- */
+@media (max-width: 991px) {
+  .stats-table-n1 th { font-size: 0.6rem; padding: 10px !important; }
+  .nss1-hero { padding: 40px 0; }
+  .activity-grid-n1 { grid-template-columns: repeat(2, 1fr); }
+  .hierarchy-image-container { padding: 10px; }
+}
+
+/* ==========================================================================
+   NSS1 CELL - MASTER THEME FIX (STRICT MODE)
+   ========================================================================== */
+
+:root {
+  --n1-bg: #f8fafc;
+  --n1-card: #ffffff;
+  --n1-text-main: #0f172a;
+  --n1-text-muted: #475569;
+  --n1-navy-accent: #1e4f94;
+  --n1-gold-accent: #ffb300;
+  --n1-border: rgba(0, 0, 0, 0.1);
+  --n1-table-head: #1e4f94;
+}
+
+[data-theme='dark'] {
+  --n1-bg: #0a192f;
+  --n1-card: #112240;
+  --n1-text-main: #f1f5f9;
+  --n1-text-muted: #94a3b8;
+  --n1-navy-accent: #ffb300;
+  --n1-gold-accent: #ffb300;
+  --n1-border: rgba(255, 255, 255, 0.1);
+  --n1-table-head: #010811;
+}
+
+/* Page Wrapper */
+.nss1-page-wrapper {
+  background-color: var(--n1-bg) !important;
+  color: var(--n1-text-main) !important;
+}
+
+/* --- FIXING THE WHITE PART IN TABLES --- */
+.stats-table-n1, .staff-table-n1 {
+  background-color: var(--n1-card) !important;
+  color: var(--n1-text-main) !important;
+}
+
+.stats-table-n1 tbody tr, 
+.staff-table-n1 tbody tr {
+  background-color: var(--n1-card) !important;
+}
+
+.stats-table-n1 td, 
+.staff-table-n1 td {
+  background-color: var(--n1-card) !important; /* Forces dark mode color */
+  color: var(--n1-text-main) !important;
+  border-bottom: 1px solid var(--n1-border) !important;
+}
+
+/* --- FIXING STAFF STRENGTH POST ROW --- */
+.staff-table-n1 th {
+  background-color: var(--n1-table-head) !important;
+  color: white !important;
+  padding: 12px !important;
+}
+
+/* --- FIXING NSS ACTIVITIES (IMMERSION FIX) --- */
+.activity-tag-n1 {
+  background-color: var(--n1-card) !important; /* No more white in dark mode */
+  color: var(--n1-text-main) !important;        /* Text flips to light gray */
+  border: 1px solid var(--n1-border) !important;
+  border-bottom: 4px solid var(--n1-gold-accent) !important;
+  transition: all 0.3s ease;
+}
+
+/* Ensure hovered state is also legible */
+.activity-tag-n1:hover {
+  background-color: var(--n1-gold-accent) !important;
+  color: #000 !important; /* Always black text on gold hover */
+}
+
+/* --- FUNDING CARDS (INNER TABLE FIX) --- */
+.fund-card-n1 table {
+  background-color: transparent !important;
+}
+
+.fund-card-n1 td {
+  background-color: transparent !important;
+  color: white !important; /* Keep white inside the blue/gold cards */
+}
+
+/* --- SECTION TITLES --- */
+.section-title {
+  color: var(--n1-text-main) !important;
+}
+
+.staff-table-n1 {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 10px;
+}
+
+/* Header Alignment */
+.staff-table-n1 thead th {
+  background-color: var(--n1-table-head) !important;
+  color: #ffffff !important;
+  padding: 12px 20px !important; /* Increased horizontal padding */
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+  border: none;
+}
+
+/* Align first column to left, others to center */
+.staff-table-n1 th:first-child,
+.staff-table-n1 td:first-child {
+  text-align: left !important;
+  padding-left: 20px !important;
+}
+
+.staff-table-n1 th:nth-child(2),
+.staff-table-n1 td:nth-child(2),
+.staff-table-n1 th:nth-child(3),
+.staff-table-n1 td:nth-child(3) {
+  text-align: center !important;
+  width: 20%; /* Constrain width for number columns */
+}
+
+/* Row Styling */
+.staff-table-n1 td {
+  padding: 15px 20px !important;
+  vertical-align: middle;
+  background-color: var(--n1-card) !important;
+  color: var(--n1-text-main) !important;
+  border-bottom: 1px solid var(--n1-border) !important;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+/* Hover effect for professional feel */
+.staff-table-n1 tbody tr:hover td {
+  background-color: rgba(30, 79, 148, 0.05) !important;
+}
+
+[data-theme='dark'] .staff-table-n1 tbody tr:hover td {
+  background-color: rgba(255, 179, 0, 0.05) !important;
+}
+
+/* Remove border from last row */
+.staff-table-n1 tr:last-child td {
+  border-bottom: none !important;
+}
+
+/* Muted text for vacant rows */
+.staff-table-n1 .text-muted td {
+  color: var(--n1-text-muted) !important;
+  font-style: italic;
+}
+

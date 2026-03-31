@@ -7,14 +7,7 @@ const circularData = [
     { id: 2, title: "KIBG 2026 BEACH VB ST CIRCULAR", description: "Circular regarding the Qualification Of Puducherry Women Beach Volleyball for Khelo India Beach Games 2026.", date: "2025-12-17", category: "Circular", file: "Assets/Circularpdffile/KIBG 2026 BEACH VB ST CIRCULARS.pdf" },
     { id: 3, title: "Engagement of PCA as Coach", description: "Important notice regarding the Engagement of Past Champion Athelete as a Coach Temporarily for 11 Months.", date: "2025-12-31", category: "Notification", file: "Assets/Circularpdffile/Engagement of PCA as Coach (1).pdf" },
     { id: 4, title: "DYSA - Notification", description: "Notification for the Job Vacancies in the DYSA Under Khelo India State Centre of Excellance under SAI Scheme.", startDate: "2025-11-25", category: "Notification", file: "Assets/Circularpdffile/notification-dsya.pdf" },
-    { id: 5, title: "Consultants For Engineering Wing", description: "Tender Document For Hiring Of Consultants For Engineering Wing Sports Authority Of India.", startDate: "2025-11-12", category: "Event", file: "#" },
-    { id: 6, title: "Consultants For Sports Projects", description: "Tender Document For Hiring Of Consultants Sports Authority Of India.", startDate: "2025-11-05", category: "Tender", file: "#" },
-    { id: 7, title: "Maintenance Contract For Swimming Pool", description: "Annual Maintenance Contract For Swimming Pool And Filtration Plant Sports Authority Of India.", startDate: "2025-11-08", category: "Tender", file: "#" },
-    { id: 8, title: "Renovation Works at Sakshi Malik Hall", description: "Tender Document For Repairing/Renovation Works At Sakshi Malik Hall, NCOE Sonepat Sports Authority Of India.", startDate: "2025-11-07", category: "Notice", file: "#" },
-    { id: 9, title: "Procurement of Non Consumable Sports Equipment", description: "Tender Document for Procurement of non consumable sports equipment of para fencing and para athletics Sports Authority Of India.", startDate: "2025-11-06", category: "Tender", file: "#" },
-    { id: 10, title: "Procurement of 3D Motion Capture System", description: "Tender Document for Procurement of 3D Motion Capture System Sports Authority Of India.", startDate: "2025-11-13", category: "Tender", file: "#" },
-    { id: 11, title: "Sports Equipment Supply Tender", description: "Tender Document For Supply Of Sports Equipment For National Centers SV.", startDate: "2025-11-15", category: "Tender", file: "#" },
-    { id: 12, title: "Construction Of New Stadium", description: "Tender Document For Launch of Sports Website which has been developed by Sri Venkatesh March.", startDate: "2025-11-17", category: "Tender", file: "#" },
+    
 ];
 
 const Circular = () => {

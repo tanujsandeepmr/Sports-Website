@@ -30,13 +30,13 @@ const InfrastructureHub = () => {
       image: '/Assets/Images/MaheInfra1.png', 
       path: '/infrastructure/mahe' 
     },
-    /*{ 
+    { 
       id: 'yanam', 
       name: 'Yanam', 
       desc: 'Developing sports infrastructure for the eastern enclave.', 
-      image: '/Assets/Images/yanam_main.png', 
+      image: '/Assets/Images/Infrapic3.jpg', 
       path: '/infrastructure/yanam' 
-    }*/
+    }
   ];
 
   return (

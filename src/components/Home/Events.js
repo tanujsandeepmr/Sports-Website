@@ -30,20 +30,73 @@ const Events = () => {
   }, []);
 
   const eventData = [
-    { month: "JAN.", day: "12", title: "National Youth Day", desc: "Celebrating the birth anniversary of Swami Vivekananda." },
-    { month: "JAN.", day: "15", title: "Indian Army Day", desc: "Commemorating Field Marshal K. M. Cariappa taking command." },
-    { month: "JAN.", day: "26", title: "Republic Day", desc: "Honoring the date on which the Constitution of India came into effect." },
-    { month: "JUNE", day: "21", title: "International Yoga Day", desc: "Global observance to promote health and harmony through Yoga." },
-    { month: "JULY", day: "26", title: "Kargil Vijay Diwas", desc: "Honoring our fallen heroes and the success of Operation Vijay." },
-    { month: "AUG.", day: "15", title: "Independence Day", desc: "Celebrating India's freedom from British rule in 1947." },
-    { month: "AUG.", day: "29", title: "National Sports Day", desc: "Birth anniversary of hockey legend Major Dhyan Chand." },
-    { month: "OCT.", day: "02", title: "Gandhi Jayanti", desc: "Birth anniversary of Mahatma Gandhi." },
-    { month: "OCT.", day: "31", title: "Rashtriya Ekta Diwas", desc: "National Unity Day celebrating Sardar Vallabhbhai Patel." },
-    { month: "NOV.", day: "15", title: "Janjatiya Gaurav Divas", desc: "Commemorating the birth anniversary of Birsa Munda." },
-    { month: "NOV.", day: "26", title: "Constitution Day", desc: "Marking the adoption of the Constitution of India." },
-    { month: "DEC.", day: "25", title: "Good Governance Day", desc: "Honoring the birth anniversary of Atal Bihari Vajpayee." }
-  ];
-
+  { 
+    month: "JAN.", 
+    day: "20", 
+    title: "Directorate Activity Clippings", 
+    desc: "Collection of activities and initiatives conducted by the Directorate promoting sports and youth development." 
+  },
+  { 
+    month: "JAN.", 
+    day: "25", 
+    title: "SASCI Scheme", 
+    desc: "Awareness and activities conducted under the SASCI scheme to promote sports development." 
+  },
+  { 
+    month: "JAN.", 
+    day: "26", 
+    title: "High Altitude Achievement", 
+    desc: "Recognition of a Puducherry mountaineer who summited Mount Elbrus and Mount Kun and received the Excellence Award in Adventure Sports." 
+  },
+  { 
+    month: "FEB.", 
+    day: "01", 
+    title: "Fit India Sundays on Cycles - Puducherry Inauguration", 
+    desc: "Inaugural ceremony marking the start of the Fit India Sundays on Cycles initiative in Puducherry." 
+  },
+  { 
+    month: "FEB.", 
+    day: "02", 
+    title: "Fit India Sundays on Cycles - Puducherry", 
+    desc: "Cycling campaign held in Puducherry promoting the Fit India initiative and healthy living." 
+  },
+  { 
+    month: "FEB.", 
+    day: "09", 
+    title: "Fit India Sundays on Cycles - Karaikal", 
+    desc: "Cycling initiative in Karaikal under the Fit India Movement encouraging community fitness." 
+  },
+  { 
+    month: "FEB.", 
+    day: "16", 
+    title: "Central Minister & LG Headed Fit India Sundays on Cycles", 
+    desc: "Special Fit India cycling rally led by the Central Minister and Lieutenant Governor promoting active lifestyle." 
+  },
+  { 
+    month: "MAR.", 
+    day: "08", 
+    title: "International Women's Day Celebration - Sundays on Cycles", 
+    desc: "Cycling event organized to celebrate International Women's Day promoting fitness and women's participation in sports." 
+  },
+  { 
+    month: "SEP.", 
+    day: "29", 
+    title: "National Sports Day Prize Distribution", 
+    desc: "Prize distribution ceremony recognizing outstanding athletes and contributors in sports." 
+  },
+  { 
+    month: "OCT.", 
+    day: "10", 
+    title: "Badminton Asia U17 & U15 Junior Championships 2025", 
+    desc: "International badminton championship featuring under-17 and under-15 players across Asia." 
+  },
+  { 
+    month: "DEC.", 
+    day: "05", 
+    title: "ISF U15 World School Volleyball Championship 2025", 
+    desc: "International school volleyball championship bringing together young athletes from different countries." 
+  }
+];
   return (
     <section id="events" className="events-section overflow-hidden" ref={sectionRef}>
       <Container fluid className="px-lg-5">

@@ -55,6 +55,13 @@ const GalleryPage = () => {
 
   const memoryFolders = [
     {
+      id: 10,
+      title: "International Women's Day Celebration - Sundays on Cycles",
+      date: "Mar 2026",
+      count: 8,
+      photos: ["/Assets/Images/WomensDay1.jpeg", "/Assets/Images/WomensDay2.jpeg", "/Assets/Images/WomensDay3.jpeg", "/Assets/Images/WomensDay4.jpeg", "/Assets/Images/WomensDay5.jpeg", "/Assets/Images/WomensDay6.jpeg", "/Assets/Images/WomensDay7.jpeg"]
+    },
+    {
       id: 1,
       title: "Central Minister & LG Headed Fit India Sundays on Cycles",
       date: "Feb 2026",
@@ -67,7 +74,7 @@ const GalleryPage = () => {
       date: "Jan 2026",
       count: 15,
       photos: ["/Assets/Images/DirectorateActivity1.jpeg", "/Assets/Images/DirectorateActivity2.jpeg", "/Assets/Images/DirectorateActivity3.jpeg","/Assets/Images/DirectorateActivity4.jpeg", "/Assets/Images/DirectorateActivity5.jpeg",
-           "/Assets/Images/DirectorateActivity6.jpeg","/Assets/Images/DirectorateActivity7.jpeg", "/Assets/Images/DirectorateActivity8.jpeg", "/Assets/Images/DirectorateActivity9.jpeg", "/Assets/Images/DirectorateActivity11.jpeg",
+           "/Assets/Images/DirectorateActivity7.jpeg", "/Assets/Images/DirectorateActivity8.jpeg", "/Assets/Images/DirectorateActivity9.jpeg", "/Assets/Images/DirectorateActivity11.jpeg",
            "/Assets/Images/DirectorateActivity13.jpeg", "/Assets/Images/DirectorateActivity14.jpeg", "/Assets/Images/DirectorateActivity15.jpeg"]
     },
     {
@@ -122,7 +129,7 @@ const GalleryPage = () => {
       photos: ["/Assets/Images/Mountain2.jpeg", "/Assets/Images/Mountain3.jpeg", "/Assets/Images/Mountain1.jpeg",
         "/Assets/Images/Mountain4.jpeg", "/Assets/Images/Mountain5.jpeg", "/Assets/Images/Mountain6.jpeg"],
       content: `
-Our own Ms.XXXX is an professional mountaineer from Puducherry who has successfully summited Mount Elbrus (5,642 m), the highest peak in Europe continent, and Mount Kun (7,077 m), Kargil which is the second-highest peak ever climbed by a Tamilian—and I am the first Tamilian to summit it.
+She is an professional mountaineer from Puducherry who has successfully summited Mount Elbrus (5,642 m), the highest peak in Europe continent, and Mount Kun (7,077 m), Kargil which is the second-highest peak ever climbed by a Tamilian—and I am the first Tamilian to summit it.
 
 She has been trained in advanced rock and ice craft and recognized for my strong technical mountaineering skills. On Republic Day 2026, I was honoured with the Government of Puducherry Excellence Award in Adventure Sports.
 
@@ -134,8 +141,29 @@ Also she represented Puducherry as a Fit India Ambassador at the national cyclin
       date: "Feb 2026",
       count: 5,
       photos: ["/Assets/Images/FitIndiaCycle5.jpeg",
-           "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/FitIndiaCycle9.jpeg"]
+           "/Assets/Images/FitIndiaCycle6.jpeg", "/Assets/Images/FitIndiaCycle7.jpeg", "/Assets/Images/FitIndiaCycle8.jpeg","/Assets/Images/cycle1.png","/Assets/Images/cycle2.png",
+           "/Assets/Images/cycle3.png"]
+    },
+    {
+      id: 11,
+      title: "Inaugration of Thavalakuppam Mini Hall",
+      date: "Feb 2026",
+      count: 5,
+      photos: ["/Assets/Images/inaug.png",
+           "/Assets/Images/inaug1.png"]
+    },
+
+     {
+      id: 12,
+      title: "Website Launch by Hon'ble Minister for Sports & Youth Affairs Shri. A. Namassivayam",
+      date: "Mar 2026",
+      count: 5,
+      photos: ["/Assets/Images/weblaunch-1.jpeg",
+           "/Assets/Images/weblaunch-2.jpeg", "/Assets/Images/weblaunch-3.jpeg", "/Assets/Images/weblaunch-4.jpeg", "/Assets/Images/weblaunch-5.jpeg", 
+           "/Assets/Images/weblaunch-6.jpeg", "/Assets/Images/weblaunch-7.jpeg","/Assets/Images/weblaunch-8.jpeg"]
+           
     }
+    
   ];
 
   const handleNextPhoto = useCallback((e) => {

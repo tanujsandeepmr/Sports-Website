@@ -109,7 +109,7 @@ const StadiumDetails = () => {
                   </div>
                 </div>
                 <div className="action-row mt-4">
-                  <a href="https://maps.google.com" target="_blank" rel="noreferrer" className="map-btn" style={{ backgroundColor: accentColor }}>
+                  <a href="https://maps.app.goo.gl/KqTMUanDrJAwUur7A" target="_blank" rel="noreferrer" className="map-btn" style={{ backgroundColor: accentColor }}>
                     GET DIRECTIONS
                   </a>
                 </div>

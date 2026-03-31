@@ -1,0 +1,304 @@
+/* ==========================================================================
+   CASH AWARD PAGE STYLES - FIXED SCROLL & BADGE
+   ========================================================================== */
+
+.awards-page-wrapper {
+    background-color: var(--site-bg); 
+    color: var(--text-main);
+    min-height: 100vh;
+    padding-bottom: 100px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* --- HERO SECTION --- */
+.awards-hero {
+    padding: 100px 0 80px; 
+    background: linear-gradient(135deg, #1e4f94 0%, #0a192f 100%);
+    color: white;
+    border-bottom: 5px solid #ffb300;
+    text-align: center;
+}
+
+.awards-main-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: -2px;
+}
+
+.awards-main-title span { color: #ffb300; }
+
+/* --- LAYOUT & SCROLL FIXES --- */
+
+/* This ensures the row acts as the container for the sticky column */
+.position-relative {
+    position: relative !important;
+}
+
+.sticky-column-wrapper {
+    position: relative;
+    z-index: 10;
+}
+
+/* Fixed the sticky behavior and restricted the badge movement */
+.sticky-content-box {
+    position: sticky;
+    top: 120px; /* Offset for your header */
+    height: fit-content;
+}
+
+/* --- CONTENT CARD --- */
+.awards-content-card {
+    background: var(--navbar-bg); 
+    padding: 50px;
+    border-radius: 0 50px 0 50px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    border: 1px solid var(--border-color);
+    position: relative;
+    z-index: 5; /* Keeps content behind the sticky column if they touch */
+}
+
+.text-navy { color: #1a237e; }
+[data-theme='dark'] .text-navy { color: #93c5fd; }
+
+.lead-invite {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    border-left: 4px solid #ffb300;
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+/* --- PHOTO MASONRY --- */
+.masonry-item {
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    background: #000;
+    border: 4px solid var(--navbar-bg); 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.masonry-item:hover {
+    transform: translateY(-5px);
+    border-color: #ffb300;
+}
+
+.masonry-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.9;
+}
+
+.aw-large { height: 350px; }
+.aw-small-fixed { height: 110px; }
+
+/* --- THE "YELLOW BALL" (FIXED BADGE) --- */
+.awards-status-badge {
+    margin-top: 30px;
+    background: var(--navbar-bg);
+    border-radius: 60px;
+    padding: 10px 25px 10px 10px;
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.badge-circle-icon {
+    background: #ffb300; /* This is the "Yellow Ball" */
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #1e4f94;
+    font-weight: 900;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.badge-circle-icon span { font-size: 0.7rem; margin-top: 2px; }
+
+.badge-text-info {
+    margin-left: 15px;
+    color: var(--text-main);
+}
+
+.badge-text-info span {
+    font-size: 1.1rem;
+    display: block;
+}
+
+.badge-text-info small {
+    font-size: 0.65rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: var(--pdy-blue);
+    opacity: 0.8;
+}
+
+/* --- LIGHTBOX --- */
+.lightbox-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.lightbox-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.92);
+    backdrop-filter: blur(8px);
+}
+
+.lightbox-content {
+    position: relative;
+    z-index: 10001;
+    max-width: 90%;
+    text-align: center;
+}
+
+.lightbox-img {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 8px;
+    border: 4px solid white;
+}
+
+.lightbox-close {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 3rem;
+    z-index: 10002;
+}
+
+.lightbox-nav-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 50%;
+    z-index: 10002;
+}
+
+.lightbox-nav-btn:hover { background: #ffb300; color: #000; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 991px) {
+    .sticky-content-box {
+        position: static;
+        margin-bottom: 40px;
+    }
+    .awards-status-badge {
+        margin: 20px auto;
+    }
+    .awards-content-card {
+        padding: 30px;
+    }
+}
+/* ==========================================================================
+   CASH AWARD PAGE STYLES - DARK MODE READABILITY FIX
+   ========================================================================== */
+
+.awards-page-wrapper {
+    background-color: var(--site-bg, #f8fafc);
+    color: var(--text-main, #0f172a);
+    transition: all 0.3s ease;
+}
+
+/* --- DARK THEME OVERRIDES --- */
+[data-theme='dark'] {
+    --site-bg: #0a192f;
+    --card-bg: #112240;
+    --text-main: #e2e8f0; /* Soft white for readability */
+    --border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* --- CONTENT CARD --- */
+.awards-content-card {
+    background: var(--card-bg, #ffffff);
+    padding: 50px;
+    border-radius: 0 50px 0 50px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    border: 1px solid var(--border-color);
+}
+
+/* Fix for the Lead Invite Box (the white box in your screenshot) */
+.lead-invite {
+    background: #f1f5f9; /* Light mode */
+    color: #1e293b;
+    font-size: 1.1rem;
+    padding: 25px;
+    border-left: 5px solid #ffb300;
+}
+
+[data-theme='dark'] .lead-invite {
+    background: #1d2d50 !important; /* Deep navy for contrast */
+    color: #ffffff !important;      /* Pure white text */
+}
+
+/* --- DIGNITARY / GUEST LIST WORDINGS --- */
+.guest-item {
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.guest-item strong {
+    color: var(--text-main); /* Flips to white in dark mode */
+    font-size: 1.2rem;
+    display: block;
+}
+
+.guest-item small {
+    color: #64748b; /* Gray in light mode */
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+[data-theme='dark'] .guest-item small {
+    color: #94a3b8 !important; /* Lighter gray for dark mode */
+}
+
+/* --- HEADINGS --- */
+.text-navy { color: #1e4f94; }
+[data-theme='dark'] .text-navy { 
+    color: #ffb300 !important; /* Gold headings look better in dark mode */
+}
+
+.dept-header h5 {
+    color: var(--text-main);
+}
+
+/* --- THE YELLOW BALL (STATUS BADGE) --- */
+.awards-status-badge {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+[data-theme='dark'] .badge-text-info {
+    color: #ffffff;
+}
+
+/* --- LIGHTBOX FIX --- */
+.lightbox-backdrop {
+    background: rgba(2, 6, 23, 0.98); /* Near black for maximum focus */
+}

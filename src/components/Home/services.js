@@ -28,15 +28,15 @@ const Services = () => {
   const servicesList = [
     {
       title: "AWARDS",
-      desc: "Celebrating excellence: Our Beach Volleyball Team secured the Silver Medal at the Khelo India Beach Games 2026.",
+      desc: "Celebrating excellence: Explore the Hall of Fame and government recognition schemes for our talented athletes.",
       icon: "bi-trophy-fill",
-      color: "#e1bee7",
-      iconBg: "linear-gradient(135deg, #f06292, #ba68c8)",
+      color: "#ffb300", // Matches your Gold theme
+      iconBg: "linear-gradient(135deg, #1e4f94, #1a237e)", // Matches your Navy theme
       path: "/awards" 
     },
     {
       title: "COACHING CENTRE",
-      desc: "Coaching Centre nurtures athletes with expert guidance, structured training, and top-notch facilities to reach their full potential.",
+      desc: "Nurturing athletes with expert guidance, structured training, and top-notch facilities to reach their full potential.",
       icon: "bi-person-badge-fill",
       color: "#fff9c4",
       iconBg: "linear-gradient(135deg, #ffb74d, #fff176)",
@@ -44,7 +44,7 @@ const Services = () => {
     },
     {
       title: "SCHOLARSHIP",
-      desc: "Empowering future leaders through recognition of academic excellence and commitment to growth.",
+      desc: "Empowering future leaders through recognition of academic excellence and commitment to athletic growth.",
       icon: "bi-mortarboard-fill",
       color: "#ffcdd2",
       iconBg: "linear-gradient(135deg, #ef5350, #ff8a65)",
@@ -58,7 +58,7 @@ const Services = () => {
       className="services-section overflow-hidden py-5" 
       ref={sectionRef}
       style={{
-        backgroundImage: `linear-gradient(var(--services-overlay, rgba(255,255,255,0.8)), var(--services-overlay, rgba(255,255,255,0.8))), url('/Assets/Images/Servicesbg.jpg')`,
+        backgroundImage: `linear-gradient(var(--services-overlay, rgba(255,255,255,0.85)), var(--services-overlay, rgba(255,255,255,0.85))), url('/Assets/Images/Servicesbg.jpg')`,
         backgroundSize: 'cover',
         backgroundPosition: 'center', 
         backgroundRepeat: 'no-repeat', 
@@ -89,7 +89,12 @@ const Services = () => {
           <Col lg={6} className={`reveal-right ${isVisible ? 'active' : ''}`}>
             <div className="services-stack">
               {servicesList.map((service, index) => (
-                <div key={index} className="service-glass-card mb-4">
+                <div 
+                  key={index} 
+                  className="service-glass-card mb-4"
+                  onClick={() => navigate(service.path)}
+                  style={{ cursor: 'pointer', transition: 'transform 0.3s ease' }}
+                >
                   <div className="service-card-inner d-flex align-items-center p-4">
                     <div className="service-icon-box me-4 shadow-sm" style={{ background: service.iconBg }}>
                       <i className={`bi ${service.icon} text-white fs-2`}></i>
@@ -100,9 +105,12 @@ const Services = () => {
                         <h4 className="fw-bold service-title">{service.title}</h4>
                         <Button 
                           className="btn-learn-more-small" 
-                          onClick={() => navigate(service.path)}
+                          onClick={(e) => {
+                            e.stopPropagation(); // Prevents double-triggering since parent is clickable
+                            navigate(service.path);
+                          }}
                         >
-                          Learn More
+                          Explore
                         </Button>
                       </div>
                       <p className="service-desc mt-2 mb-0">{service.desc}</p>

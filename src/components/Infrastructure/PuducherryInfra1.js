@@ -14,13 +14,12 @@ import {
   GiRollerSkate,
   GiPingPongBat
 } from "react-icons/gi";
-import { FiChevronLeft, FiChevronRight, FiX } from "react-icons/fi"; // For Navigation Arrows and Close
+import { FiChevronLeft, FiChevronRight, FiX } from "react-icons/fi";
 
 const PuducherryStadiumDetails = () => {
   const { stadiumId } = useParams();
   const navigate = useNavigate();
   
-  // Track index for navigation arrows
   const [selectedImgIdx, setSelectedImgIdx] = useState(null);
   const [isDarkMode, setIsDarkMode] = useState(false);
   const [heroSlideIdx, setHeroSlideIdx] = useState(0);
@@ -50,8 +49,8 @@ const PuducherryStadiumDetails = () => {
       sqft: '18,500 Sq. Ft.',
       capacity: '1200+ Viewers',
       desc: 'A state-of-the-art indoor facility equipped with professional wooden flooring, perfect for Basketball, Volleyball, and Badminton championships.',
-      mapLink: 'https://maps.app.goo.gl/uXv7YV5P5vXz1Z9',
-      highlights: ['/Assets/Images/Puducherry_infra1.png', '/Assets/Images/PuducherryInfra1-1.png'],
+      mapLink: 'https://maps.app.goo.gl/eCdu718RvyfApVr6A',
+      highlights: ['/Assets/Images/Puducherry_infra1.png', '/Assets/Images/PuducherryInfra1-1.png', '/Assets/Images/atal.png'],
       disciplines: [
         { icon: <GiBasketballBall />, name: 'Basketball', color: '#ff5722' },
         { icon: <GiShuttlecock />, name: 'Badminton', color: '#ffb300' },
@@ -66,8 +65,8 @@ const PuducherryStadiumDetails = () => {
       sqft: '10,000 Sq. Ft.',
       capacity: 'Open Arena',
       desc: 'Puducherry’s premier skating rink designed for speed skating and artistic rollerskating, featuring a high-performance smooth surface.',
-      mapLink: 'https://maps.app.goo.gl/vY7Z9P5vXz1Z9',
-      highlights: ['/Assets/Images/Puducherry_infra2.png'],
+      mapLink: 'https://maps.app.goo.gl/H1444LXJYmPVPpyp6',
+      highlights: ['/Assets/Images/Puducherry_infra2.png', '/Assets/Images/skate.png'],
       disciplines: [
         { icon: <GiIceSkate />, name: 'Speed Skating', color: '#2196f3' },
         { icon: <GiRollerSkate />, name: 'Artistic', color: '#e91e63' },
@@ -82,13 +81,61 @@ const PuducherryStadiumDetails = () => {
       sqft: '12,000 Sq. Ft.',
       capacity: '500+ Viewers',
       desc: 'A regional hub for indoor sports, facilitating training for rural athletes in sports like Kabaddi, Table Tennis, and Wrestling.',
-      mapLink: 'https://maps.app.goo.gl/wX8Y9P5vXz1Z9',
+      mapLink: 'https://maps.app.goo.gl/JCi7GtGqDkTMxpFYA',
       highlights: ['/Assets/Images/Puducherry_infra3.png', '/Assets/Images/PuducherryInfra3-1.png'],
       disciplines: [
         { icon: <GiStrongMan />, name: 'Kabaddi', color: '#ff5722' },
         { icon: <GiTrophy />, name: 'Wrestling', color: '#ffb300' },
         { icon: <GiPingPongBat />, name: 'Table Tennis', color: '#2196f3' }
       ]
+    },
+    'indira-gandhi-stadium': { // KEY FIXED: kebab-case
+      title: 'Indira Gandhi',
+      subtitle: 'Sports Complex',
+      mainImg: '/Assets/Images/Infrapic1.jpeg',
+      location: 'Vambakeerapalayam, Puducherry',
+      sqft: '14,000 Sq. Ft.',
+      capacity: '400+ Viewers',
+      desc: 'A regional hub for indoor sports, facilitating training for rural athletes in sports like Athletics, Table Tennis, and Wrestling.',
+      mapLink: 'https://maps.app.goo.gl/DchZRGtQpCCZmbF97',
+      highlights: ['/Assets/Images/Infrapic1.jpeg', '/Assets/Images/Indira.png', '/Assets/Images/Indira2.png'], 
+      disciplines: [
+        { icon: <GiStrongMan />, name: 'Athletics', color: '#ff5722' },
+        { icon: <GiTrophy />, name: 'Wrestling', color: '#ffb300' },
+        { icon: <GiPingPongBat />, name: 'Table Tennis', color: '#2196f3' }
+      ]
+    },
+    'rajiv-gandhi-stadium': {
+      title: 'Rajiv Gandhi',
+      subtitle: 'Indoor Sports Stadium',
+      mainImg: '/Assets/Images/Rajiv.png', // Ensure this image exists
+      location: 'Uppalam, Puducherry',
+      sqft: '20,000 Sq. Ft.',
+      capacity: '1500+ Viewers',
+      desc: 'One of the largest indoor facilities in the Union Territory, designed to host National-level tournaments with advanced sports flooring and centralized amenities.',
+      mapLink: 'https://goo.gl/maps/example4',
+      highlights: ['/Assets/Images/Rajiv.png'],
+      disciplines: [
+        { icon: <GiCrossedSabres />, name: 'Fencing', color: '#607d8b' },
+        { icon: <GiPingPongBat />, name: 'Table Tennis', color: '#e91e63' },
+        { icon: <GiShuttlecock />, name: 'Badminton', color: '#ffb300' }
+      ]
+    },
+        'aai-csr-mini-stadium-bahour': {
+        title: 'AAI CSR',
+        subtitle: 'Mini Stadium Bahour',
+        mainImg: '/Assets/Images/Bahour.png',
+        location: 'Bahour, Puducherry',
+        sqft: '15,000 Sq. Ft. (Field Area)',
+        capacity: '800+ Spectators',
+        desc: 'Constructed under the Corporate Social Responsibility (CSR) initiative of the Airports Authority of India (AAI), this facility provides essential sporting infrastructure to the rural youth of Bahour commune.',
+        mapLink: 'https://maps.app.goo.gl/BRn8k46dtjKAxM9S7', 
+        highlights: ['/Assets/Images/Bahour.png'],
+        disciplines: [
+            { icon: <GiBasketballBall />, name: 'Basketball', color: '#ff5722' },
+        { icon: <GiShuttlecock />, name: 'Badminton', color: '#ffb300' },
+        { icon: <GiVolleyballBall />, name: 'Volleyball', color: '#4caf50' }
+        ]
     }
   };
 
@@ -96,22 +143,25 @@ const PuducherryStadiumDetails = () => {
 
   // 3. Hero Slideshow logic
   useEffect(() => {
+    if (!data.highlights || data.highlights.length <= 1) return;
     const timer = setInterval(() => {
       setHeroSlideIdx((prev) => (prev + 1) % data.highlights.length);
     }, 4500);
     return () => clearInterval(timer);
-  }, [data.highlights.length]);
+  }, [data.highlights]);
 
   // 4. Lightbox Navigation logic
   const handleNext = useCallback((e) => {
     e?.stopPropagation();
+    if (!data.highlights) return;
     setSelectedImgIdx((prev) => (prev + 1) % data.highlights.length);
-  }, [data.highlights.length]);
+  }, [data.highlights]);
 
   const handlePrev = useCallback((e) => {
     e?.stopPropagation();
+    if (!data.highlights) return;
     setSelectedImgIdx((prev) => (prev - 1 + data.highlights.length) % data.highlights.length);
-  }, [data.highlights.length]);
+  }, [data.highlights]);
 
   // Keyboard support
   useEffect(() => {
@@ -165,7 +215,7 @@ const PuducherryStadiumDetails = () => {
                 <AnimatePresence mode="wait">
                   <motion.img 
                     key={heroSlideIdx}
-                    src={data.highlights[heroSlideIdx]} 
+                    src={data.highlights?.[heroSlideIdx] || data.mainImg} 
                     initial={{ opacity: 0, scale: 1.05 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0, scale: 0.95 }}
@@ -173,15 +223,17 @@ const PuducherryStadiumDetails = () => {
                     alt={data.title} 
                   />
                 </AnimatePresence>
-                <div className="slideshow-indicators">
-                   {data.highlights.map((_, idx) => (
-                     <div 
-                       key={idx} 
-                       className={`indicator-dot ${heroSlideIdx === idx ? 'active' : ''}`}
-                       style={{ background: heroSlideIdx === idx ? accentColor : 'rgba(255,255,255,0.3)' }}
-                     />
-                   ))}
-                </div>
+                {data.highlights?.length > 1 && (
+                  <div className="slideshow-indicators">
+                    {data.highlights.map((_, idx) => (
+                      <div 
+                        key={idx} 
+                        className={`indicator-dot ${heroSlideIdx === idx ? 'active' : ''}`}
+                        style={{ background: heroSlideIdx === idx ? accentColor : 'rgba(255,255,255,0.3)' }}
+                      />
+                    ))}
+                  </div>
+                )}
                 <div className="image-accent-glow"></div>
               </motion.div>
             </Col>
@@ -237,7 +289,7 @@ const PuducherryStadiumDetails = () => {
           </div>
 
           <Row className="g-4">
-            {data.highlights.map((img, idx) => (
+            {data.highlights?.map((img, idx) => (
               <Col md={4} key={idx}>
                 <motion.div 
                   whileHover={{ scale: 1.05, rotate: 1 }}
@@ -263,7 +315,6 @@ const PuducherryStadiumDetails = () => {
             className="lightbox-overlay" 
             onClick={() => setSelectedImgIdx(null)}
           >
-            {/* Close Button */}
             <motion.button 
                 className="close-lightbox" 
                 style={{ backgroundColor: accentColor }}
@@ -272,8 +323,7 @@ const PuducherryStadiumDetails = () => {
                 <FiX />
             </motion.button>
 
-            {/* Navigation Arrows */}
-            {data.highlights.length > 1 && (
+            {data.highlights?.length > 1 && (
               <>
                 <button className="lb-nav left" onClick={handlePrev}><FiChevronLeft /></button>
                 <button className="lb-nav right" onClick={handleNext}><FiChevronRight /></button>
@@ -282,7 +332,7 @@ const PuducherryStadiumDetails = () => {
 
             <motion.img 
                 key={selectedImgIdx}
-                src={data.highlights[selectedImgIdx]} 
+                src={data.highlights?.[selectedImgIdx]} 
                 initial={{ scale: 0.8, opacity: 0 }} 
                 animate={{ scale: 1, opacity: 1 }} 
                 exit={{ scale: 0.8, opacity: 0 }} 
@@ -291,7 +341,7 @@ const PuducherryStadiumDetails = () => {
             />
 
             <div className="lightbox-back-hint">
-               {selectedImgIdx + 1} / {data.highlights.length} | Click anywhere to go back
+               {selectedImgIdx + 1} / {data.highlights?.length} | Click anywhere to go back
             </div>
           </motion.div>
         )}

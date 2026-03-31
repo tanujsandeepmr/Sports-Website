@@ -17,8 +17,8 @@ const Footer = () => {
       
       try {
         const targetUrl = !hasCounted 
-          ? `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count/up`
-          : `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count`;
+          ? `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count_v2/up`
+          : `https://api.counterapi.dev/v1/sports_website_puducherry/visitor_count_v2`;
 
         const response = await fetch(targetUrl);
         if (!response.ok) throw new Error('API Response not OK');
@@ -133,9 +133,9 @@ const Footer = () => {
               <ul className="footer-links list-unstyled ps-lg-5">
                 <li className="mb-3"><Link to="/accessibility-statement">Accessibility Statement</Link></li>
                 <li className="mb-3"><Link to="/copyright">Copyright Policy</Link></li>
-                <li className="mb-3"><a href="#sitemap">SiteMap</a></li>
+                <li className="mb-3"><Link to="/sitemap">SiteMap</Link></li>
                 <li className="mb-3"><Link to="/faq">FAQ</Link></li>
-                <li className="mb-3"><a href="#contact">Contact Us</a></li>
+                <li className="mb-3"><Link to="/contact-us">Contact Us</Link></li>
                 <li className="mb-3"><a href="#feedback">Feedback</a></li>
                 <li className="mb-3"><a href="#policy">Website Policy</a></li>
               </ul>
@@ -143,9 +143,9 @@ const Footer = () => {
 
             <Col lg={4} md={6} className="d-flex flex-column justify-content-between">
               <ul className="footer-links list-unstyled">                
-                <li className="mb-3"><a href="#program">School Immunization Programme</a></li>
+                {/*<li className="mb-3"><a href="#program">School Immunization Programme</a></li>
                 <li className="mb-3"><a href="#achievements">Monthly Achievements</a></li>
-                <li className="mb-3"><a href="#reader">Screen Reader Access</a></li>
+                <li className="mb-3"><a href="#reader">Screen Reader Access</a></li>*/}
                 <li className="mb-3"><Link to="/hyperlink-policy">Hyperlink Policy</Link></li>
                 <li className="mb-3"><Link to="/privacy-policy">Privacy Policy</Link></li>
                 <li className="mb-3"><Link to="/terms">Terms Of Use</Link></li>
